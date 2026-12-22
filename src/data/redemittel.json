@@ -1,0 +1,292 @@
+{
+  "phrases": [
+    {
+      "id": "rm_b1",
+      "category": "Beschwerde",
+      "subcategory": "Anrede & Dank",
+      "de": "Sehr geehrte Frau [Name], / Sehr geehrter Herr [Name],",
+      "ru": "Уважаемая г-жа [Фамилия], / Уважаемый г-н [Фамилия],",
+      "sourcePage": 205
+    },
+    {
+      "id": "rm_b2",
+      "category": "Beschwerde",
+      "subcategory": "Anrede & Dank",
+      "de": "vielen Dank für Ihre Nachricht, in der Sie uns über Probleme mit unserem Service / der Lieferung / dem Gerät informiert haben.",
+      "ru": "благодарим вас за сообщение о проблемах с нашим сервисом / доставкой / устройством.",
+      "sourcePage": 205
+    },
+    {
+      "id": "rm_b3",
+      "category": "Beschwerde",
+      "subcategory": "Anrede & Dank",
+      "de": "vielen Dank, dass Sie uns sofort kontaktiert und auf die Mängel hingewiesen haben.",
+      "ru": "большое спасибо, что сразу связались с нами и указали на недостатки.",
+      "sourcePage": 78
+    },
+    {
+      "id": "rm_b4",
+      "category": "Beschwerde",
+      "subcategory": "Entschuldigung",
+      "de": "Wir bedauern die entstandenen Unannehmlichkeiten sehr und bitten Sie um Entschuldigung.",
+      "ru": "Мы глубоко сожалеем о причинённых неудобствах и приносим свои извинения.",
+      "sourcePage": 205
+    },
+    {
+      "id": "rm_b5",
+      "category": "Beschwerde",
+      "subcategory": "Entschuldigung",
+      "de": "Es tut uns sehr leid, dass Sie mit unserem Service / Ihrer Bestellung nicht zufrieden sind.",
+      "ru": "Нам очень жаль, что вы недовольны нашим сервисом / вашим заказом.",
+      "sourcePage": 78
+    },
+    {
+      "id": "rm_b6",
+      "category": "Beschwerde",
+      "subcategory": "Entschuldigung",
+      "de": "Wir bedauern, dass es zu dieser Situation gekommen ist. (Wenn Verantwortung unklar)",
+      "ru": "Мы сожалеем, что сложилась такая ситуация (если вина компании неясна).",
+      "sourcePage": 205
+    },
+    {
+      "id": "rm_b7",
+      "category": "Beschwerde",
+      "subcategory": "Erklärung",
+      "de": "Nach interner Prüfung wurde festgestellt, dass es aufgrund von personellen Engpässen / unvorhergesehenen Lieferschwierigkeiten zu diesem Vorfall gekommen ist.",
+      "ru": "По результатам внутренней проверки установлено, что ситуация возникла из-за нехватки персонала / непредвиденных трудностей с поставкой.",
+      "sourcePage": 205
+    },
+    {
+      "id": "rm_b8",
+      "category": "Beschwerde",
+      "subcategory": "Erklärung",
+      "de": "Lassen Sie mich bitte kurz erklären, was genau passiert ist: Der Grund für das aufgetretene Problem ist der folgende...",
+      "ru": "Позвольте кратко объяснить, что именно произошло: причина проблемы следующая...",
+      "sourcePage": 78
+    },
+    {
+      "id": "rm_b9",
+      "category": "Beschwerde",
+      "subcategory": "Verständnis & Lösung",
+      "de": "Darüber hinaus verstehen wir, wie wichtig eine schnelle Lösung für Ihr Unternehmen ist.",
+      "ru": "Кроме того, мы понимаем, насколько важно быстрое решение для вашей компании.",
+      "sourcePage": 205
+    },
+    {
+      "id": "rm_b10",
+      "category": "Beschwerde",
+      "subcategory": "Verständnis & Lösung",
+      "de": "Wir möchten Ihnen versichern, dass sich eine vergleichbare Situation in Zukunft nicht wiederholen wird.",
+      "ru": "Мы хотим заверить вас, что подобная ситуация в будущем не повторится.",
+      "sourcePage": 79
+    },
+    {
+      "id": "rm_b11",
+      "category": "Beschwerde",
+      "subcategory": "Verständnis & Lösung",
+      "de": "Gern schicken wir am [Datum] um [Uhrzeit] Uhr einen Mitarbeiter zu Ihnen, der sich um die Angelegenheit kümmert. Bitte bestätigen Sie den Termin.",
+      "ru": "Мы с радостью направим к вам сотрудника [дата] в [время], который займётся вопросом. Пожалуйста, подтвердите время.",
+      "sourcePage": 78
+    },
+    {
+      "id": "rm_b12",
+      "category": "Beschwerde",
+      "subcategory": "Verständnis & Lösung",
+      "de": "Selbstverständlich übernehmen wir die Kosten für die entstandenen Schäden / den Versand.",
+      "ru": "Разумеется, мы берём на себя расходы за причинённый ущерб / доставку.",
+      "sourcePage": 79
+    },
+    {
+      "id": "rm_b13",
+      "category": "Beschwerde",
+      "subcategory": "Entgegenkommen (nur wenn Chef erlaubt!)",
+      "de": "Als Zeichen unseres Entgegenkommens bieten wir Ihnen einen Rabatt von [X]% auf Ihre nächste Rechnung an.",
+      "ru": "В знак доброй воли предлагаем вам скидку [X]% на следующий счёт (ТОЛЬКО если упомянул шеф!).",
+      "sourcePage": 206
+    },
+    {
+      "id": "rm_b14",
+      "category": "Beschwerde",
+      "subcategory": "Schluss",
+      "de": "Abschließend danken wir Ihnen für Ihr Verständnis und hoffen auf eine weiterhin gute Zusammenarbeit. Für Rückfragen stehen wir Ihnen jederzeit gerne zur Verfügung.",
+      "ru": "В заключение благодарим за понимание и надеемся на дальнейшее сотрудничество. По всем вопросам мы всегда в вашем распоряжении.",
+      "sourcePage": 206
+    },
+    {
+      "id": "rm_f1",
+      "category": "Forumsbeitrag",
+      "subcategory": "Anrede",
+      "de": "Liebe Kolleginnen und Kollegen, (Siezen) / Hallo zusammen, (Duzen — Stil nicht mischen!)",
+      "ru": "Дорогие коллеги (на «Вы») / Привет всем (на «ты» — не смешивать стили!).",
+      "sourcePage": 209
+    },
+    {
+      "id": "rm_f2",
+      "category": "Forumsbeitrag",
+      "subcategory": "Einleitung",
+      "de": "Ich habe mitbekommen, dass unsere Firma plant, [Thema]. Dazu möchte ich gerne Stellung nehmen.",
+      "ru": "Я узнал(а), что наша компания планирует [тема]. Я хотел(а) бы высказаться по этому поводу.",
+      "sourcePage": 209
+    },
+    {
+      "id": "rm_f3",
+      "category": "Forumsbeitrag",
+      "subcategory": "Einleitung",
+      "de": "Wie wir alle wissen, möchte unsere Geschäftsleitung [Thema]. Auch ich möchte heute meine Meinung dazu äußern.",
+      "ru": "Как всем известно, руководство хочет [тема]. Я тоже хочу сегодня высказать своё мнение.",
+      "sourcePage": 209
+    },
+    {
+      "id": "rm_f4",
+      "category": "Forumsbeitrag",
+      "subcategory": "Eigene Meinung",
+      "de": "Meiner Meinung nach ist dieser Vorschlag sinnvoll / problematisch, weil ...",
+      "ru": "По моему мнению, это предложение разумно / проблематично, потому что...",
+      "sourcePage": 209
+    },
+    {
+      "id": "rm_f5",
+      "category": "Forumsbeitrag",
+      "subcategory": "Eigene Meinung",
+      "de": "Ich bin geteilter Meinung: Einerseits ..., andererseits ...",
+      "ru": "У меня двоякое мнение: с одной стороны..., с другой стороны...",
+      "sourcePage": 209
+    },
+    {
+      "id": "rm_f6",
+      "category": "Forumsbeitrag",
+      "subcategory": "Pro (Vorteile)",
+      "de": "Einerseits hat diese Idee einige Vorteile. Ein weiterer Vorteil ist, dass ...",
+      "ru": "С одной стороны, у этой идеи есть преимущества. Ещё один плюс в том, что...",
+      "sourcePage": 209
+    },
+    {
+      "id": "rm_f7",
+      "category": "Forumsbeitrag",
+      "subcategory": "Pro (Eigene Erfahrung)",
+      "de": "Aus eigener Erfahrung weiß ich, dass ... / In meinem früheren Unternehmen war es so, dass ...",
+      "ru": "Из собственного опыта я знаю, что... / На моей прошлой работе было так, что...",
+      "sourcePage": 209
+    },
+    {
+      "id": "rm_f8",
+      "category": "Forumsbeitrag",
+      "subcategory": "Contra (Nachteile)",
+      "de": "Andererseits gibt es auch Nachteile. Dagegen spricht allerdings, dass ...",
+      "ru": "С другой стороны, есть и минусы. Против этого говорит то, что...",
+      "sourcePage": 4
+    },
+    {
+      "id": "rm_f9",
+      "category": "Forumsbeitrag",
+      "subcategory": "Contra (Nachteile)",
+      "de": "Besonders problematisch ist, dass ... Das könnte dazu führen, dass ...",
+      "ru": "Особенно проблематично то, что... Это может привести к тому, что...",
+      "sourcePage": 209
+    },
+    {
+      "id": "rm_f10",
+      "category": "Forumsbeitrag",
+      "subcategory": "Vorschlag / Kompromiss",
+      "de": "Deshalb schlage ich vor, dass wir eine Testphase einführen und danach gemeinsam entscheiden.",
+      "ru": "Поэтому я предлагаю ввести пробный период, а затем решить вместе.",
+      "sourcePage": 210
+    },
+    {
+      "id": "rm_f11",
+      "category": "Forumsbeitrag",
+      "subcategory": "Vorschlag / Kompromiss",
+      "de": "Es wäre sinnvoll, die Meinungen aller Mitarbeitenden zuerst zu erfragen. Am besten wäre es, wenn die Teilnahme freiwillig bliebe.",
+      "ru": "Было бы разумно сначала спросить мнение всех сотрудников. Лучше всего сделать участие добровольным.",
+      "sourcePage": 210
+    },
+    {
+      "id": "rm_f12",
+      "category": "Forumsbeitrag",
+      "subcategory": "Schlusssatz",
+      "de": "Was denken Sie darüber? Ich bin gespannt, Ihre Meinungen zu diesem Thema zu lesen! Mit freundlichen Grüßen",
+      "ru": "Что вы об этом думаете? Мне интересно прочитать ваши мнения! С уважением,",
+      "sourcePage": 210
+    },
+    {
+      "id": "rm_s1",
+      "category": "Sprechen",
+      "subcategory": "Teil 1 — Präsentation Einstieg",
+      "de": "Heute möchte ich über das Thema [...] sprechen. Zunächst gehe ich auf [...] ein, danach nenne ich ein Beispiel aus meiner Berufserfahrung.",
+      "ru": "Сегодня я хочу рассказать о теме [...]. Сначала я рассмотрю [...], затем приведу пример из своего опыта.",
+      "sourcePage": 181
+    },
+    {
+      "id": "rm_s2",
+      "category": "Sprechen",
+      "subcategory": "Teil 1 — Struktur & Abschluss",
+      "de": "Zusammenfassend lässt sich sagen, dass ... Vielen Dank für Ihre Aufmerksamkeit. Haben Sie noch Fragen?",
+      "ru": "Подводя итог, можно сказать, что... Спасибо за внимание. Есть ли у вас вопросы?",
+      "sourcePage": 181
+    },
+    {
+      "id": "rm_s3",
+      "category": "Sprechen",
+      "subcategory": "Teil 2 — Smalltalk Meinung",
+      "de": "Das ist eine interessante Frage. Persönlich halte ich [...] für eine gute Idee, weil ...",
+      "ru": "Это интересный вопрос. Лично я считаю [...] хорошей идеей, потому что...",
+      "sourcePage": 4
+    },
+    {
+      "id": "rm_s4",
+      "category": "Sprechen",
+      "subcategory": "Teil 2 — Rückfrage an Kolleg*in",
+      "de": "Wie siehst du das? Hast du damit schon Erfahrungen gemacht?",
+      "ru": "Как ты на это смотришь? У тебя уже был подобный опыт?",
+      "sourcePage": 183
+    },
+    {
+      "id": "rm_s5",
+      "category": "Sprechen",
+      "subcategory": "Teil 3 — Problem benennen",
+      "de": "Wir haben hier eine dringende Situation: [...] Wir müssen schnell eine praktische Lösung finden.",
+      "ru": "У нас срочная ситуация: [...] Нам нужно быстро найти практическое решение.",
+      "sourcePage": 189
+    },
+    {
+      "id": "rm_s6",
+      "category": "Sprechen",
+      "subcategory": "Teil 3 — Vorschlag machen",
+      "de": "Ich schlage vor, dass wir zuerst den Chef informieren und gleichzeitig eine Alternative für die Kunden organisieren.",
+      "ru": "Я предлагаю сначала проинформировать шефа и одновременно организовать альтернативу для клиентов.",
+      "sourcePage": 210
+    },
+    {
+      "id": "rm_s7",
+      "category": "Sprechen",
+      "subcategory": "Teil 3 — Zustimmen & Ergänzen",
+      "de": "Da stimme ich dir voll und ganz zu. Außerdem könnten wir ...",
+      "ru": "Я полностью с тобой согласен. Кроме того, мы могли бы...",
+      "sourcePage": 189
+    },
+    {
+      "id": "rm_s8",
+      "category": "Sprechen",
+      "subcategory": "Teil 3 — Einwand & Kompromiss",
+      "de": "Einerseits hast du recht, andererseits sollten wir auch bedenken, dass ... Lass uns einen Kompromiss finden!",
+      "ru": "С одной стороны, ты прав(а), с другой стороны, стоит учесть, что... Давай найдём компромисс!",
+      "sourcePage": 209
+    },
+    {
+      "id": "rm_t1",
+      "category": "Telefonnotiz",
+      "subcategory": "Grund / Kategorie",
+      "de": "Typische Kategorien: Angebot (🔵), Beschwerde (🔴), Buchung / Termin (🟢)",
+      "ru": "Типичные категории в бланке: Предложение, Жалоба, Бронирование.",
+      "sourcePage": 207
+    },
+    {
+      "id": "rm_t2",
+      "category": "Telefonnotiz",
+      "subcategory": "Zu erledigen",
+      "de": "Dringend zurückrufen und Details klären / Termin bestätigen / Ersatzlieferung organisieren.",
+      "ru": "Срочно перезвонить и уточнить детали / подтвердить термин / организовать доотправку.",
+      "sourcePage": 207
+    }
+  ]
+}

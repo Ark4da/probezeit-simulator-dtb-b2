@@ -1,0 +1,874 @@
+{
+  "forumsbeitrag": [
+    {
+      "id": "forum_1",
+      "page": 98,
+      "examCodes": [
+        "010301",
+        "010401"
+      ],
+      "title": "Zusätzliche Aufgaben",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen ab sofort zusätzliche Aufgaben übernehmen, da es zu wenige Bewerbungen auf freigewordene Stellen gibt.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_2",
+      "page": 98,
+      "examCodes": [
+        "010321",
+        "010421"
+      ],
+      "title": "Jobticket",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter sollen ein Jobticket für das gesamte Netz der öffentlichen Verkehrsmittel bekommen, das auch privat genutzt werden kann. Dafür wird eine monatliche Gebühr vom Gehalt abgezogen.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_3",
+      "page": 98,
+      "examCodes": [
+        "020201"
+      ],
+      "title": "Privattelefonate nur in den",
+      "prompt": "Thema: \"Privattelefonate nur in den",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_4",
+      "page": 98,
+      "examCodes": [],
+      "title": "Alle Mitarbeiterinnen und Mitarbeiter in",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_5",
+      "page": 98,
+      "examCodes": [],
+      "title": "Ihrer Firma sollen ihre Mobiltelefone",
+      "prompt": "Ihrer Firma sollen ihre Mobiltelefone",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_6",
+      "page": 98,
+      "examCodes": [],
+      "title": "während der Arbeitszeit im Aufenthalts-",
+      "prompt": "während der Arbeitszeit im Aufenthalts-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_7",
+      "page": 98,
+      "examCodes": [],
+      "title": "raum aufbewahren. Privattelefone sind",
+      "prompt": "raum aufbewahren. Privattelefone sind",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_8",
+      "page": 98,
+      "examCodes": [],
+      "title": "nur in den Pausen gestattet. Nur die lei-",
+      "prompt": "nur in den Pausen gestattet. Nur die lei-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_9",
+      "page": 98,
+      "examCodes": [],
+      "title": "tenden Angestellten dürfen das.",
+      "prompt": "tenden Angestellten dürfen das.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_10",
+      "page": 98,
+      "examCodes": [
+        "020301"
+      ],
+      "title": "Workshop zum Zeitmanagement",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen an einem Workshop zum Zeitmanagement teilnehmen, um Ihre Arbeitsabläufe effizienter gestalten zu können.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_11",
+      "page": 98,
+      "examCodes": [
+        "020321"
+      ],
+      "title": "Überstunden",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter sollen bereit sein, Überstunden zu leisten. Diese werden nicht extra bezahlt, sondern sind mit dem übertariflichen Gehalt ausgeglichen.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_12",
+      "page": 99,
+      "examCodes": [
+        "030201"
+      ],
+      "title": "Weiterbildung zweimal pro Jahr am",
+      "prompt": "Weiterbildung zweimal pro Jahr am Wochenende, außerhalb der Arbeitszeiten.",
+      "pairedBeschwerde": "Parkplatz, 50 Euro Gebühr"
+    },
+    {
+      "id": "forum_13",
+      "page": 99,
+      "examCodes": [
+        "030301 030302",
+        "040301"
+      ],
+      "title": "Firmenumzug",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter müssen an einen anderen Standort ziehen. Die Firma unterstützt Sie dabei und gewährt einen zusätzlichen Urlaubstag sowie fünf weitere Urlaubstage.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_14",
+      "page": 99,
+      "examCodes": [
+        "030301 030302",
+        "030301?"
+      ],
+      "title": "Parken nur für Kunden",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma dürfen nicht mehr ihre Autos auf dem Firmengelände parken. Das Parken ist jetzt nur noch für Kunden. Das Unternehmen übernimmt die Kosten nur noch den öffentlichen Nahverkehr.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_15",
+      "page": 99,
+      "examCodes": [
+        "030301?"
+      ],
+      "title": "Chat einrichten/ soziale Netzwerke",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen einen Chat einrichten, um Probleme während der Arbeit oder in den Pausen schnell zu lösen.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_16",
+      "page": 99,
+      "examCodes": [
+        "030321"
+      ],
+      "title": "Weiterbildung. Zuschlag 50 Euro",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihre Firma müssen Weiterbildung nach der Arbeitszeit mindesten 2 Mal pro Jahr machen. Die Firma unterstützt Sie dabei und bezahlt einen Zuschlag 50 Euro. Alle Mitarbeiterinnen und Mitarbeiter sollen Bonuszahlung in Höhe 50 Euro erhalten, wenn sie mindestens zwei Mal pro Jahr an einer Weiterbildung außerhalb der Arbeitszeit teilgenommen haben.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_17",
+      "page": 99,
+      "examCodes": [
+        "030321",
+        "030421 ---------- 030422"
+      ],
+      "title": "Fitnessstudio",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter sollen die Möglichkeit haben, die neue Fitnessstudio-Einrichtung am Arbeitsplatz während der Pausen zu nutzen. Dafür wird eine Gebühr von 15 Euro pro Monat direkt vom Gehalt abgezogen.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_18",
+      "page": 99,
+      "examCodes": [
+        "030421 ---------- 030422"
+      ],
+      "title": "Betriebliche Erreichbarkeitsregelung",
+      "prompt": "Wegen eines großen Betriebsauftrags müssen alle Mitarbeitenden am Wochenende / unter der Woche zwei Monate lang telefonisch erreichbar sein. Dann bekommen sie noch 2 extra Urlaubstage.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_19",
+      "page": 99,
+      "examCodes": [
+        "040201"
+      ],
+      "title": "Keine Frühstückspause, 1 Stunde Mittagspause",
+      "prompt": "Nicht mehr 15 Minuten Frühstückspause, sondern verlängert sich die Mittagspause vom 45 Minuten zu einer Stunde in einem Stück.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_20",
+      "page": 99,
+      "examCodes": [
+        "040201"
+      ],
+      "title": "Nur Vegan-Menü, plus 20% mehr bezahlen",
+      "prompt": "Vegetarische Essen in Kantine, dafür sollen alle Mitarbeiter 20% höher bezahlen. Alle Mitarbeitenden in Ihrer Firma sollen in der Kantine nur noch zwischen fleischlosen Gerichten wählen können. Alles soll Bioqualität haben und dafür etwas mehr kosten.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_21",
+      "page": 100,
+      "examCodes": [
+        "040321"
+      ],
+      "title": "Privattelefonate nur in den Pausen",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen ihre Mobiltelefone während der Arbeitszeit im Aufenthaltsraum aufbewahren. Privattelefone sind nur in den Pausen gestattet. Nur die leitenden Angestellten dürfen das. - Handynutzung Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen während der Arbeitszeit ihre privaten Handys nicht mehr benutzen dürfen. Diese Regelung gilt nicht für leitende Angestellte.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_22",
+      "page": 100,
+      "examCodes": [],
+      "title": "Ihrer Firma sollen während der Arbeits-",
+      "prompt": "Ihrer Firma sollen während der Arbeits-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_23",
+      "page": 100,
+      "examCodes": [],
+      "title": "zeit ihre privaten Handys nicht mehr be-",
+      "prompt": "zeit ihre privaten Handys nicht mehr be-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_24",
+      "page": 100,
+      "examCodes": [],
+      "title": "nutzen dürfen. Diese Regelung gilt nicht",
+      "prompt": "nutzen dürfen. Diese Regelung gilt nicht",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_25",
+      "page": 100,
+      "examCodes": [],
+      "title": "für leitende Angestellte.",
+      "prompt": "für leitende Angestellte.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_26",
+      "page": 100,
+      "examCodes": [],
+      "title": "Alle Mitarbeitenden in Ihrer Firma sollen",
+      "prompt": "Alle Mitarbeitenden in Ihrer Firma sollen",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_27",
+      "page": 100,
+      "examCodes": [],
+      "title": "zukünftig gemeinsam in einem Groß-",
+      "prompt": "zukünftig gemeinsam in einem Groß-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_28",
+      "page": 100,
+      "examCodes": [],
+      "title": "raumbüro arbeiten. Einzelbüro wird es",
+      "prompt": "raumbüro arbeiten. Einzelbüro wird es",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_29",
+      "page": 100,
+      "examCodes": [
+        "050301"
+      ],
+      "title": "Mitarbeiter*in des Jahres",
+      "prompt": "Die Firma plant, jedes Jahr einen \"Mitarbeiter*in des Jahres\" zu wählen. Der oder die Gewinner*in erhält eine finanzielle Belohnung.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_30",
+      "page": 100,
+      "examCodes": [
+        "050321"
+      ],
+      "title": "Italien / Auslandsdienst",
+      "prompt": "Alle Mitarbeiter in ihrer Firma sollen einen/eine Kolleg*in aus ihrer Abteilung auswählen, der/die für 6 Monaten nach Italien geht, um dort am Firmenstandort neue Kollegen*innen einzuarbeiten.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_31",
+      "page": 100,
+      "examCodes": [
+        "060201"
+      ],
+      "title": "Firmen-Kita 24/7",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Schichtarbeit haben jetzt die Möglichkeit, die Firmen-Kita flexibel zu nutzen. Die Öffnungszeiten sind auf eine 24h Betreuung ausgeweitet worden.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_32",
+      "page": 100,
+      "examCodes": [
+        "060301"
+      ],
+      "title": "Die Schließung der Kantine",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihren Firma sollen zukünftig nicht mehr in der Kantine essen können. Diese wird geschlossen. Stattdessen werden Essenmarken für verschiedene Restaurants in der Nähe ausgegeben.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_33",
+      "page": 102,
+      "examCodes": [],
+      "title": "Ihrer Firma sollen an der kostenfreien",
+      "prompt": "Ihrer Firma sollen an der kostenfreien",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_34",
+      "page": 102,
+      "examCodes": [],
+      "title": "Weiterbildung “Erfolgreich mit den Kun-",
+      "prompt": "Weiterbildung “Erfolgreich mit den Kun-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_35",
+      "page": 102,
+      "examCodes": [],
+      "title": "den kommunizieren” 2 Mal pro Jahr teil-",
+      "prompt": "den kommunizieren” 2 Mal pro Jahr teil-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_36",
+      "page": 102,
+      "examCodes": [],
+      "title": "nehmen, die in der Arbeitszeit stattfin-",
+      "prompt": "nehmen, die in der Arbeitszeit stattfin-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_37",
+      "page": 102,
+      "examCodes": [
+        "090201 --------- 090202"
+      ],
+      "title": "Büromöbel",
+      "prompt": "Alle Mitarbeitenden Ihrer Firma sollen ihre Überstunden durch Freizeit ausgleichen. Die dadurch eingesparten Mittel werden für die Anschaffung neuer Büromöbel verwendet.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_38",
+      "page": 102,
+      "examCodes": [
+        "090222"
+      ],
+      "title": "Elternzeit + Weiterbildungen",
+      "prompt": "Allen Kolleg*innen wurde mitgeteilt, dass sie während der Elternzeit entweder an Teambesprechungen oder an Weiterbildungen teilnehmen sollen. Der Grund dafür ist, dass sie den Kontakt zur Firma nicht verlieren.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_39",
+      "page": 102,
+      "examCodes": [
+        "100101"
+      ],
+      "title": "An Samstagen arbeiten",
+      "prompt": "Thema: \"An Samstagen arbeiten\"",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_40",
+      "page": 102,
+      "examCodes": [],
+      "title": "Ihrer Firma sollen aufgrund der guten",
+      "prompt": "Ihrer Firma sollen aufgrund der guten",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_41",
+      "page": 102,
+      "examCodes": [],
+      "title": "Auftragslage auch an Samstagen arbei-",
+      "prompt": "Auftragslage auch an Samstagen arbei-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_42",
+      "page": 102,
+      "examCodes": [],
+      "title": "ten. Diese Arbeitszeiten werden mit ei-",
+      "prompt": "ten. Diese Arbeitszeiten werden mit ei-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_43",
+      "page": 102,
+      "examCodes": [],
+      "title": "nem Zuschlag in Höhe von 120 Prozent",
+      "prompt": "nem Zuschlag in Höhe von 120 Prozent",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_44",
+      "page": 102,
+      "examCodes": [
+        "100201"
+      ],
+      "title": "Unternehmen vorstellen",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter Ihrer Firma sollen künftig in den Schulen der Region das Unternehmen vorstellen. Ziel dieser Maßnahme ist es, für das Ausbildungsangebot des Betriebs zu werben und neue Auszubildende zu gewinnen. Nicht alle ihn Team sind von dieser Idee begeistert. Mitarbeiter in Ihrer Firma sollen in den Schulen ihrer Region das Unternehmen vorstellen. Zeit ist, für das Ausbildungsangebot des Betriebs zu werben und neue Auszubildende zu gewinnen.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_45",
+      "page": 102,
+      "examCodes": [
+        "100221"
+      ],
+      "title": "Papierlose Lohnabrechnung",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma erhalten künftig keine Lohn- / Gehaltsabrechnungen mehr in Papierform, sondern können diese selbst online einsehen. Sie müssen diese ab sofort selbst von ihrem persönlichen Konto im Intranet herunterladen.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_46",
+      "page": 102,
+      "examCodes": [
+        "110101"
+      ],
+      "title": "Homeoffice und Büro wechseln",
+      "prompt": "Thema: \"Homeoffice und Büro wechseln\"",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_47",
+      "page": 103,
+      "examCodes": [],
+      "title": "sollen in Ihrer Firma zwischen Home-",
+      "prompt": "sollen in Ihrer Firma zwischen Home-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_48",
+      "page": 103,
+      "examCodes": [],
+      "title": "office und Büro wechseln. Dafür haben",
+      "prompt": "office und Büro wechseln. Dafür haben",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_49",
+      "page": 103,
+      "examCodes": [],
+      "title": "sie keinen eigenen Schreibtisch mehr,",
+      "prompt": "sie keinen eigenen Schreibtisch mehr,",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_50",
+      "page": 103,
+      "examCodes": [],
+      "title": "Arbeitsmaterial im Rollcontainer.",
+      "prompt": "Arbeitsmaterial im Rollcontainer.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_51",
+      "page": 103,
+      "examCodes": [
+        "110201"
+      ],
+      "title": "Obst – 5 Euro monatlich",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen für das bisher kostenfreie Obst monatlich 5 Euro bezahlen. Sie befinden sich in der Teeküche. Damit möchte die Firma die regionale Landwirtschaft der Stadt unterstützen.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_52",
+      "page": 103,
+      "examCodes": [
+        "110221"
+      ],
+      "title": "Dresscode",
+      "prompt": "Alle Mitarbeitenden Ihrer Firma sollen einen Dresscode anhalten und formelle Kleidung statt Jeans und Sportschuhe tragen.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_53",
+      "page": 103,
+      "examCodes": [
+        "120101"
+      ],
+      "title": "Fortbildung 5 Mal / Jahr",
+      "prompt": "Thema: \"Fortbildung 5 Mal / Jahr\"",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_54",
+      "page": 103,
+      "examCodes": [],
+      "title": "Ihrer Firma können fünfmal pro Jahr an",
+      "prompt": "Ihrer Firma können fünfmal pro Jahr an",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_55",
+      "page": 103,
+      "examCodes": [],
+      "title": "einer Weiterbildung teilnehmen. Die",
+      "prompt": "einer Weiterbildung teilnehmen. Die",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_56",
+      "page": 103,
+      "examCodes": [],
+      "title": "Weiterbildung sollen sie selbst bezahlen,",
+      "prompt": "Weiterbildung sollen sie selbst bezahlen,",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_57",
+      "page": 103,
+      "examCodes": [],
+      "title": "aber sie findet während der Arbeitszeit",
+      "prompt": "aber sie findet während der Arbeitszeit",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_58",
+      "page": 103,
+      "examCodes": [
+        "120201"
+      ],
+      "title": "Englisch sprechen während der Arbeitszeit",
+      "prompt": "Alle Mitarbeitenden sollen zukünftig ausschließlich Englisch miteinander sprechen, weil das Unternehmen einen neuen Eigentümer aus Großbritannien hat. Intensive Englischkurse werden während der Arbeitszeit angeboten.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_59",
+      "page": 103,
+      "examCodes": [
+        "120221"
+      ],
+      "title": "4- Tage-Woche – 10 Stunden pro Tag",
+      "prompt": "Alle Mitarbeitenden sollen künftig vier Tage pro Woche arbeiten. Dafür wird der Arbeitstag von acht auf zehn Stunden erhöht. Aber sie bekommen einen zusätzlichen freien Tag. Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen zukünftig nur noch an vier Tagen pro Woche arbeiten. Dafür wird die Arbeitszeit an den anderen Tagen auf zehn Stunden erhöht.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_60",
+      "page": 104,
+      "examCodes": [
+        "130101 --------- 130102 -------- 130201"
+      ],
+      "title": "Verpflichtende Konfliktmana-",
+      "prompt": "Thema: \"Verpflichtende Konfliktmana-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_61",
+      "page": 104,
+      "examCodes": [],
+      "title": "Ihrem Unternehmen sollen an einem Se-",
+      "prompt": "Ihrem Unternehmen sollen an einem Se-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_62",
+      "page": 104,
+      "examCodes": [],
+      "title": "minar teilnehmen, um die Kommunika-",
+      "prompt": "minar teilnehmen, um die Kommunika-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_63",
+      "page": 104,
+      "examCodes": [],
+      "title": "tion und das Arbeitsklima im Unterneh-",
+      "prompt": "tion und das Arbeitsklima im Unterneh-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_64",
+      "page": 104,
+      "examCodes": [
+        "130301"
+      ],
+      "title": "Kurze Kleidung ist verboten",
+      "prompt": "Allen Mitarbeiterinnen und Mitarbeiter in Ihrer Firma ist es im Sommer nicht erlaubt, unangemessen kurze Kleidung bei der Arbeit zu tragen. Außerdem sollten kurze Hosen, Miniröcke und ärmellose Oberteile nicht getragen werden.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_65",
+      "page": 104,
+      "examCodes": [
+        "130321"
+      ],
+      "title": "Azubi-Betreuung",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen ab sofort in die Betreuung der Auszubildenden aktiver eingebunden werden und dazu einen Plan erstellen, wer welche Aufgaben übernimmt.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_66",
+      "page": 104,
+      "examCodes": [
+        "140301"
+      ],
+      "title": "Mehr Fortbildungen",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter sollen mehr Fortbildungen besuchen. Für jede absolvierte Fortbildung erhalten sie Punkte, die später gegen Gutscheine (z. B. für Freizeitangebote oder Einkaufsgutscheine) eingetauscht werden können.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_67",
+      "page": 104,
+      "examCodes": [
+        "140321"
+      ],
+      "title": "Kita am Freitag geschlossen",
+      "prompt": "Alle Mitarbeiter und Mitarbeiterinnen in Ihrer Firma sollen freitags für eine private Kinderbetreuung sorgen. Die Firmen-Kita ist ab sofort an diesem Tag wegen Personalmangels geschlossen.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_68",
+      "page": 104,
+      "examCodes": [
+        "150301"
+      ],
+      "title": "Gleitzeit wird abgeschafft",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter sollen von 8:30 bis 17 arbeiten. Gleitzeit wird abgeschafft.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_69",
+      "page": 104,
+      "examCodes": [
+        "150321"
+      ],
+      "title": "Weiterbildungen ausschließlich online",
+      "prompt": "Die Geschäftsleitung Ihrer Firma hat beschlossen, dass alle Mitarbeiterinnen und Mitarbeiter im nächsten Jahr an einer Weiterbildung teilnehmen sollen. Dabei werden ausschließlich Online-Kurse berücksichtigt.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_70",
+      "page": 105,
+      "examCodes": [
+        "160201"
+      ],
+      "title": "Betriebsausflug",
+      "prompt": "Der diesjährige Betriebsausflug soll an einem Samstag stattfinden. Die Teilnahme ist Pflicht. Dafür können alle Mitarbeiterinnen und Mitarbeiter innerhalb der folgenden zwei Wochen einen freien Tag unter der Woche nehmen.",
+      "pairedBeschwerde": "Mangelhafte Lieferung ----------------- Beschwerde Wein+Saft"
+    },
+    {
+      "id": "forum_71",
+      "page": 105,
+      "examCodes": [
+        "160201"
+      ],
+      "title": "Homeoffice, privater Laptop",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter sollen die Möglichkeit bekommen, zukünftig ein bis zwei Tage pro Woche von zu Hause aus zu arbeiten. Sie sollen dafür ihre privaten Laptops benutzen.",
+      "pairedBeschwerde": "Mangelhafte Lieferung ----------------- Beschwerde Wein+Saft"
+    },
+    {
+      "id": "forum_72",
+      "page": 105,
+      "examCodes": [
+        "160221"
+      ],
+      "title": "Videokamera, Online-Meetings",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen während der Online- Konferenzen ständig ihre Kamera eingeschaltet lassen. Dies soll die Zusammenarbeit angenehmer machen und aktive Teilnahme fördern.",
+      "pairedBeschwerde": "Mangelhafte Lieferung ----------------- Beschwerde Wein+Saft"
+    },
+    {
+      "id": "forum_73",
+      "page": 105,
+      "examCodes": [
+        "160221"
+      ],
+      "title": "Urlaubssperre wegen des Großauftrags",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen im August und September wegen eines Großauftrags keinen Urlaub machen. Als Dankeschön gibt es einen Bonus von 500 €. (Es wurde vorgeschlagen, als Ausgleich für Urlaub eine Geldprämie in Höhe von 500 € zu zahlen.)",
+      "pairedBeschwerde": "Mangelhafte Lieferung ----------------- Beschwerde Wein+Saft"
+    },
+    {
+      "id": "forum_74",
+      "page": 105,
+      "examCodes": [
+        "170101 --------- 170201"
+      ],
+      "title": "Überstunden durch Freizeit ausgleichen",
+      "prompt": "Die Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen ihre Überstunden zukünftig in Form von Freizeit ausgleichen. Die Absprache mit der Abteilungsleitung ist erforderlich. Eine Auszahlung ist nicht mehr möglich.",
+      "pairedBeschwerde": "Spülmaschine ------------------ Beschwerde Malerarbeit"
+    },
+    {
+      "id": "forum_75",
+      "page": 105,
+      "examCodes": [
+        "170101 --------- 170201"
+      ],
+      "title": "Kurzarbeit",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen aufgrund der schlechten Auftragslage ab sofort in Kurzarbeit gehen. Die Arbeitszeit wird für die gesamte Belegschaft um 50% verringert.",
+      "pairedBeschwerde": "Spülmaschine ------------------ Beschwerde Malerarbeit"
+    },
+    {
+      "id": "forum_76",
+      "page": 105,
+      "examCodes": [
+        "170221"
+      ],
+      "title": "Abdeckung zwischen Weihnachten und Neujahr",
+      "prompt": "Alle Mitarbeitenden Ihrer Firma sollen auf zwei Tage ihres Urlaubs verzichten, damit alle Betriebsferien zwischen Weihnachten und Neujahr abgedeckt sind.",
+      "pairedBeschwerde": "Spülmaschine ------------------ Beschwerde Malerarbeit"
+    },
+    {
+      "id": "forum_77",
+      "page": 105,
+      "examCodes": [
+        "170221"
+      ],
+      "title": "Innenhof gestalten",
+      "prompt": "Alle Mitarbeitenden Ihrer Firma sollen dabei helfen, den Innenhof als Aufenthaltsbereich für die Pause zu gestalten. Sie sollen ihn auch am Wochenende und in ihrer Freizeit pflegen.",
+      "pairedBeschwerde": "Spülmaschine ------------------ Beschwerde Malerarbeit"
+    },
+    {
+      "id": "forum_78",
+      "page": 105,
+      "examCodes": [
+        "180101 --------- 180201"
+      ],
+      "title": "Umweltschutz",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen motiviert werden, aus Gründen des Umweltschutzes ab sofort das Auto stehenzulassen. Dafür erhalten sie ein kostenfreies Jahres-Abo für Bus und Bahn.",
+      "pairedBeschwerde": "Webseite --------------- Angebot Autovermie- tung"
+    },
+    {
+      "id": "forum_79",
+      "page": 105,
+      "examCodes": [
+        "180101 --------- 180201"
+      ],
+      "title": "Ein Urlaubstag für Fortbildungen",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sollen ab dem kommenden Jahr für Fortbildungen einen Urlaubstag nehmen. Bezahlt werden die Fortbildungen aber weiterhin von der Firma.",
+      "pairedBeschwerde": "Webseite --------------- Angebot Autovermie- tung"
+    },
+    {
+      "id": "forum_80",
+      "page": 105,
+      "examCodes": [
+        "180221"
+      ],
+      "title": "Papierverbrauch",
+      "prompt": "Alle Mitarbeitenden Ihrer Firma müssen Papier sparen. Bis dahin wird eine Begrenzung des Drucker- und Papierverbrauchs festgelegt, um Umwelt zu schützen. Das Unternehmen hat beschlossen, in Zukunft aus Gründen des Umweltschutzes den Papierverbrauch im Unternehmen zu minimieren und die Anzahl der Kopien pro Mitarbeiter zu limitieren.",
+      "pairedBeschwerde": "Webseite --------------- Angebot Autovermie- tung"
+    },
+    {
+      "id": "forum_81",
+      "page": 105,
+      "examCodes": [
+        "180221"
+      ],
+      "title": "Kleidung spenden",
+      "prompt": "Alle Mitarbeitenden Ihrer Firma können sich auf Wunsch an einer Sammelaktion für Kinderkleidung beteiligen. Der gesamte Erlös kommt einer Spende zugute.",
+      "pairedBeschwerde": "Webseite --------------- Angebot Autovermie- tung"
+    },
+    {
+      "id": "forum_82",
+      "page": 106,
+      "examCodes": [
+        "190101 ------------ 190201"
+      ],
+      "title": "Firmenausflug mit eigenem Es-",
+      "prompt": "Thema: \"Firmenausflug mit eigenem Es-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_83",
+      "page": 106,
+      "examCodes": [],
+      "title": "Ihrer Firma müssen Essen für einen Be-",
+      "prompt": "Ihrer Firma müssen Essen für einen Be-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_84",
+      "page": 106,
+      "examCodes": [],
+      "title": "triebsausflug mitbringen. Sie müssen das",
+      "prompt": "triebsausflug mitbringen. Sie müssen das",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_85",
+      "page": 106,
+      "examCodes": [],
+      "title": "Essen , das sie gerne essen, selbst zube-",
+      "prompt": "Essen, das sie gerne essen, selbst zube-",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_86",
+      "page": 106,
+      "examCodes": [],
+      "title": "reiten und mitbringen. Die Firma möchte",
+      "prompt": "reiten und mitbringen. Die Firma möchte",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_87",
+      "page": 106,
+      "examCodes": [],
+      "title": "Alle sollen das Essen mitbringen. Firma",
+      "prompt": "Alle sollen das Essen mitbringen. Firma",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_88",
+      "page": 106,
+      "examCodes": [
+        "190221"
+      ],
+      "title": "Geschäftsreisen. Bahn anstelle des eigenen Autos",
+      "prompt": "Alle Mitarbeiterinnen und Mitarbeiter in Ihrer Firma sind angehalten, für Geschäftsreisen vermehrt Verkehrsmittel wie die Bahn anstelle des eigenen Autos zu nutzen.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_89",
+      "page": 106,
+      "examCodes": [
+        "200101",
+        "200201 --------- 200202"
+      ],
+      "title": "Keine Handys in der Großküche",
+      "prompt": "Sie arbeiten in einer großen Küche. Aus hygienischen Gründen können Sie keine Mobiltelefone verwenden - sie müssen in einer Spind (Zelle) geschlossen werden.",
+      "pairedBeschwerde": ""
+    },
+    {
+      "id": "forum_90",
+      "page": 106,
+      "examCodes": [
+        "200221"
+      ],
+      "title": "Energie sparen",
+      "prompt": "Die Firma soll Energie sparen und weniger heizen. Auf Firmenkosten werden die Fleecejacken angeschafft. In der Firma soll Energie gespart und nicht mehr so viel geheizt werden. Im Winter können die Mitarbeitenden, wenn ihnen zu kalt ist, in Winterkleidung ( Fleece Jacke von der Firma) im Büro arbeiten.",
+      "pairedBeschwerde": ""
+    }
+  ],
+  "sampleForumsbeitrag": "Liebe Kolleginnen und Kollegen, viele von Ihnen wissen wahrscheinlich schon, dass die Firma vorhat, einen Fitnessraum für uns zu bauen. Wenn man den Raum dann auch nutzen möchte, muss man eine monatliche Gebühr dafür bezahlen. Einerseits halte ich es echt für eine gute Idee, dass wir in unseren Pausen etwas für die Gesundheit machen können. Meistens sitzen wir den ganzen Tag, deshalb würde uns ein bisschen Bewegung mit Sicherheit guttun. Andererseits bin ich mir unsicher, wie viele von uns dieses Angebot wirklich nutzen würden. Es gibt auch noch ein paar Fragen, die für mich offen sind: Mich würde interessieren, wo wir z.B. duschen können und auch, wie hoch die monatliche Gebühr genau ist. Persönlich halte ich diesen Raum also für keine gute Idee. Ich frage mich, ob man mit dem Geld nicht etwas Besseres machen könnte. Ваше имя.",
+  "checklist": [
+    {
+      "id": "anrede",
+      "label": "Anrede (einheitlich: Siezen ODER Duzen!)",
+      "hint": "Liebe Kolleginnen und Kollegen, / Hallo zusammen,"
+    },
+    {
+      "id": "einleitung",
+      "label": "Einleitung & Thema nennen",
+      "hint": "Ich habe gehört / gelesen, dass unsere Firma plant, ..."
+    },
+    {
+      "id": "meinung",
+      "label": "Eigene Meinung klar formulieren",
+      "hint": "Meiner Meinung nach ... / Ich bin dafür / dagegen, weil ..."
+    },
+    {
+      "id": "vorteil",
+      "label": "Mindestens 1 Vorteil (+ eigene Erfahrung)",
+      "hint": "Einerseits ... / Ein Vorteil ist, dass ..."
+    },
+    {
+      "id": "nachteil",
+      "label": "Mindestens 1 Nachteil / Gegenargument",
+      "hint": "Andererseits ... / Dagegen spricht allerdings, dass ..."
+    },
+    {
+      "id": "vorschlag",
+      "label": "Konkreter Vorschlag / Kompromiss",
+      "hint": "Deshalb schlage ich vor, dass ... / Man könnte eine Testphase einführen."
+    },
+    {
+      "id": "schluss",
+      "label": "Schlusssatz & Grußformel",
+      "hint": "Was denken Sie darüber? / Mit freundlichen Grüßen"
+    }
+  ]
+}

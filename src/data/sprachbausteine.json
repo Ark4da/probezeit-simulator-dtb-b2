@@ -1,0 +1,2492 @@
+{
+  "teil1": [
+    {
+      "id": "sb_t1_p80_1",
+      "page": 80,
+      "part": "teil1",
+      "header": "Sprachbausteine Teil 1 (вариант № 1)",
+      "title": "Bewerbung um ein Praktikum",
+      "variant": "вариант № 1",
+      "variantNumber": 1,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [],
+      "textWithGaps": "Sehr geehrte Damen und Herren,\n\nzunächst bedanke ich mich für das freundliche, informative Telefonat. Wie besprochen übersende ich Ihnen meine Bewerbungsunterlagen. Auf Ihrer Homepage habe ich mich bereits über das Ausbildungskonzept Ihrer Hotelkette informiert und bin {{46}}, in Ihrem Haus vielfältige Einblicke in die Arbeit eines Hotelkaufmannes erhalten zu können.\n\nIch arbeite sehr gerne mit Menschen zusammen. Teamfähigkeit und Flexibilität bringe ich als Voraussetzung mit und interessiere mich {{47}} die Abläufe in der Hotelverwaltung. Ein Praktikum in der Hotelbranche möchte ich deshalb absolvieren, {{48}} ich nicht nur im Umgang mit Menschen, {{49}} auch im Planen und Organisieren meine großen Stärken sehe.\n\nIch erwarte von diesem Praktikum, mein theoretisches Wissen durch praktische Erfahrung weiter vertiefen zu können, {{50}} mir dann mit meiner Berufswahl endgültig sicher zu sein. {{51}} überzeuge ich Sie in einem persönlichen Gespräch. Über eine Einladung würde ich mich sehr freuen. Mit freundlichen Grüßen\n\nAlexander Thiel",
+      "gaps": [
+        {
+          "number": 46,
+          "correctOption": "e",
+          "correctWord": "sicher"
+        },
+        {
+          "number": 47,
+          "correctOption": "d",
+          "correctWord": "für"
+        },
+        {
+          "number": 48,
+          "correctOption": "b",
+          "correctWord": "da"
+        },
+        {
+          "number": 49,
+          "correctOption": "f",
+          "correctWord": "sondern"
+        },
+        {
+          "number": 50,
+          "correctOption": "g",
+          "correctWord": "um"
+        },
+        {
+          "number": 51,
+          "correctOption": "a",
+          "correctWord": "Bestimmt"
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "word": "Bestimmt"
+        },
+        {
+          "id": "b",
+          "word": "da"
+        },
+        {
+          "id": "c",
+          "word": "Damit"
+        },
+        {
+          "id": "d",
+          "word": "für"
+        },
+        {
+          "id": "e",
+          "word": "sicher"
+        },
+        {
+          "id": "f",
+          "word": "sondern"
+        },
+        {
+          "id": "g",
+          "word": "um"
+        },
+        {
+          "id": "h",
+          "word": "Über"
+        },
+        {
+          "id": "i",
+          "word": "Wegen"
+        },
+        {
+          "id": "j",
+          "word": "Wie"
+        }
+      ]
+    },
+    {
+      "id": "sb_t1_p80_2",
+      "page": 80,
+      "part": "teil1",
+      "header": "Sprachbausteine Teil 1 (вариант № 1)( Новый варианта от 08.2024. Новые люки )",
+      "title": "Bewerbung um ein Praktikum",
+      "variant": "вариант № 1",
+      "variantNumber": 1,
+      "confidence": null,
+      "isNewVariant": true,
+      "versionDate": "08.20",
+      "greenNotes": [
+        "Новый варианта от 08.2024. Новые люки )"
+      ],
+      "textWithGaps": "Sehr geehrte Damen und Herren,\n\nzunächst bedanke ich mich für das freundliche, informative Telefonat. {{46}} besprochen übersende ich Ihnen meine Bewerbungsunterlagen. Auf Ihrer Homepage habe ich mich {{47}} über das Ausbildungskonzept Ihrer Hotelkette informiert und bin sicher, in Ihrem Haus vielfältige Einblicke in die Arbeit eines Hotelkaufmannes erhalten zu können. Ich arbeite sehr gerne mit Menschen zusammen. Teamfähigkeit und Flexibilität bringe ich als Voraussetzung mit und interessiere mich {{48}} die Abläufe in der Hotelverwaltung. Ein Praktikum in der Hotelbranche möchte ich deshalb absolvieren, {{49}} ich nicht nur im Umgang mit Menschen, sondern auch im Planen und Organisieren meine großen Stärken sehe.\n\nIch erwarte von diesem Praktikum, mein theoretisches Wissen durch praktische Erfahrung weiter vertiefen zu können, {{50}} mir dann mit meiner Berufswahl endgültig sicher zu sein. {{51}} überzeuge ich Sie in einem persönlichen Gespräch. Über eine Einladung würde ich mich sehr freuen. Mit freundlichen Grüßen\n\nAlexander Thiel",
+      "gaps": [
+        {
+          "number": 46,
+          "correctOption": "h",
+          "correctWord": "Wie"
+        },
+        {
+          "number": 47,
+          "correctOption": "i",
+          "correctWord": "bereits"
+        },
+        {
+          "number": 48,
+          "correctOption": "d",
+          "correctWord": "für"
+        },
+        {
+          "number": 49,
+          "correctOption": "b",
+          "correctWord": "da"
+        },
+        {
+          "number": 50,
+          "correctOption": "e",
+          "correctWord": "um"
+        },
+        {
+          "number": 51,
+          "correctOption": "a",
+          "correctWord": "Gerne"
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "word": "Gerne"
+        },
+        {
+          "id": "b",
+          "word": "da"
+        },
+        {
+          "id": "c",
+          "word": "Damit"
+        },
+        {
+          "id": "d",
+          "word": "für"
+        },
+        {
+          "id": "e",
+          "word": "um"
+        },
+        {
+          "id": "f",
+          "word": "Über"
+        },
+        {
+          "id": "g",
+          "word": "Wegen"
+        },
+        {
+          "id": "h",
+          "word": "Wie"
+        },
+        {
+          "id": "i",
+          "word": "bereits"
+        }
+      ]
+    },
+    {
+      "id": "sb_t1_p81_1",
+      "page": 81,
+      "part": "teil1",
+      "header": "Sprachbausteine Teil 1 (вариант №2)",
+      "title": "Arbeitsvertrag",
+      "variant": "вариант №2",
+      "variantNumber": 2,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [],
+      "textWithGaps": "Sehr geehrter Herr Salzmann,\n\nmeinen Arbeitsvertrag habe ich heute mit der Post erhalten und möchte mich hiermit herzlich bedanken. Ich habe ihn ausführlich geprüft und {{46}} haben sich noch einige Fragen ergeben. Bei meinem Vorstellungsgespräch hatte Frau Ott mir mündlich ein Jobticket zugesagt, das im Vertrag nicht erwähnt wird. Kann ich {{47}} fest mit dieser Zusatzleistung rechnen? Meine zweite Frage bezieht sich auf den Arbeitsort. Im Vertrag steht, {{48}} Mitarbeiter bei Bedarf auch an einem anderen Ort in Deutschland eingesetzt werden können. Gilt das auch für meine Stelle? Das war mir nicht bewusst und wäre {{49}} meiner familiären Situation momentan schwierig. {{50}} ich, wie Sie wissen, zwei schulpflichtige Kinder habe, wäre ein Umzug für meine Familie nicht möglich.\n\nIch freue mich auf Ihre Rückmeldung und schicke Ihnen den Vertrag unverzüglich unterschrieben zurück, {{51}} diese Punkte geklärt sind.\n\nIch freue mich auf meinen Arbeitsbeginn am 1. Juli.\n\nMit freundlichen Grüßen\n\nIrina Lopez",
+      "gaps": [
+        {
+          "number": 46,
+          "correctOption": "c",
+          "correctWord": "dabei"
+        },
+        {
+          "number": 47,
+          "correctOption": "f",
+          "correctWord": "dennoch"
+        },
+        {
+          "number": 48,
+          "correctOption": "e",
+          "correctWord": "dass"
+        },
+        {
+          "number": 49,
+          "correctOption": "a",
+          "correctWord": "aufgrund"
+        },
+        {
+          "number": 50,
+          "correctOption": "b",
+          "correctWord": "Da"
+        },
+        {
+          "number": 51,
+          "correctOption": "j",
+          "correctWord": "sobald"
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "word": "aufgrund"
+        },
+        {
+          "id": "b",
+          "word": "Da"
+        },
+        {
+          "id": "c",
+          "word": "dabei"
+        },
+        {
+          "id": "d",
+          "word": "Damit"
+        },
+        {
+          "id": "e",
+          "word": "dass"
+        },
+        {
+          "id": "f",
+          "word": "dennoch"
+        },
+        {
+          "id": "g",
+          "word": "Indem"
+        },
+        {
+          "id": "h",
+          "word": "Ob"
+        },
+        {
+          "id": "i",
+          "word": "Obwohl"
+        },
+        {
+          "id": "j",
+          "word": "sobald"
+        }
+      ]
+    },
+    {
+      "id": "sb_t1_p81_2",
+      "page": 81,
+      "part": "teil1",
+      "header": "Sprachbausteine Teil 1 (вариант №3)",
+      "title": "Arbeitsvertrag",
+      "variant": "вариант №3",
+      "variantNumber": 3,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [],
+      "textWithGaps": "Sehr geehrte Frau Klingenberg,\n\nvielen Dank für die positive Nachricht, bereits ab dem ersten März bei Ihnen anfangen zu dürfen. {{46}} freue ich mich wirklich sehr. In der Anlage sende ich Ihnen den unterschriebenen Arbeitsvertrag zurück. Nun bin ich gespannt auf die zukünftige Arbeit und den ersten Tag an meinem neuen Arbeitsplatz.\n\nAber bis {{47}} ist ja noch etwas Zeit und deshalb wollte ich Sie fragen, wie ich mich auf meine neue Tätigkeit vorbereiten kann. Vielleicht können Sie mir fachspezifische Internetseiten empfehlen, mit {{48}} Hilfe ich mich intensiver mit den Produkten vertraut machen kann.\n\nBei dem Vorstellungsgespräch sprachen Sie {{49}}, dass Sie mir die Arbeitskleidung zur Verfügung stellen.\n\nBenötigen Sie {{50}} meine Kleider- und Schuhgröße? Das erforderliche ärztliche Attest vom Gesundheitsamt bringe ich, {{51}} besprochen, zum Arbeitsantritt mit.\n\nSollten Sie sonst irgendetwas von mir benötigten, können Sie mich natürlich gern kontaktieren. Mit freundlichen Grüßen",
+      "gaps": [
+        {
+          "number": 46,
+          "correctOption": "g",
+          "correctWord": "Hierüber"
+        },
+        {
+          "number": 47,
+          "correctOption": "c",
+          "correctWord": "dahin"
+        },
+        {
+          "number": 48,
+          "correctOption": "e",
+          "correctWord": "deren"
+        },
+        {
+          "number": 49,
+          "correctOption": "d",
+          "correctWord": "davon"
+        },
+        {
+          "number": 50,
+          "correctOption": "b",
+          "correctWord": "dafür"
+        },
+        {
+          "number": 51,
+          "correctOption": "i",
+          "correctWord": "wie"
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "word": "Ansonsten"
+        },
+        {
+          "id": "b",
+          "word": "dafür"
+        },
+        {
+          "id": "c",
+          "word": "dahin"
+        },
+        {
+          "id": "d",
+          "word": "davon"
+        },
+        {
+          "id": "e",
+          "word": "deren"
+        },
+        {
+          "id": "f",
+          "word": "Dessen"
+        },
+        {
+          "id": "g",
+          "word": "Hierüber"
+        },
+        {
+          "id": "h",
+          "word": "Was"
+        },
+        {
+          "id": "i",
+          "word": "wie"
+        },
+        {
+          "id": "j",
+          "word": "Anbei"
+        }
+      ]
+    },
+    {
+      "id": "sb_t1_p82_1",
+      "page": 82,
+      "part": "teil1",
+      "header": "Sprachbausteine Teil 1 (вариант №3)( новая версия ) – 100%",
+      "title": "Arbeitsvertrag",
+      "variant": "вариант №3",
+      "variantNumber": 3,
+      "confidence": "100%",
+      "isNewVariant": true,
+      "versionDate": null,
+      "greenNotes": [
+        "новая версия )"
+      ],
+      "textWithGaps": "Sehr geehrte Frau Klingenberg,\n\nvielen Dank für die positive Nachricht, bereits zum ersten März bei Ihnen anfangen zu dürfen. Hierüber freue ich mich wirklich sehr. In der Anlage sende ich Ihnen den unterschriebenen Arbeitsvertrag {{46}}. Nun bin ich gespannt auf die zukünftige Arbeit und den ersten Tag an meinem neuen Arbeitsplatz.\n\nAber bis {{47}} ist ja noch etwas Zeit und deshalb wollte ich Sie fragen, wie ich mich auf meine neue Tätigkeit vorbereiten kann. Vielleicht können Sie mir fachspezifische Internetseiten empfehlen, mit {{48}} Hilfe ich mich intensiver mit den Produkten vertraut machen kann.\n\nBei dem Vorstellungsgespräch sprachen Sie {{49}}, dass Sie mir die Arbeitskleidung stellen. Benötigen Sie {{50}} meine Kleider- und Schuhgrößen?\n\nDas erforderliche ärztliche Attest vom Gesundheitsamt bringe ich, {{51}} besprochen, zum Arbeitsantritt mit.\n\nSollten Sie sonst irgendetwas von mir benötigen, können Sie mich natürlich gern kontaktieren. Mit freundlichen Grüßen\n\nPhilipp Kunz",
+      "gaps": [
+        {
+          "number": 46,
+          "correctOption": "g",
+          "correctWord": "zurück"
+        },
+        {
+          "number": 47,
+          "correctOption": "c",
+          "correctWord": "dahin"
+        },
+        {
+          "number": 48,
+          "correctOption": "e",
+          "correctWord": "deren"
+        },
+        {
+          "number": 49,
+          "correctOption": "d",
+          "correctWord": "davon"
+        },
+        {
+          "number": 50,
+          "correctOption": "b",
+          "correctWord": "dafür"
+        },
+        {
+          "number": 51,
+          "correctOption": "i",
+          "correctWord": "wie"
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "word": "Ansonsten"
+        },
+        {
+          "id": "b",
+          "word": "dafür"
+        },
+        {
+          "id": "c",
+          "word": "dahin"
+        },
+        {
+          "id": "d",
+          "word": "davon"
+        },
+        {
+          "id": "e",
+          "word": "deren"
+        },
+        {
+          "id": "f",
+          "word": "Dessen"
+        },
+        {
+          "id": "g",
+          "word": "zurück"
+        },
+        {
+          "id": "h",
+          "word": "Was"
+        },
+        {
+          "id": "i",
+          "word": "wie"
+        },
+        {
+          "id": "j",
+          "word": "Anbei"
+        }
+      ]
+    },
+    {
+      "id": "sb_t1_p82_2",
+      "page": 82,
+      "part": "teil1",
+      "header": "Sprachbausteine Teil 1 (вариант №3)( новая версия от 07.02.2025)",
+      "title": "Arbeitsvertrag",
+      "variant": "вариант №3",
+      "variantNumber": 3,
+      "confidence": null,
+      "isNewVariant": true,
+      "versionDate": "07.02.2025",
+      "greenNotes": [
+        "новая версия от 07.02.2025)"
+      ],
+      "textWithGaps": "Sehr geehrte Frau Klingenberg,\n\nvielen Dank für die positive Nachricht, bereits zum ersten März bei Ihnen anfangen zu dürfen. Hierüber freue ich mich wirklich sehr. In der Anlage sende ich Ihnen den unterschriebenen Arbeitsvertrag {{46}}. Nun bin ich gespannt auf die zukünftige Arbeit und den ersten Tag an meinem neuen Arbeitsplatz.\n\nAber bis {{47}} ist ja noch etwas Zeit und deshalb wollte ich Sie fragen, wie ich mich auf meine neue Tätigkeit vorbereiten kann. Vielleicht können Sie mir fachspezifische Internetseiten empfehlen, mit {{48}} Hilfe ich mich intensiver mit den Produkten vertraut machen kann.\n\nBei dem Vorstellungsgespräch sprachen Sie {{49}}, dass Sie mir die Arbeitskleidung stellen. Benötigen Sie {{50}} meine Kleider- und Schuhgrößen?\n\nDas erforderliche ärztliche Attest vom Gesundheitsamt bringe ich, {{51}} besprochen, zum Arbeitsantritt mit.\n\nSollten Sie sonst irgendetwas von mir benötigen, können Sie mich natürlich gern kontaktieren. Mit freundlichen Grüßen\n\nPhilipp Kunz",
+      "gaps": [
+        {
+          "number": 46,
+          "correctOption": "j",
+          "correctWord": "zurück"
+        },
+        {
+          "number": 47,
+          "correctOption": "d",
+          "correctWord": "dahin"
+        },
+        {
+          "number": 48,
+          "correctOption": "f",
+          "correctWord": "deren"
+        },
+        {
+          "number": 49,
+          "correctOption": "e",
+          "correctWord": "davon"
+        },
+        {
+          "number": 50,
+          "correctOption": "c",
+          "correctWord": "dafür"
+        },
+        {
+          "number": 51,
+          "correctOption": "i",
+          "correctWord": "wie"
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "word": "Anbei"
+        },
+        {
+          "id": "b",
+          "word": "Ansonsten"
+        },
+        {
+          "id": "c",
+          "word": "dafür"
+        },
+        {
+          "id": "d",
+          "word": "dahin"
+        },
+        {
+          "id": "e",
+          "word": "davon"
+        },
+        {
+          "id": "f",
+          "word": "deren"
+        },
+        {
+          "id": "g",
+          "word": "Dessen"
+        },
+        {
+          "id": "h",
+          "word": "Was"
+        },
+        {
+          "id": "i",
+          "word": "wie"
+        },
+        {
+          "id": "j",
+          "word": "zurück"
+        }
+      ]
+    },
+    {
+      "id": "sb_t1_p83_1",
+      "page": 83,
+      "part": "teil1",
+      "header": "Sprachbausteine Teil 1 (вариант №4)",
+      "title": "Kündigung",
+      "variant": "вариант №4",
+      "variantNumber": 4,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [],
+      "textWithGaps": "Sehr geehrter Herr Dr. Reinicke,\n\nhiermit kündige ich den mit Ihnen geschlossenen Arbeitsvertrag form- und fristgerecht {{46}} nächstmöglichen Datum.\n\nWie ich Ihnen in unserem persönlichen Gespräch erklärt habe, habe ich mir die Entscheidung nicht leicht gemacht. Da aber mein Mann von seiner Firma nach Berlin versetzt wurde, wird unsere gesamte Familie so bald wie {{47}} umziehen. Mir ist bewusst, dass ich eine dreimonatige Kündigungsfrist habe, aber dennoch bitte ich Sie um eine {{48}} Freistellung ab dem 15. des nächsten Monats. Für die lange Zeit, die ich in dieser Firma hatte, möchte ich mich {{49}} bei Ihnen bedanken. Ich habe viel in Ihrem Unternehmen gelernt und danke Ihnen für die {{50}} Unterstützung, die ich stets in der Firma erfahren habe.\n\nBitte bestätigen Sie mir den Erhalt meiner Kündigung {{51}} das Datum, zu dem der Arbeitsvertrag endet.\n\nMit freundlichen Grüßen\n\nIrina Kaspercik",
+      "gaps": [
+        {
+          "number": 46,
+          "correctOption": "j",
+          "correctWord": "zum"
+        },
+        {
+          "number": 47,
+          "correctOption": "c",
+          "correctWord": "möglich"
+        },
+        {
+          "number": 48,
+          "correctOption": "h",
+          "correctWord": "vorzeitige"
+        },
+        {
+          "number": 49,
+          "correctOption": "b",
+          "correctWord": "ausdrücklich"
+        },
+        {
+          "number": 50,
+          "correctOption": "a",
+          "correctWord": "anhaltende"
+        },
+        {
+          "number": 51,
+          "correctOption": "f",
+          "correctWord": "sowie"
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "word": "anhaltende"
+        },
+        {
+          "id": "b",
+          "word": "ausdrücklich"
+        },
+        {
+          "id": "c",
+          "word": "möglich"
+        },
+        {
+          "id": "d",
+          "word": "Nötig"
+        },
+        {
+          "id": "e",
+          "word": "Nur"
+        },
+        {
+          "id": "f",
+          "word": "sowie"
+        },
+        {
+          "id": "g",
+          "word": "Spätere"
+        },
+        {
+          "id": "h",
+          "word": "vorzeitige"
+        },
+        {
+          "id": "i",
+          "word": "Wegen"
+        },
+        {
+          "id": "j",
+          "word": "zum"
+        }
+      ]
+    },
+    {
+      "id": "sb_t1_p84_1",
+      "page": 84,
+      "part": "teil1",
+      "header": "Sprachbausteine Teil 1 (вариант №5)",
+      "title": "Probearbeiten",
+      "variant": "вариант №5",
+      "variantNumber": 5,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [],
+      "textWithGaps": "Sehr geehrte Fran Sabani,\n\nes freut mich sehr, dass ich in meinem Vorstellungsgespräch einen ersten positiven Eindruck hinterlassen habe und Sie mich {{46}} Probearbeiten einladen. Natürlich nutze ich sehr gern diese Gelegenheit, meine Fähigkeiten {{47}} Beweis zu stellen. Von den beiden Terminvorschlägen, die Sie mir geschickt haben, passt mir der nächste Dienstag am besten. Ich freue mich {{48}}, bei dieser Gelegenheit {{49}} einen ersten Einblick in die Arbeitsabläufe und Abteilungen in Ihrem Haus zu bekommen.\n\nStellen Sie mir die Arbeitskleidung für diesen Tag zur Verfügung oder soll ich selbst spezielle Kleidung mitbringen? Gibt es noch irgendwas, {{50}} ich vorher besorgen muss? Brauche ich {{51}} noch eine ärztliche Bescheinigung vom Gesundheitsamt?\n\nDanke im Voraus für eine kurze Beantwortung meiner Fragen.",
+      "gaps": [
+        {
+          "number": 46,
+          "correctOption": "j",
+          "correctWord": "zum"
+        },
+        {
+          "number": 47,
+          "correctOption": "g",
+          "correctWord": "unter"
+        },
+        {
+          "number": 48,
+          "correctOption": "f",
+          "correctWord": "darauf"
+        },
+        {
+          "number": 49,
+          "correctOption": "b",
+          "correctWord": "bereits или schon"
+        },
+        {
+          "number": 50,
+          "correctOption": "h",
+          "correctWord": "was"
+        },
+        {
+          "number": 51,
+          "correctOption": "c",
+          "correctWord": "eventuell"
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "word": "Worüber"
+        },
+        {
+          "id": "b",
+          "word": "bereits или schon"
+        },
+        {
+          "id": "c",
+          "word": "eventuell"
+        },
+        {
+          "id": "d",
+          "word": "In"
+        },
+        {
+          "id": "e",
+          "word": "Manchmal"
+        },
+        {
+          "id": "f",
+          "word": "darauf"
+        },
+        {
+          "id": "g",
+          "word": "unter"
+        },
+        {
+          "id": "h",
+          "word": "was"
+        },
+        {
+          "id": "i",
+          "word": "Noch"
+        },
+        {
+          "id": "j",
+          "word": "zum"
+        }
+      ]
+    },
+    {
+      "id": "sb_t1_p84_2",
+      "page": 84,
+      "part": "teil1",
+      "header": "Sprachbausteine Teil 1 (вариант №6)(тест №150321, 150301)",
+      "title": "Fragen zur Ausbildung",
+      "variant": "вариант №6",
+      "variantNumber": 6,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [
+        "№6)(тест №150321, 150301)"
+      ],
+      "textWithGaps": "Sehr geehrte Damen und Herren,\n\nich habe mich sehr darüber gefreut, dass ich meine Ausbildung {{46}} Kauffrau für Büromanagement im August in Ihrem Unternehmen beginnen kann.\n\nIch würde gern wissen, {{47}} die Ausbildung zeitlich organisiert ist. Im Vorstellungsgespräch teilten Sie mir mit, dass sich die theoretischen und praktischen Blöcke teilt. Im Gegensatz {{48}} praktischen Block müsste ich mir für die Zeit der Theorie ein Zimmer mieten. {{49}} wäre es wichtig, so schnell wie\n\nmöglich die Termine zu wissen. In diesem Zusammenhang möchte ich nachfragen, {{50}} es möglich wäre, dass die Firma für die Theoriephasen einen Zuschuss für die Miete bezahlt.\n\nAußerdem würde ich gern erfahren, wer mein Ansprechpartner {{51}} des praktischen Teils der Ausbildung sein wird.\n\nMit freundlichen Grüßen\n\nAnna Ivanova",
+      "gaps": [
+        {
+          "number": 46,
+          "correctOption": "k",
+          "correctWord": "zur"
+        },
+        {
+          "number": 47,
+          "correctOption": "g",
+          "correctWord": "wie"
+        },
+        {
+          "number": 48,
+          "correctOption": "j",
+          "correctWord": "zum"
+        },
+        {
+          "number": 49,
+          "correctOption": "b",
+          "correctWord": "Deshalb"
+        },
+        {
+          "number": 50,
+          "correctOption": "d",
+          "correctWord": "ob"
+        },
+        {
+          "number": 51,
+          "correctOption": "e",
+          "correctWord": "während"
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "word": "Dass"
+        },
+        {
+          "id": "b",
+          "word": "Deshalb"
+        },
+        {
+          "id": "c",
+          "word": "Innerhalb"
+        },
+        {
+          "id": "d",
+          "word": "ob"
+        },
+        {
+          "id": "e",
+          "word": "während"
+        },
+        {
+          "id": "f",
+          "word": "Weil"
+        },
+        {
+          "id": "g",
+          "word": "wie"
+        },
+        {
+          "id": "h",
+          "word": "Zu"
+        },
+        {
+          "id": "j",
+          "word": "zum"
+        },
+        {
+          "id": "k",
+          "word": "zur"
+        }
+      ]
+    },
+    {
+      "id": "sb_t1_p85_1",
+      "page": 85,
+      "part": "teil1",
+      "header": "Sprachbausteine Teil 1 (вариант №7)(тест №140321. 140301)",
+      "title": "Kündigung",
+      "variant": "вариант №7",
+      "variantNumber": 7,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [
+        "№7)(тест №140321. 140301)"
+      ],
+      "textWithGaps": "Sehr geehrte Frau Schneider,\n\nich teile Ihnen mit, dass ich mein Arbeitsverhältnis zum 31.03. fristgerecht kündige, weil mein Mann am 01.05. {{46}} einer neuen Tätigkeit in Süddeutschland beginnt und die ganze Familie im April dorthin umziehen wird. Dieser Schritt ist für mich nicht leicht, ich war {{47}} immer sehr gerne hier tätig.\n\nIch habe noch einige Fragen {{48}} den Formalitäten: Bitte teilen Sie mir mit, bis wann und wo ich den Firmenwagen abgeben und ob ich die Daten von meinem Firmenlaptop löschen soll. {{49}} bitte ich Sie um ein Zwischenzeugnis, da ich mich jetzt schon um eine neue Stelle bewerben möchte. Würden Sie mir bitte auch mitteilen, ob mir mein Arbeitszeugnis am letzten Arbeitstag ausgehändigt oder {{50}} Nachhinein zugeschickt wird?\n\nIch bedanke {{51}} für die interessante Zeit in Ihrem Unternehmen und die fruchtbare Zusammenarbeit.\n\nMit freundlichen Grüßen\n\nMelanie Sommer",
+      "gaps": [
+        {
+          "number": 46,
+          "correctOption": "h",
+          "correctWord": "mit"
+        },
+        {
+          "number": 47,
+          "correctOption": "i",
+          "correctWord": "nämlich"
+        },
+        {
+          "number": 48,
+          "correctOption": "j",
+          "correctWord": "zu"
+        },
+        {
+          "number": 49,
+          "correctOption": "b",
+          "correctWord": "Außerdem"
+        },
+        {
+          "number": 50,
+          "correctOption": "f",
+          "correctWord": "im"
+        },
+        {
+          "number": 51,
+          "correctOption": "g",
+          "correctWord": "mich"
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "word": "Am"
+        },
+        {
+          "id": "b",
+          "word": "Außerdem"
+        },
+        {
+          "id": "c",
+          "word": "Bis"
+        },
+        {
+          "id": "d",
+          "word": "Deshalb"
+        },
+        {
+          "id": "e",
+          "word": "Ihnen"
+        },
+        {
+          "id": "f",
+          "word": "im"
+        },
+        {
+          "id": "g",
+          "word": "mich"
+        },
+        {
+          "id": "h",
+          "word": "mit"
+        },
+        {
+          "id": "i",
+          "word": "nämlich"
+        },
+        {
+          "id": "j",
+          "word": "zu"
+        }
+      ]
+    },
+    {
+      "id": "sb_t1_p85_2",
+      "page": 85,
+      "part": "teil1",
+      "header": "Sprachbausteine Teil 1 (вариант №8)(тест №160201, 160221)",
+      "title": "Kündigung",
+      "variant": "вариант №8",
+      "variantNumber": 8,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [
+        "№8)(тест №160201, 160221)"
+      ],
+      "textWithGaps": "Sehr geehrte Damen und Herren,\n\nmit {{46}} Schreiben kündige ich form- und fristgerecht meinen Arbeitsvertrag zum 31.12.20xx. Ich habe mir diese Entscheidung nicht leichtgemacht, {{47}} ich sehr gerne bei der MillerFood GmbH gearbeitet habe.\n\n{{48}} leider sehe ich hier im Unternehmen keine Möglichkeiten, mich weiterzuentwickeln, und habe mich deshalb dazu entschlossen, eine Stelle in einem größeren Unternehmen anzunehmen.\n\nMir stehen noch vier Tage Resturlaub {{49}}. Da in unserer Abteilung kurz vor dem Jahresende sehr viel zu tun ist, würde ich vorschlagen, dass Sie mir diese Tage auszahlen und ich noch bis zum Jahresende arbeite.\n\nSollte das nicht möglich sein, ist mein letzter Arbeitstag der 23.12.20xx, da {{50}} 31.12.20xx auf einen Samstag fällt. Ich bitte um eine schriftliche Bestätigung über den Erhalt meiner Kündigung und den Bescheid, {{51}} wir mit den restlichen Urlaubstagen verfahren sollen.\n\nIch bedanke mich für die Zusammenarbeit!\n\nMit freundlichen Grüßen\n\nMarkus Stein",
+      "gaps": [
+        {
+          "number": 46,
+          "correctOption": "g",
+          "correctWord": "diesem"
+        },
+        {
+          "number": 47,
+          "correctOption": "c",
+          "correctWord": "da"
+        },
+        {
+          "number": 48,
+          "correctOption": "a",
+          "correctWord": "Aber/Doch"
+        },
+        {
+          "number": 49,
+          "correctOption": "j",
+          "correctWord": "zu"
+        },
+        {
+          "number": 50,
+          "correctOption": "f",
+          "correctWord": "der"
+        },
+        {
+          "number": 51,
+          "correctOption": "i",
+          "correctWord": "wie"
+        }
+      ],
+      "options": [
+        {
+          "id": "a",
+          "word": "Aber/Doch"
+        },
+        {
+          "id": "b",
+          "word": "Auf"
+        },
+        {
+          "id": "c",
+          "word": "da"
+        },
+        {
+          "id": "d",
+          "word": "Den"
+        },
+        {
+          "id": "e",
+          "word": "Dennoch"
+        },
+        {
+          "id": "f",
+          "word": "der"
+        },
+        {
+          "id": "g",
+          "word": "diesem"
+        },
+        {
+          "id": "h",
+          "word": "Wenn"
+        },
+        {
+          "id": "i",
+          "word": "wie"
+        },
+        {
+          "id": "j",
+          "word": "zu"
+        }
+      ]
+    }
+  ],
+  "teil2": [
+    {
+      "id": "sb_t2_p86",
+      "page": 86,
+      "part": "teil2",
+      "header": "Sprachbausteine Teil 2 (вариант №1)",
+      "title": "Stornierung des Auftrages mit Nr. RB 2876/20",
+      "variant": "вариант №1",
+      "variantNumber": 1,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [],
+      "textWithGaps": "Sehr geehrte Damen und Herren,\n\nnach dem Besuch Ihres Vertriebsmitarbeiters entschieden wir uns für {{52}} von zwei Kaffeevollautomaten für unsere Krankenhauskantine.\n\nUnsere Auftragserteilung erfolgte in KW 12. Wir {{53}} eine Auftragsbestätigung mit Liefertermin in KW 16.\n\n{{54}} der Lieferfrist haben wir Sie telefonisch mehrmals eindringlich darauf hingewiesen, dass wir die Maschinen dringend benötigen.\n\n{{55}} wir uns in KW 18 und haben die Lieferung immer noch nicht erhalten.\n\nWir räumen Ihnen letztmalig eine Lieferfrist bis Ablauf der KW 20 ein. Sollte die Ware bis dahin {{56}} sein, machen wir von unserem Widerrufsrecht Gebrauch und stornieren unsere Bestellung. Wir bitten um Ihr Verständnis.\n\nBitte schicken Sie uns umgehend eine {{57}}.\n\nMit freundlichen Grüßen\n\nEva Al Hossan",
+      "gaps": [
+        {
+          "number": 52,
+          "options": [
+            {
+              "id": "a",
+              "text": "einen Auftrag",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "eine Bestellung",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "eine Anforderung",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "options": [
+            {
+              "id": "a",
+              "text": "bekommen danach",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "bestellten dann",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "erhielten daraufhin",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "options": [
+            {
+              "id": "a",
+              "text": "Beim Verlauf",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "Nach Ablauf",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "Vor dem Zulauf",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 55,
+          "options": [
+            {
+              "id": "a",
+              "text": "Mittlerweile befinden",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "Zurzeit haben",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Zwischenzeitlich sind",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 56,
+          "options": [
+            {
+              "id": "a",
+              "text": "nicht eingetroffen",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "nicht erbracht",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "nicht erhalten",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 57,
+          "options": [
+            {
+              "id": "a",
+              "text": "schriftliche Auftragsbestätigung",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "schriftliche Kündigung",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "schriftliche Stellungnahme",
+              "isCorrect": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sb_t2_p87",
+      "page": 87,
+      "part": "teil2",
+      "header": "Sprachbausteine Teil 2 (вариант №1)",
+      "title": "Verspätete Lieferung des Auftrages mit Nr. RB 2876/20",
+      "variant": "вариант №1",
+      "variantNumber": 1,
+      "confidence": null,
+      "isNewVariant": true,
+      "versionDate": "07.20",
+      "greenNotes": [
+        "(Новый вариант от 07.2024). Изменили пункты 52 и 54",
+        "Тест от 07.02.2025",
+        "(Новый вариант от 07.2024). Изменили пункты 52 и 54 - 100%"
+      ],
+      "textWithGaps": "Sehr geehrte Damen und Herren,\n\nnach dem Besuch Ihres Vertriebsmitarbeiters entschieden wir uns für {{52}} von zwei Kaffeevollautomaten für unsere Krankenhauskantine.\n\nUnsere Auftragserteilung erfolgte in KW 12. Wir {{53}} eine Auftragsbestätigung mit Liefertermin in KW 16.\n\nNach Ablauf der Lieferfrist haben wir Sie telefonisch mehrmals eindringlich {{54}}, dass wir die Maschinen dringend benötigen.\n\n{{55}} wir uns in KW 18 und haben die Lieferung immer noch nicht erhalten.\n\nWir räumen Ihnen letztmalig eine Lieferfrist bis Ablauf der KW 20 ein. Sollte die Ware bis dahin {{56}} sein, machen wir von unserem Widerrufsrecht Gebrauch und stornieren unsere Bestellung. Wir bitten um Ihr Verständnis.\n\nBitte schicken Sie uns umgehend eine {{57}}.\n\nMit freundlichen Grüßen\n\nEva Al Hossan",
+      "gaps": [
+        {
+          "number": 52,
+          "options": [
+            {
+              "id": "a",
+              "text": "den Erwerb",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "den Verkauf",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "den Verleih",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "options": [
+            {
+              "id": "a",
+              "text": "bekommen danach",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "bestellten dann",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "erhielten daraufhin",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "options": [
+            {
+              "id": "a",
+              "text": "darauf hingewiesen",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "davor gewarnt",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "diesbezüglich gefragt",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 55,
+          "options": [
+            {
+              "id": "a",
+              "text": "Mittlerweile befinden",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "Zurzeit haben",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Zwischenzeitlich sind",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 56,
+          "options": [
+            {
+              "id": "a",
+              "text": "nicht eingetroffen",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "nicht erbracht",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "nicht erhalten",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 57,
+          "options": [
+            {
+              "id": "a",
+              "text": "schriftliche Auftragsbestätigung",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "schriftliche Kündigung",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "schriftliche Stellungnahme",
+              "isCorrect": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sb_t2_p88",
+      "page": 88,
+      "part": "teil2",
+      "header": "Sprachbausteine Teil 2 (вариант № 2)",
+      "title": "Ihre Beschwerde bezüglich des beschädigten Produktes",
+      "variant": "вариант № 2",
+      "variantNumber": 2,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [],
+      "textWithGaps": "Sehr geehrte Frau Janiashvilli,\n\nwir danken Ihnen für Ihr Schreiben, mit dem Sie uns auf die Schäden an der Bettcouch aufmerksam machen, die Sie bei uns gekauft haben. Wir haben {{52}} und teilen Ihre Ansicht. Offensichtlich ist bei unserer Qualitätskontrolle {{53}} worden. {{54}} hätte die Couch nicht ausgeliefert werden dürfen. Heute erhalten Sie das Ersatzprodukt, das beschädigte Möbelstück wird dann kostenlos mitgenommen. Wir bitten Sie, die entstandenen {{55}}, und wünschen Ihnen viel Vergnügen mit Ihrem neuen Sitzmöbel. Ihre Reklamation haben wir an die Abteilung für Qualitätssicherung weitergegeben, um sicherzustellen, dass solche Fehler zukünftig vermieden werden. Als kleines Dankeschön für Ihr Verständnis finden Sie anbei einen Gutschein {{56}} 50 Euro für Ihren nächsten Besuch in unserem Haus.\n\nWir würden uns freuen, Sie bald wieder in einer unserer Filialen {{57}}. Mit freundlichen Grüßen\n\nLudmilla Dombrowski Leiterin Kundenservice",
+      "gaps": [
+        {
+          "number": 52,
+          "options": [
+            {
+              "id": "a",
+              "text": "Ihren Auftrag angenommen",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "Ihre Bestellung erhalten",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Ihre Reklamation geprüft",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "options": [
+            {
+              "id": "a",
+              "text": "das Problem unbemerkt",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "der Mangel übersehen",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "der Schaden behoben",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "options": [
+            {
+              "id": "a",
+              "text": "Auf dieser Stelle",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "In diesem Zustand",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "Mit dieser Position",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 55,
+          "options": [
+            {
+              "id": "a",
+              "text": "Fehler zu beanstanden",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "Probleme zu berücksichtigen",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Unannehmlichkeiten zu entschuldigen",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 56,
+          "options": [
+            {
+              "id": "a",
+              "text": "für den Betrag von",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "in Höhe von",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "zum Preis von",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 57,
+          "options": [
+            {
+              "id": "a",
+              "text": "begrüßen zu dürfen",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "beobachten zu dürfen",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "besuchen zu dürfen",
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sb_t2_p89",
+      "page": 89,
+      "part": "teil2",
+      "header": "Sprachbausteine Teil 2 (вариант № 2)",
+      "title": "Ihre Beschwerde",
+      "variant": "вариант № 2",
+      "variantNumber": 2,
+      "confidence": null,
+      "isNewVariant": true,
+      "versionDate": null,
+      "greenNotes": [
+        "(Новый вариант)."
+      ],
+      "textWithGaps": "Sehr geehrte Frau Janiashvilli,\n\nvielen Dank für Ihr Schreiben, in dem Sie uns auf die Schäden an der bei uns bestellten Bettcouch hinweisen. Wir haben Ihre Reklamation anhand Ihrer mitgeschickten Fotos geprüft. Offensichtlich ist bei unserer Qualitätskontrolle {{52}} worden. Die Couch hätte {{53}} nicht ausgeliefert werden dürfen.\n\nSelbstverständlich erhalten Sie ein Ersatzprodukt, das beschädigte Möbelstück wird dann kostenlos mitgenommen. Wir bitten Sie, die entstandenen {{54}}. Rufen Sie uns gerne an und teilen Sie uns mit, zu welchem Termin wir die neue {{55}} sollen. Als Entschuldigung finden Sie anbei einen Gutschein {{56}} 50 Euro.\n\nWir würden uns freuen, Sie bald wieder in einer unserer Filialen {{57}}. Mit freundlichen Grüßen\n\nLudmilla Dombrowski",
+      "gaps": [
+        {
+          "number": 52,
+          "options": [
+            {
+              "id": "a",
+              "text": "das Problem verursacht",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "der Mangel übersehen",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "der Schaden behoben",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "options": [
+            {
+              "id": "a",
+              "text": "an diesen Ort",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "in diesem Zustand",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "zu diesem Zeitpunkt",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "options": [
+            {
+              "id": "a",
+              "text": "Fehler zu beanstanden",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "Probleme zu berücksichtigen",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Unannehmlichkeiten zu entschuldigen",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 55,
+          "options": [
+            {
+              "id": "a",
+              "text": "Bestellung aufnehmen",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "Bettcouch abholen",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Lieferung veranlassen",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 56,
+          "options": [
+            {
+              "id": "a",
+              "text": "für den Betrag von",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "in Höhe von",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "zum Preis von",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 57,
+          "options": [
+            {
+              "id": "a",
+              "text": "begrüßen zu dürfen",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "beobachten zu dürfen",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "besuchen zu dürfen",
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sb_t2_p90",
+      "page": 90,
+      "part": "teil2",
+      "header": "Sprachbausteine Teil 2 (вариант № 3)",
+      "title": "Zahlungserinnerung",
+      "variant": "вариант № 3",
+      "variantNumber": 3,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [],
+      "textWithGaps": "Sehr geehrter Herr Batic,\n\nIn Oktober haben wir in Ihrem Firmengebäude an der Heizungsanlage Reparaturarbeiten ausgeführt. Da wir {{52}} gehört haben, gehen wir davon aus, dass alles zu Ihrer Zufriedenheit war.\n\nAllerdings ist bislang für unsere Rechnung Nr. 2008/123 in Höhe von 2.746,- Euro leider keine {{53}}.\n\nFür den Fall, dass die Rechnung bei Ihnen verloren gegangen ist, senden wir Ihnen anbei eine neue mit der Bitte um {{54}}.\n\nDa der Betrag bereits am 31. Oktober {{55}} war, können wir Ihnen den eingeräumten Skonto von 2% leider nicht mehr {{56}}. Wir bitten um Verständnis. Sollten Sie die Rechnung {{57}} bezahlt haben, betrachten Sie dieses Schreiben bitte als gegenstandslos.\n\nMit freundlichen Grüßen\n\nIlka Desgrane (Heizung und Sanitär Resch)",
+      "gaps": [
+        {
+          "number": 52,
+          "options": [
+            {
+              "id": "a",
+              "text": "nichts Gegenteiliges",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "nur Anderes",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "viel Negatives",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "options": [
+            {
+              "id": "a",
+              "text": "Auszahlung veranlasst",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "Einzahlung gemacht",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Zahlung eingegangen",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "options": [
+            {
+              "id": "a",
+              "text": "nachfolgenden Betrag",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "schnellstmögliche Überweisung",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "zeitnahe Korrektur",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 55,
+          "options": [
+            {
+              "id": "a",
+              "text": "abgelaufen",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "fällig",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "verspätet",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 56,
+          "options": [
+            {
+              "id": "a",
+              "text": "gewähren",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "leisten",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "überreichen",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 57,
+          "options": [
+            {
+              "id": "a",
+              "text": "infolgedessen",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "währenddessen",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "zwischenzeitlich",
+              "isCorrect": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sb_t2_p91",
+      "page": 91,
+      "part": "teil2",
+      "header": "Sprachbausteine Teil 2 (вариант № 4)",
+      "title": null,
+      "variant": "вариант № 4",
+      "variantNumber": 4,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [],
+      "textWithGaps": "Sehr geehrte Damen und Herren,\n\nvielen Dank für Ihr Interesse an unseren Leistungen. Für den regelmäßigen Reinigungsservice Ihres Restaurants hatten wir Ihnen am 24.11. ein Angebot {{52}} unterbreitet. Wie aus der Übersicht auf der zweiten Seite hervorgeht, ist eine Reinigung Ihrer Räumlichkeiten auch am frühen Sonntagmorgen für uns selbstverständlich ohne Probleme machbar. Für diesen Service berechnen wir im Rahmen unserer Rabattaktion keinen Wochenendzuschlag. Hatten Sie schon die Möglichkeit, {{53}}? Bitte denken Sie daran, dass die erwähnte Rabattaktion nur noch bis Ende des Jahres {{54}}. Sollten Sie dazu noch Fragen haben, zögern Sie bitte nicht, sich mit uns {{55}}.Unsere Mitarbeiter im Kundenservice {{56}} Ihnen gerne jederzeit zur Verfügung. Wir freuen uns, Sie zukünftig {{57}} zu können.\n\nMit freundlichen Grüßen\n\nHelmuth Heidinger („Tiptop-Service \")",
+      "gaps": [
+        {
+          "number": 52,
+          "options": [
+            {
+              "id": "a",
+              "text": "aufgrund Ihrer Erfahrung",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "gemäß Ihren Wünschen",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "laut Ihrer Zusage",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "options": [
+            {
+              "id": "a",
+              "text": "das Angebot zu prüfen",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "die Chancen zu nutzen",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "die Gelegenheit zu bieten",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "options": [
+            {
+              "id": "a",
+              "text": "gültig ist",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "anerkannt wird",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "einlösbar bleibt",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 55,
+          "options": [
+            {
+              "id": "a",
+              "text": "in Kontakt zu treten",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "in Verbindung zu setzen",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "zur Verfügung zu stellen",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 56,
+          "options": [
+            {
+              "id": "a",
+              "text": "sind",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "stehen",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "stellen",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 57,
+          "options": [
+            {
+              "id": "a",
+              "text": "bei unseren Kunden besuchen",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "mit unseren Kunden begrüßen",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "zu unseren Kunden zählen",
+              "isCorrect": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sb_t2_p92",
+      "page": 92,
+      "part": "teil2",
+      "header": "Sprachbausteine Teil 2 (вариант № 5)",
+      "title": "Auftragsbestätigung",
+      "variant": "вариант № 5",
+      "variantNumber": 5,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [],
+      "textWithGaps": "Sehr geehrte Frau Mackbock,\n\nich danke Ihnen für Ihre Bestellung und bestätige hiermit die Zustellung des PKW Bulldog zum Preis von 1078 Euro zzgl. MwSt. an die von {{52}} Lieferadresse. Sollte die Ihre Rechnungsadresse nicht mit der Lieferadresse übereinstimmen, teilen Sie uns dies bitte bis spätestens 07.07 schriftlich mit.\n\nDie Rechnungszustellung erfolgt per Post. Bitte beachten Sie, dass wir bei Zahlung des Kaufpreises innerhalb von sieben Tagen nach Lieferung {{53}}. Ansonsten muss der Rechnungsbetrag bis 30 Tagen nach Wareneingang {{54}}. Die detaillierten Konditionen {{55}} unseren allgemeinen Geschäftsbedingungen auf der Rückseite dieser Auftragsbestätigung.\n\nBei Rückfragen steht Ihnen unser 24-Stunden-Service unter der Rufnummer 0175 545621 zur Verfügung. Bitte halten Sie hierzu Ihre {{56}}.\n\nWir versprechen Ihnen eine zuverlässige {{57}} und sind sicher, dass Sie mit unserem Produkt zufrieden sein werden.\n\nMit freundlichen Grüßen\n\nChristoph Sellert",
+      "gaps": [
+        {
+          "number": 52,
+          "options": [
+            {
+              "id": "a",
+              "text": "Ihnen angegebene",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "ihr angeordnete",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "mir angeführte",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "options": [
+            {
+              "id": "a",
+              "text": "drei Prozent Ermäßigung bezahlen",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "drei Prozent Rabatt wünschen",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "drei Prozent Skonto gewähren",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "options": [
+            {
+              "id": "a",
+              "text": "beglichen werden",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "dokumentiert werden",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "verhandelt werden",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 55,
+          "options": [
+            {
+              "id": "a",
+              "text": "entnehmen Sie bitte",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "erfahren Sie direkt",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "finden Sie gerne",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 56,
+          "options": [
+            {
+              "id": "a",
+              "text": "Auftragsnummer bereit",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "Kundennummer fest",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Rechnungsnummer an",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 57,
+          "options": [
+            {
+              "id": "a",
+              "text": "Ausführung Ihres Auftrags",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "Bearbeitung Ihrer Anfrage",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Durchführung Ihrer Arbeit",
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sb_t2_p93",
+      "page": 93,
+      "part": "teil2",
+      "header": "Sprachbausteine Teil 2 (вариант № 5)",
+      "title": "Auftragsbestätigung",
+      "variant": "вариант № 5",
+      "variantNumber": 5,
+      "confidence": null,
+      "isNewVariant": true,
+      "versionDate": null,
+      "greenNotes": [
+        "(Новый вариант). Изменили люк №55"
+      ],
+      "textWithGaps": "Sehr geehrte Frau Mackbock,\n\nich danke Ihnen für Ihre Bestellung und bestätige hiermit die Zustellung des PKW Bulldog zum Preis von 1078 Euro zzgl. MwSt. an die von {{52}} Lieferadresse. Sollte die Ihre Rechnungsadresse nicht mit der Lieferadresse übereinstimmen, teilen Sie uns dies bitte bis spätestens 07.07 schriftlich mit.\n\nDie Rechnungszustellung erfolgt per Post. Bitte beachten Sie, dass wir bei Zahlung des Kaufpreises innerhalb von sieben Tagen nach Lieferung {{53}}. Ansonsten muss der Rechnungsbetrag bis 30 Tagen nach Wareneingang {{54}}. Die detaillierten Konditionen {{55}} in unseren allgemeinen Geschäftsbedingungen auf der Rückseite unserer Auftragsbestätigung.\n\nBei Rückfragen steht Ihnen unser 24-Stunden-Service unter der Rufnummer 0175 345621 zur Verfügung. Bitte halten Sie hierzu Ihre {{56}}.\n\nWir versprechen Ihnen eine zuverlässige {{57}} und sind sicher, dass Sie mit unserem Produkt zufrieden sein werden.\n\nMit freundlichen Grüßen\n\nChristoph Sellert",
+      "gaps": [
+        {
+          "number": 52,
+          "options": [
+            {
+              "id": "a",
+              "text": "Ihnen angegebene",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "ihr angeordnete",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "mir angeführte",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "options": [
+            {
+              "id": "a",
+              "text": "3% Ermäßigung bezahlen",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "3% Rabatt wünschen",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "3% Skonto gewähren",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "options": [
+            {
+              "id": "a",
+              "text": "beglichen werden",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "dokumentiert werden",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "verhandelt werden",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 55,
+          "options": [
+            {
+              "id": "a",
+              "text": "erklären Sie",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "schreiben Sie",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "finden Sie gerne",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 56,
+          "options": [
+            {
+              "id": "a",
+              "text": "Auftragsnummer bereit",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "Kundennummer fest",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Rechnungsnummer an",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 57,
+          "options": [
+            {
+              "id": "a",
+              "text": "Ausführung Ihres Auftrags",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "Bearbeitung Ihrer Anfrage",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Durchführung Ihrer Arbeit",
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sb_t2_p94",
+      "page": 94,
+      "part": "teil2",
+      "header": "Sprachbausteine Teil 2 (вариант №6)(тест №150321, 150301)",
+      "title": "Angebot",
+      "variant": "вариант №6",
+      "variantNumber": 6,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [
+        "№6)(тест №150321, 150301)"
+      ],
+      "textWithGaps": "Sehr geehrte Damen und Herren,\n\nwir danken Ihnen für Ihre Anfrage vom 08.12.20xx und unterbreiten Ihnen {{52}} acht Schreibtischcontainer MV 17 WW weiß zum Preis von je 156,99 Euro netto. Ab einem Auftragswert von 900,00 Euro liefern wir frei Haus, ansonsten fällt eine Lieferpauschale {{53}} von 39,00 Euro an.\n\nGerne montieren wir die Möbel auch vor Ort. Die Kosten für den Aufbau {{54}} nach dem Warenwert und betragen 20% des Nettopreises. Natürlich besteht auch {{55}} die Ware in unserem Lager abzuholen und selbst aufzubauen.\n\n{{56}} ist 14 Tage bindend. Wir würden uns sehr freuen, {{57}} zu erhalten. Sollten Sie noch Fragen haben, stehen wir Ihnen gerne jederzeit zur Verfügung. Mit freundlichen Grüßen\n\nLars Walter",
+      "gaps": [
+        {
+          "number": 52,
+          "options": [
+            {
+              "id": "a",
+              "text": "folgendes Angebot",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "folgendes Ergebnis",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "folgende Informationen",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "options": [
+            {
+              "id": "a",
+              "text": "in Absprache",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "in Bezug",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "in Höhe",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "options": [
+            {
+              "id": "a",
+              "text": "belaufen sich",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "ergeben sich",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "richten sich",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 55,
+          "options": [
+            {
+              "id": "a",
+              "text": "die Absicht",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "die Option",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "die Verpflichtung",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 56,
+          "options": [
+            {
+              "id": "a",
+              "text": "Diese Anfrage",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "Dieses Angebot",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "Diese Bestellung",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 57,
+          "options": [
+            {
+              "id": "a",
+              "text": "Ihren Auftrag",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "Ihre Wünsche",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Ihr Verständnis",
+              "isCorrect": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sb_t2_p95",
+      "page": 95,
+      "part": "teil2",
+      "header": "Sprachbausteine Teil 2 ( вариант №7 )(тест №140321, 140301)",
+      "title": "Fehlerhafte Lieferung",
+      "variant": "вариант №7",
+      "variantNumber": 7,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [
+        ")(тест №140321, 140301)"
+      ],
+      "textWithGaps": "Sehr geehrter Herr Sonneberg,\n\nvielen Dank für die schnelle Bearbeitung unserer Bestellung vom 29.10.\n\nFür die Einrichtung unserer Pausenräume hatten wir zehn Sitzeckbänken in der Farbe Weiß bestellt. {{52}} Sie zehn Tische und für jede Sitzeinheit drei Stühle in der gleichen Farbe liefern. Leider entspricht die Lieferung nicht {{53}}. Zwei von den zehn Sitzeckbänken wurden in Braun geliefert. Von den 30 Stühlen haben ebenfalls fünf die falsche Farbe. Wir bitten Sie, die reklamierten Möbelstücke {{54}}.\n\nAußerdem weisen zwei Tische Kratzer an der Oberfläche auf. Wir würden die Tische trotzdem behalten, wenn Sie dafür einen entsprechenden {{55}}. Könnten Sie uns hierfür {{56}}?\n\nWir bitten um {{57}}. Für Rückfragen stehen wir Ihnen jederzeit zur Verfügung. Mit freundlichen Grüßen\n\nSonja Schmidt",
+      "gaps": [
+        {
+          "number": 52,
+          "options": [
+            {
+              "id": "a",
+              "text": "Dafür mussten",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "Daher konnten",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Dazu sollten",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "options": [
+            {
+              "id": "a",
+              "text": "unserem Angebot",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "unserem Vorschriften",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "unserer Bestellung",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "options": [
+            {
+              "id": "a",
+              "text": "gleich zurückzuschicken",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "schnellstmöglich auszutauschen",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "sofort zu reparieren",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 55,
+          "options": [
+            {
+              "id": "a",
+              "text": "Aufpreis anbieten",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "Preisnachlass gewähren",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "Rabatt fordern",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 56,
+          "options": [
+            {
+              "id": "a",
+              "text": "ein Angebot unterbreiten",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "ein Gutachten erstellen",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "eine Empfehlung geben",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 57,
+          "options": [
+            {
+              "id": "a",
+              "text": "baldige Bezahlung",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "gleichzeitige Stornierung",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "umgehende Antwort",
+              "isCorrect": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sb_t2_p96",
+      "page": 96,
+      "part": "teil2",
+      "header": "Sprachbausteine Teil 2 ( вариант №8 )(тест №160201, 160221)",
+      "title": "Beschwerde",
+      "variant": "вариант №8",
+      "variantNumber": 8,
+      "confidence": null,
+      "isNewVariant": false,
+      "versionDate": null,
+      "greenNotes": [
+        ")(тест №160201, 160221)"
+      ],
+      "textWithGaps": "Sehr geehrter Herr Vogel,\n\nwie Sie uns in {{52}} vom 08.08.20xx mitteilten, sollten wir unsere bestellte Ware bis zum 20.08.20xx erhalten. Leider ist sie bis heute nicht bei uns eingetroffen. Das hat uns sehr überrascht, da die Zusammenarbeit mit Ihrer Firma bisher immer {{53}} hat.\n\nWir hatten unserem Kunden die Fertigstellung des Büros bis Ende August zugesagt und können {{54}} nun nicht halten, was uns sehr ärgert.\n\nDeshalb bitten wir Sie, uns umgehend darüber zu informieren, wann die Möbelstücke definitiv geliefert werden, damit wir unserem Kunden eine {{55}} machen können.\n\nZusätzlich möchten wir darauf hinweisen, dass wir unserem Kunden {{56}} einen Rabatt von 10% gewähren. Diesen Betrag werden wir von Ihrer {{57}}.\n\nMit freundlichen Grüßen\n\nJogi Paulsen",
+      "gaps": [
+        {
+          "number": 52,
+          "options": [
+            {
+              "id": "a",
+              "text": "Ihrer Auftragsbestätigung",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "(—)",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "(—)",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 53,
+          "options": [
+            {
+              "id": "a",
+              "text": "(—)",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "(—)",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "problemlos funktioniert",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 54,
+          "options": [
+            {
+              "id": "a",
+              "text": "dieses Versprechen",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "(—)",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "(—)",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 55,
+          "options": [
+            {
+              "id": "a",
+              "text": "(—)",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "(—)",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "verbindliche Auskunft",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 56,
+          "options": [
+            {
+              "id": "a",
+              "text": "aufgrund des Zeitverzugs",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "(—)",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "(—)",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 57,
+          "options": [
+            {
+              "id": "a",
+              "text": "(—)",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "(—)",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "Rechnungssumme abziehen",
+              "isCorrect": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

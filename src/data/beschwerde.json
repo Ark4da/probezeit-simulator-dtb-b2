@@ -1,0 +1,1246 @@
+{
+  "tasks": [
+    {
+      "id": "beschwerde_p66",
+      "page": 66,
+      "section": "Lesen und Schreiben (Beschwerde)",
+      "header": "Lesen und Schreiben Teil Beschwerde (вариант № 1) – 100%",
+      "variant": "вариант № 1",
+      "variantNumber": 1,
+      "confidence": "100%",
+      "topic": "Putzdienst / Reinigung",
+      "hasNewVariant": true,
+      "greenNotes": [],
+      "questions": [
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Herr Lassner",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "möchte seine Rechnung nicht begleichen.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "ist mit der Sauberkeit im Büro nicht zufrieden.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "will nur die geleisteten Stunden bezahlen.",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Der Putzdienst",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "hält die Arbeitszeit ein. / hat flexible Einsatzzeiten.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "hat zu wenig Stunden gearbeitet.",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "möchte einen neuen Vertrag.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Der Putzdienst",
+          "isNewVariant": true,
+          "variantLabel": "Новый вариант от 21.12.24",
+          "options": [
+            {
+              "id": "a",
+              "text": "hält die Arbeitszeit nicht ein.",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "hat zu wenig Zeit.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "möchte einen neuen Vertrag.",
+              "isCorrect": false
+            }
+          ]
+        }
+      ],
+      "colleagueEmail": {
+        "greeting": "Hallo,",
+        "closing": "Gruß",
+        "sender": "Heike",
+        "text": "Hallo,\ngerade habe ich die angehängte Mail von der Firma Huber GmbH gelesen und bin schockiert. Ich verstehe den Ärger von Herrn Lassner, kann aber kaum glauben, was er da schreibt. Bitte sprich mal mit unseren Leuten und kläre, was da los ist, und antworte dann Herrn Lassner. Es ist ganz wichtig, dass du ihm zusagst, dass so etwas nie wieder vorkommen wird. Gib ihm auch einen Rabatt auf die nächste Rechnung in Höhe von 20 %. Wir dürfen die Firma mit diesem großen Auftrag keinesfalls als Kunden verlieren. Danke dir und schönen Feierabend!\nGruß\nHeike",
+        "underlinedKeyPoints": [
+          "Bitte sprich mal mit unseren Leuten und kläre, was da los ist",
+          "wichtig, dass du ihm zusagst",
+          "so etwas nie wieder vorkommen wird.",
+          "einen Rabatt auf die nächste Rechnung in Höhe von 20 %.",
+          "keinesfalls als Kunden verlieren."
+        ]
+      },
+      "customerComplaint": {
+        "greeting": "Sehr geehrte Frau Woller,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": "Theo Lassner",
+        "text": "Sehr geehrte Frau Woller,\nleider muss ich mich heute mit einer Beschwerde an Sie wenden. Wir haben einen Vertrag mit Ihrer Firma für die Reinigung unserer Büroräume. In diesem Vertrag sind täglich 3 Stunden Arbeit bei uns festgelegt, und zwar von 6.00 Uhr bis 9.00 Uhr morgens.\n\nIn den letzten zwei Wochen war unsere Sekretärin einige Male bereits vor 9 Uhr im Büro, von Ihrem Putzdienst war aber niemand zu sehen. Wie kann das sein?\n\nWenn wir 3 Stunden bezahlen, erwarten wir auch, dass Ihr Personal drei Stunden bei uns arbeitet. Wenn Sie für die Reinigung unserer Räume weniger als die vereinbarte Zeit benötigen, sollten Sie uns darüber informieren, damit wir den Vertrag ändern.\n\nIch bitte um umgehende Stellungnahme und natürlich die Angleichung der Rechnung an die tatsächlich geleisteten Arbeitsstunden.\nMit freundlichen Grüßen\nTheo Lassner",
+        "underlinedKeyPoints": [
+          "sind täglich 3 Stunden Arbeit",
+          "von 6.00 Uhr bis 9.00 Uhr",
+          "Putzdienst war aber niemand zu sehen.",
+          "uns darüber informieren, damit wir den Vertrag ändern.",
+          "die Angleichung",
+          "an die tatsächlich geleisteten Arbeitsstunden."
+        ]
+      },
+      "sampleSolution": {
+        "greeting": "Sehr geehrter Herr Lassner,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": null,
+        "text": "Sehr geehrter Herr Lassner,\nvielen Dank für Ihre Rückmeldung von gestern. Wir bedauern die entstandenen Unannehmlichkeiten sehr und bitten um Entschuldigung. Heute wurde mit unseren Mitarbeitern gesprochen und herausgefunden, dass der Grund dafür war, dass unser Dienstfahrzeug in Inspektion war. Deswegen mussten die Mitarbeiter 15 Minuten früher die Arbeit verlassen, um die öffentlichen Verkehrsmittel nicht zu verpassen. Wir möchten Ihnen versichern, dass sich diese Situation nicht wiederholen wird. Natürlich möchten wir Sie als treuen Kunden behalten, deswegen bieten wir Ihnen einen Rabatt auf die nächste Rechnung in Höhe von 20% an.\n\nWir freuen uns weiterhin auf eine Zusammenarbeit.\nMit freundlichen Grüßen"
+      }
+    },
+    {
+      "id": "beschwerde_p67",
+      "page": 67,
+      "section": "Lesen und Schreiben (Beschwerde)",
+      "header": "Lesen und Schreiben Teil Beschwerde (вариант № 2) -100%",
+      "variant": "вариант № 2",
+      "variantNumber": 2,
+      "confidence": "100%",
+      "topic": "Tischlampe",
+      "hasNewVariant": true,
+      "greenNotes": [
+        "версия от 08.2024 и от 07.02.2025"
+      ],
+      "questions": [
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Frau Berger",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "beschwert sich über die Qualität des Produktes. a) erwartet eine umgehende Rückmeldung.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "hat eine fehlerhafte Lieferung erhalten.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "wartet dringend auf die Lieferung.",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Die Renovierungsarbeiten",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "stehen kurz bevor.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "verzögern sich.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "sollen zeitnah abgeschlossen werden.",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Frau Lutz",
+          "isNewVariant": true,
+          "variantLabel": "Другой вариант",
+          "options": [
+            {
+              "id": "b",
+              "text": "möchte ein anderes Lampenmodell.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "storniert den Auftrag.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Die Renovierungsarbeiten",
+          "isNewVariant": true,
+          "variantLabel": "версия от 08.2024 и от 07.02.2025",
+          "options": [
+            {
+              "id": "a",
+              "text": "stehen kurz bevor.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "verzögern sich.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "sollen zeitnah abgeschlossen werden.",
+              "isCorrect": false
+            }
+          ]
+        }
+      ],
+      "colleagueEmail": {
+        "greeting": "Hallo,",
+        "closing": "Herzliche Grüße",
+        "sender": "Knut Richter",
+        "text": "Hallo,\nich habe schon wieder eine Beschwerde einer Kundin vorliegen. Sie hat ihre bestellten Tischlampen nicht bekommen. Bitte antworten Sie Frau Berger und erklären Sie ihr, warum wir im Moment Lieferschwierigkeiten haben. Versuchen Sie auch, sie davon zu überzeugen, noch bis nächste Woche zu warten und den Auftrag nicht zu stornieren. Bieten Sie ihr außerdem ein ähnliches Modell an, das wir auf Lager haben. Danke!\nHerzliche Grüße\nKnut Richter",
+        "underlinedKeyPoints": [
+          "Tischlampen nicht bekommen.",
+          "erklären Sie ihr, warum wir im Moment Lieferschwierigkeiten haben.",
+          "sie davon zu überzeugen, noch bis nächste Woche zu warten und den Auftrag nicht zu stornieren. Bieten",
+          "ein ähnliches Modell an, das wir auf Lager haben."
+        ]
+      },
+      "customerComplaint": {
+        "greeting": "Sehr geehrter Herr Richter,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": "Evelyn Berger / Betta Lutz",
+        "text": "Sehr geehrter Herr Richter,\nvergangene Woche habe ich bei Ihnen 25 Tischlampen Modell TS 13 150 07 für unsere neuen Büroräume bestellt. Mir wurde telefonisch zugesagt, dass die Lampen noch diese Woche geliefert werden, aber jetzt ist schon Freitagnachmittag und sie sind leider noch immer nicht eingetroffen.\n\nDas ist ärgerlich, da wir am Wochenende unsere Renovierungsarbeiten beenden und die Büros dann vollständig neu einrichten werden. Dazu wurden natürlich auch die Lampen gehören, da wir am Montag unseren Bürobetrieb in funktionstüchtigen Räumen wieder aufnehmen wollen. Ich habe bereits mehrfach versucht, Sie telefonisch zu erreichen, und habe Nachrichten auf Ihrem Anrufbeantworter hinterlassen, aber ich wurde leider nicht zurückgerufen. Inzwischen habe ich einen Lieferanten gefunden, der uns kurzfristig andere Tischlampen liefern könnte.\n\nWenn Ihre Lampen also bis Montagmittag, 13:00 Uhr, nicht bei uns eingetroffen sind, werde ich die Bestellung bei Ihnen stornieren. Ich bitte um eine schnelle Antwort!\nMit freundlichen Grüßen\nEvelyn Berger / Betta Lutz",
+        "underlinedKeyPoints": [
+          "noch immer nicht eingetroffen.",
+          "mehrfach versucht",
+          "telefonisch zu erreichen",
+          "wurde leider nicht zurückgerufen.",
+          "bis Montagmittag, 13:00 Uhr, nicht bei uns eingetroffen sind, werde ich die Bestellung bei Ihnen stornieren."
+        ]
+      },
+      "sampleSolution": {
+        "greeting": "Sehr geehrte Frau Berger, / Betta Lutz",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": null,
+        "text": "Sehr geehrte Frau Berger, / Betta Lutz\nvielen Dank für Ihre Rückmeldung von gestern. Wir bedauern die entstandenen Unannehmlichkeiten sehr und bitten um Entschuldigung. Heute habe ich mit dem Hersteller gesprochen und ich habe herausgefunden, dass der Grund für die Verzögerung unvorhergesehene Lieferschwierigkeiten sind. Ich möchte Ihnen versichern, dass in der Vergangenheit solche Situationen in wenigen Tagen behoben waren. Deswegen bitten wir Sie noch um Geduld. Falls Ihre Bestellung bis nächste Woche Montag nicht geliefert wird, bieten wir Ihnen ein ähnliches Modell, welches wir auf Lager haben, an. Wir hoffen, dass Sie mit dieser Lösung zufrieden sind und wieder bei uns bestellen werden.\nMit freundlichen Grüßen"
+      }
+    },
+    {
+      "id": "beschwerde_p68",
+      "page": 68,
+      "section": "Lesen und Schreiben (Beschwerde)",
+      "header": "Lesen und Schreiben Teil Beschwerde (вариант № 2)",
+      "variant": "вариант № 2",
+      "variantNumber": 2,
+      "confidence": null,
+      "topic": "Tischlampe",
+      "hasNewVariant": true,
+      "greenNotes": [
+        "Новая версия от 09.2026"
+      ],
+      "questions": [
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Frau Lutz",
+          "isNewVariant": true,
+          "variantLabel": "Новый вариант",
+          "options": [
+            {
+              "id": "a",
+              "text": "erwartet eine Entschädigung.",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Die Renovierungsarbeiten",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "stehen kurz bevor.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "verzögern sich.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "sollen zeitnah abgeschlossen werden.",
+              "isCorrect": true
+            }
+          ]
+        }
+      ],
+      "colleagueEmail": {
+        "greeting": "Hallo,",
+        "closing": "Herzliche Grüße",
+        "sender": "Elias Phillips",
+        "text": "Hallo,\nich habe schon wieder eine Beschwerde einer Kundin vorliegen. Sie hat ihre bestellten Tischlampen nicht bekommen. Bitte antworten Sie Frau Lutz und erklären Sie ihr, dass im Lager ein Fehler passiert ist und die Bestellung an einen anderen Kunden geliefert wurde. Versuchen Sie auch, sie davon zu überzeugen, noch drei Tage zu warten, bis die Bestellung von andrem Kunden eingeht. Bieten Sie ihr außerdem ein ähnliches Modell an, das wir auf Lager haben. Danke!\nHerzliche Grüße\nElias Phillips",
+        "underlinedKeyPoints": [
+          "im Lager ein Fehler passiert ist",
+          "an einen anderen Kunden geliefert wurde.",
+          "noch drei Tage zu warten",
+          "Bieten",
+          "ähnliches Modell an"
+        ]
+      },
+      "customerComplaint": {
+        "greeting": "Sehr geehrter Herr Phillips,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": "Betta Lutz",
+        "text": "Sehr geehrter Herr Phillips,\nvergangene Woche habe ich bei Ihnen 15 Tischlampen Modell TS 13 150 07 für unsere neuen Büroräume bestellt. Mir wurde telefonisch zugesagt, dass die Lampen noch diese Woche geliefert werden, aber jetzt ist schon Freitagnachmittag und sie sind leider noch immer nicht eingetroffen.\n\nDas ist sehr ärgerlich, da wir am Wochenende unsere Renovierungsarbeiten beenden und die Büros dann vollständig neu einrichten werden. Dazu wurden natürlich auch die Lampen gehören, da wir am Montag unseren Bürobetrieb in funktionstüchtigen Räumen wieder aufnehmen wollen.\n\nIch habe Ihnen bereits geschrieben, und Sie haben beantwortet, dass die Lampen innerhalb von zwei Tagen geliefert werden, aber sie sind bis jetzt noch nicht angekommen. Ich erwarte von Ihnen eine Entschädigung für die Verzögerung.\n\nWenn Ihre Lampen also bis morgen Mittag, 12:00 Uhr, nicht bei uns eingetroffen sind, werde ich die Bestellung bei Ihnen stornieren.\nMit freundlichen Grüßen\nBetta Lutz",
+        "underlinedKeyPoints": [
+          "noch immer nicht eingetroffen.",
+          "am Wochenende unsere Renovierungsarbeiten beenden",
+          "bis jetzt noch nicht angekommen.",
+          "erwarte von Ihnen eine Entschädigung für die Verzögerung.",
+          "bis morgen Mittag, 12:00 Uhr",
+          "die Bestellung bei Ihnen stornieren."
+        ]
+      },
+      "sampleSolution": null
+    },
+    {
+      "id": "beschwerde_p69",
+      "page": 69,
+      "section": "Lesen und Schreiben (Beschwerde)",
+      "header": "Lesen und Schreiben Teil Beschwerde (вариант № 3) - 100%",
+      "variant": "вариант № 3",
+      "variantNumber": 3,
+      "confidence": "100%",
+      "topic": "Website",
+      "hasNewVariant": false,
+      "greenNotes": [],
+      "questions": [
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Herr Stiller",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "ist mit dem Entwurf der Agentur nicht einverstanden.",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "möchte, dass Frau Spindler sich einen Entwurf ansieht.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "möchte wissen, wer den Entwurf überarbeiten kann.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Die Agentur sagt, dass sie",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "Änderungen nur gegen Aufpreis macht.",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "keine Fehler gemacht hat.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "keine Vorgaben von Herrn Stiller hatte.",
+              "isCorrect": false
+            }
+          ]
+        }
+      ],
+      "colleagueEmail": {
+        "greeting": "Hallo,",
+        "closing": "Danke und viele Grüße",
+        "sender": "Jutta Spindler",
+        "text": "Hallo,\nich habe heute Mittag die untenstehende Mail bekommen. Die vertauschten Namen sind unser Fehler und die verbessern wir auch. Bitte bestätigen Sie dem Kunden das. Aber mehr ist nun wirklich nicht drin. Das ist schon das fünfte Mal, dass er Korrekturwünsche hat, obwohl wir uns immer an die Vorgaben gehalten haben. So viele Korrekturen waren nicht vereinbart!\n\nWenn wir das noch machen sollten, geht das nur gegen zusätzliche Bezahlung. Ich rechne mit 200 (300) € extra. Bitte teilen Sie ihm dies mit und lassen Sie sich von ihm sein Okay geben.\nDanke und viele Grüße\nJutta Spindler",
+        "underlinedKeyPoints": [
+          "Die vertauschten Namen sind unser Fehler und die verbessern wir auch.",
+          "bestätigen",
+          "dem Kunden das. Aber mehr ist nun wirklich nicht drin.",
+          "schon das fünfte Mal",
+          "wir uns immer an die Vorgaben gehalten haben.",
+          "waren nicht vereinbart!",
+          "noch machen sollten",
+          "zusätzliche Bezahlung.",
+          "200 (300) € extra.",
+          "von ihm",
+          "Okay geben."
+        ]
+      },
+      "customerComplaint": {
+        "greeting": "Sehr geehrte Frau Spindler,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": "Franz Stiller",
+        "text": "Sehr geehrte Frau Spindler,\nvielen Dank für Ihren Entwurf für unsere neue Firmenwebsite. Ich habe ihn gemeinsam mit dem Team gesichtet und dabei ist uns aufgefallen, dass Ihre Agentur die Vorgaben an zwei Stellen leider nicht umgesetzt hat:\n\nZum einen hatten wir besprochen, dass das Farbschema grau orange (grün blau) sein sollte. Da statt Grau Blau (Grün Grau) gewählt wurde, glaube ich, dass es zu einem Missverständnis gekommen ist. Zum anderen sind auf der Seite mit den Ansprechpartnern die Namen einiger Mitarbeiter vertauscht worden. Im Anhang schicke ich Ihnen noch einmal eine Auflistung der Namen mit den dazugehörigen Bildern. Könnten Sie diese beide Punkte bitte bis Anfang nächster Woche nachbessern? Eine kurze Rückmeldung wäre nett.\nMit freundlichen Grüßen\nFranz Stiller",
+        "underlinedKeyPoints": [
+          "an zwei Stellen leider nicht umgesetzt hat",
+          "das Farbschema grau orange (grün blau) sein sollte.",
+          "die Namen einiger Mitarbeiter vertauscht worden.",
+          "Anfang nächster Woche nachbessern?"
+        ]
+      },
+      "sampleSolution": {
+        "greeting": "Sehr geehrter Herr Stiller,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": null,
+        "text": "Sehr geehrter Herr Stiller,\nvielen Dank für Ihre Rückmeldung von heute. Wir bedauern die entstandenen Unannehmlichkeiten sehr und bitten um Entschuldigung. Außerdem möchte ich Ihnen versichern, dass wir den Fehler im Nahmen bis Ende dieser Woche korrigieren werden. Bitte beachten Sie, dass das blau orange (grau blau) Farbschema in unserem Vertrag vereinbart ist. Zudem ist das schon die fünfte Bitte um Korrektur. So viele Korrekturen waren nicht vereinbart. Deswegen kostet jede weitere Korrektur 200 (300) €. Wenn Sie mit dieser Lösung einverstanden sind, geben Sie mir bitte Bescheid.\n\nVielen Dank für Ihr Verständnis.\nMit freundlichen Grüßen"
+      }
+    },
+    {
+      "id": "beschwerde_p70",
+      "page": 70,
+      "section": "Lesen und Schreiben (Beschwerde)",
+      "header": "Lesen und Schreiben Teil Beschwerde (вариант № 4) – 100%",
+      "variant": "вариант № 4",
+      "variantNumber": 4,
+      "confidence": "100%",
+      "topic": "Spülmaschine",
+      "hasNewVariant": false,
+      "greenNotes": [],
+      "questions": [
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Der Kunde",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "fordert eine neue Spülmaschine.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "hat einen Wasserschaden in der Küche.",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "beschwert sich über die Reparaturarbeiten.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Die Firma Küchenbedarf soll",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "die Reparatur der Spülmaschine in Rechnung stellen.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "innerhalb von zwei Tagen die Spülmaschine reparieren.",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "das Parkett in der Teeküche umgehend ersetzen.",
+              "isCorrect": false
+            }
+          ]
+        }
+      ],
+      "colleagueEmail": {
+        "greeting": "Hallo,",
+        "closing": "Danke und viele Grüße",
+        "sender": "Dorothee Sturm",
+        "text": "Hallo,\nich habe gerade die unten stehende E-Mail von einem großen Kunden bekommen, der sich beschwert hat. Organisieren Sie doch bitte so schnell wie möglich einen Techniker, der sich die Spülmaschine ansieht, und schreiben Sie Herrn Krüger.\n\nEntschuldigen Sie sich bitte für die Unannehmlichkeiten und sagen Sie ihm zu, dass wir seine Forderungen in seiner E-Mail prüfen werden.\n\nTeilen Sie Herrn Krüger aber bitte vorsorglich mit, dass die Reparatur eventuell nicht sofort durchgeführt werden kann, falls wir Ersatzteile bestellen müssen.\nDanke und viele Grüße\nDorothee Sturm",
+        "underlinedKeyPoints": [
+          "Organisieren",
+          "so schnell wie möglich einen Techniker",
+          "sagen Sie ihm zu",
+          "seine Forderungen",
+          "prüfen werden.",
+          "vorsorglich",
+          "die Reparatur eventuell nicht sofort durchgeführt werden kann, falls wir Ersatzteile bestellen müssen."
+        ]
+      },
+      "customerComplaint": {
+        "greeting": "Sehr geehrte Frau Sturm,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": "Claudio Krüger",
+        "text": "Sehr geehrte Frau Sturm,\nvor einer Woche haben wir bei Ihnen eine Spülmaschine für unsere Teeküche gekauft. Sie wurde sehr schnell geliefert und auch gleich eingebaut. Leider muss ich Ihnen heute aber mitteilen, dass sie bereits defekt ist. Beim Spülen ist Wasser ausgelaufen und nun ist unser Parkett beschädigt. Ich bitte Sie, uns umgehend einen Techniker zu schicken, der das Gerät repariert. Wir brauchen die Spülmaschine spätestens übermorgen, da wir ein großes Meeting unserer Außendienstmitarbeiter haben und viele Personen bewirten müssen.\n\nAußerdem müssen wir einen Teil des Parketts austauschen. Die Kosten dafür werden wir Ihnen in Rechnung stellen.\n\nBitte schicken Sie mir so schnell wie möglich einer Terminvorschlag für die Reparatur und eine Bestätigung der Kostenübernahme. Vielen Dank!\nMit freundlichen Grüßen\nClaudio Krüger",
+        "underlinedKeyPoints": [
+          "bereits defekt ist.",
+          "ist Wasser ausgelaufen und nun ist unser Parkett beschädigt.",
+          "umgehend einen Techniker zu schicken",
+          "das Gerät repariert.",
+          "brauchen die Spülmaschine spätestens übermorgen",
+          "Die Kosten dafür werden wir Ihnen in Rechnung stellen.",
+          "schicken Sie mir so schnell wie möglich einer Terminvorschlag für die Reparatur und eine Bestätigung der Kostenübernahme."
+        ]
+      },
+      "sampleSolution": {
+        "greeting": "Sehr geehrter Herr Krüger,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": null,
+        "text": "Sehr geehrter Herr Krüger,\nvielen Dank für Ihre Rückmeldung von gestern. Wir bedauern die entstandenen Unannehmlichkeiten sehr und bitten um Entschuldigung. Unserer Techniker könnte am kommenden Montag 27.05.2024 um 8:00 Uhr kommen, um die Spülmaschine und das beschädigten Parkett zu überprüfen. Bitte teilen Sie uns mit, ob der Termin stattfinden kann. Beachten Sie, dass falls wir Ersatzteile für die Reparatur bestellen müssen, keine umgehende Reparatur möglich ist. Detaillierte Information können wir Ihnen nach der Überprüfung geben. Wir danken Ihnen für Ihr Verständnis.\nMit freundlichen Grüßen"
+      }
+    },
+    {
+      "id": "beschwerde_p71",
+      "page": 71,
+      "section": "Lesen und Schreiben (Beschwerde)",
+      "header": "Lesen und Schreiben Teil Beschwerde (вариант № 5)",
+      "variant": "вариант № 5",
+      "variantNumber": 5,
+      "confidence": null,
+      "topic": "Umzug",
+      "hasNewVariant": true,
+      "greenNotes": [
+        "второй вариант вопросов"
+      ],
+      "questions": [
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Herr Zaun beschwert sich über",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "die Mitarbeiter der Firma.",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "die Qualität von Produkten.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "eine ausbleibende Lieferung.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Herr Zaun",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "ist nach Hanau gezogen.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "musste seinen Umzug verschieben.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "verlangt Schadensersatz.",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Beim Umzug",
+          "isNewVariant": true,
+          "variantLabel": "второй вариант вопросов",
+          "options": [
+            {
+              "id": "a",
+              "text": "haben vier Möbelpacker gearbeitet.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "kam es zu Verzögerungen.",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "wurden nicht alle Möbel transportiert.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Herr Lozano",
+          "isNewVariant": true,
+          "variantLabel": "второй вариант вопросов",
+          "options": [
+            {
+              "id": "a",
+              "text": "musste seinen Umzug verschieben.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "verlangt Schadensersatz.",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "ist nach Hanau gezogen.",
+              "isCorrect": false
+            }
+          ]
+        }
+      ],
+      "colleagueEmail": {
+        "greeting": "Hallo,",
+        "closing": "Danke und viele Grüße",
+        "sender": "Frieda Börne / Sophia Prince",
+        "text": "Hallo,\nbitte schauen Sie sich mal die unten stehende E-Mail an.\n\nDa ist wohl was schiefgegangen. Bitte schreiben Sie Herrn Zaun / Lozano und erklären Sie ihm, warum es zu den Fehlern gekommen ist. Sagen Sie ihm zu, dass am Mittwochmorgen pünktlich zwei Männer da sein werden, die alles fertig machen.\n\nNatürlich übernehmen wir auch die Verantwortung für die entstandenen Schäden.\n\nDie Firma hat uns das erste Mal gebucht und ich würde ungern einen negativen Eindruck hinterlassen. Ich verlasse mich auf Sie.\nDanke und viele Grüße\nFrieda Börne / Sophia Prince",
+        "underlinedKeyPoints": [
+          "erklären Sie ihm",
+          "am Mittwochmorgen pünktlich zwei Männer da sein werden, die alles fertig machen. Natürlich übernehmen wir auch die Verantwortung für die entstandenen Schäden.",
+          "würde ungern einen negativen Eindruck hinterlassen."
+        ]
+      },
+      "customerComplaint": {
+        "greeting": "Sehr geehrte Frau Börne, / Prince",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": "Thomas Zaun / Matteo Lozano",
+        "text": "Sehr geehrte Frau Börne, / Prince\nam Wochenende ist unser Büro mit Hilfe Ihres Unternehmens von Hanau nach Frankfurt umgezogen. Leider waren wir mit Ihrem Service überhaupt nicht zufrieden.\n\nIhre Mitarbeiter kamen eine halbe Stunde zu spät und nur zu dritt statt wie vereinbart zu viert. Deshalb dauerte der ganze Umzug natürlich länger als geplant und einige Arbeiten sind auch noch nicht abgeschlossen: Es sind noch nicht alle Möbel aufgebaut, deshalb konnten wir noch nicht unsere Sachen einräumen.\n\nBitte schicken Sie uns deshalb am Mittwochmorgen noch zwei Personen, die den Möbelaufbau erledigen. Des Weiteren sind Glasplatten zu Bruch gegangen und einige Schränke sind verkratzt. Ich gehe davon aus, dass Ihre Firma die Kosten dafür übernimmt.\nMit freundlichen Grüßen\nThomas Zaun / Matteo Lozano",
+        "underlinedKeyPoints": [
+          "Ihre Mitarbeiter kamen eine halbe Stunde zu spät",
+          "nur zu dritt statt wie vereinbart zu viert.",
+          "am Mittwochmorgen noch zwei Personen"
+        ]
+      },
+      "sampleSolution": {
+        "greeting": "Sehr geehrter Herr Zaun, / Lozano",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": null,
+        "text": "Sehr geehrter Herr Zaun, / Lozano\nvielen Dank für Ihre Rückmeldung von gestern. Wir bedauern die entstandenen Unannehmlichkeiten sehr und bitten um Entschuldigung. Der Grund dafür war, dass unsere Mitarbeiter auf dem Weg zu Ihnen eine kleine Autopanne hatten. Außerdem hatten sich einige Mitarbeiter in der letzten Woche krank gemeldet, was zu Personalmangel führte. Wir möchten Ihnen versichern, dass diese Situation sich nicht wiederholen wird. Zudem werden zwei unserer Mitarbeiter am Mittwochmorgen pünktlich bei Ihnen sein. Natürlich möchten wir Sie als Kunden zufriedenstellen, deswegen übernehmen wir die Kosten für die beschädigten Möbel.\n\nWir freuen uns weiterhin auf eine Zusammenarbeit.\nMit freundlichen Grüßen"
+      }
+    },
+    {
+      "id": "beschwerde_p72",
+      "page": 72,
+      "section": "Lesen und Schreiben (Beschwerde)",
+      "header": "Lesen und Schreiben Teil Beschwerde (вариант № 6) – 100%",
+      "variant": "вариант № 6",
+      "variantNumber": 6,
+      "confidence": "100%",
+      "topic": "Der Drucker",
+      "hasNewVariant": true,
+      "greenNotes": [
+        "(тест №150321, 150301)",
+        "второй вариант вопросов"
+      ],
+      "questions": [
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Das Gerät",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "ist erst seit Kurzem im Einsatz.",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "muss noch mal überprüft werden.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "wurde immer richtig bedient.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Die Firma Copyprofi",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "besteht auf der Bezahlung der Rechnungen.",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "repariert den Kopierer noch einmal kostenfrei. b) möchte weitere Technikertermine vereinbaren.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "tauscht das Gerät schnellstmöglich aus.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Beim Gerät",
+          "isNewVariant": true,
+          "variantLabel": "второй вариант вопросов",
+          "options": [
+            {
+              "id": "a",
+              "text": "handelt sich um ein älteres Modell.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "kommt es häufig zu Papierstaus.",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "wurde es nur einmal überprüft.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Herr Schmidt",
+          "isNewVariant": true,
+          "variantLabel": "второй вариант вопросов",
+          "options": [
+            {
+              "id": "a",
+              "text": "verlangt die Lieferung eines neuen Geräts.",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "akzeptiert die bisherigen Rechnungen.",
+              "isCorrect": false
+            }
+          ]
+        }
+      ],
+      "colleagueEmail": {
+        "greeting": "Hallo,",
+        "closing": "Viele Grüße",
+        "sender": "Sibyl Aichele",
+        "text": "Hallo,\nschau dir mal die Mail von der Firma Mova an. Laut unserem Techniker lag der Fehler erneut an der falschen Bedienung des Geräts. Antworte Herrn Schmidt bitte und weise ihn höflich daraufhin, dass die Lösung des Problems nicht in unserer Verantwortung liegt. Gerne kommt noch einmal ein Techniker in die Firma und weist die Mitarbeiter* innen kostenfrei in die Bedienung ein. Die Kosten für die Überprüfung des Geräts bleiben die Angelegenheit der Mova GmbH.\nViele Grüße\nSibyl Aichele",
+        "underlinedKeyPoints": [
+          "lag der Fehler erneut an der falschen Bedienung des Geräts.",
+          "die Lösung des Problems nicht in unserer Verantwortung liegt.",
+          "kommt noch einmal ein Techniker in",
+          "weist",
+          "kostenfrei in die Bedienung ein. Die Kosten für die Überprüfung des Geräts bleiben die Angelegenheit der Mova GmbH."
+        ]
+      },
+      "customerComplaint": {
+        "greeting": "Sehr geehrte Frau Aichele,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": "Benno Schmidt",
+        "text": "Sehr geehrte Frau Aichele,\nvorgestern wurde von einem Ihrer Mitarbeiter unser fast neues Druck- und Kopiergerät der Marke Lexios zum dritten Mal innerhalb von zwei Wochen geprüft, da bei diesem immer wieder Papierstaus aufgetreten sind. Gestern kam es schon wieder zu einer Fehlermeldung, was zur Folge hatte, dass wir Unterlagen nicht fristgerecht einreichen konnten. Aus diesem Grund haben wir eine für uns sehr wichtige Ausschreibung verpasst. Von einer Schadensersatzforderung sehen wir vorerst ab, wir fordern Sie aber auf, uns umgehend auf Ihre Kosten ein anderes Gerät zu liefern. Es handelt sich hier nämlich eindeutig um einen technischen Fehler, den wir nicht zu verantworten haben. Die Rechnungen für die drei vorangegangenen Technikereinsätze werden wir natürlich nicht bezahlen. Ich erwarte Ihre umgehende Rückmeldung.\nMit freundlichen Grüßen\nBenno Schmidt",
+        "underlinedKeyPoints": [
+          "fast neues",
+          "immer wieder Papierstaus aufgetreten sind.",
+          "wir fordern Sie aber auf, uns umgehend auf Ihre Kosten ein anderes Gerät zu liefern.",
+          "Die Rechnungen für die drei vorangegangenen Technikereinsätze",
+          "nicht bezahlen."
+        ]
+      },
+      "sampleSolution": {
+        "greeting": "Sehr geehrter Herr Schmidt,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": null,
+        "text": "Sehr geehrter Herr Schmidt,\nbezugnehmend auf Ihre Beschwerde entschuldigen wir uns für die Unannehmlichkeiten. Es tut uns leid, dass ein Fehler im Drucker aufgetreten ist. Nach Rücksprache mit unserem Techniker wurde festgestellt, dass die Fehler auf eine fehlerhafte Bedienung des Geräts zurückzuführen sind. Wir möchten Sie daher höflich darauf hinweisen, dass die Lösung dieses Problems nicht in unserer Verantwortung liegt. Gerne kommt noch einmal ein Techniker in die Firma und weist die Mitarbeiter*innen kostenfrei in die Bedienung ein. Die Kosten für die Überprüfung des Geräts bleiben bei Ihnen.\n\nWir hoffen, dass Sie trotz des Vorfalls auch weiterhin unser treuer Kunde bleiben.\n\nMit freundlichen Grüßen\n\nDer Drucker\n\nSehr geehrte/r Frau/Herr …,\n\nvielen Dank für Ihre E-Mail. Wir entschuldigen uns aufrichtig für die Unannehmlichkeiten, die Ihnen entstanden sind. Wir möchten Ihnen mitteilen, dass unsere Firma nur dann Verantwortung übernimmt, wenn die Drucker technische Probleme mit internen Teilen haben. Bei den letzten drei Einsätzen unseres Technikers zur Reparatur Ihres Geräts haben wir festgestellt, dass das Problem nicht auf technische Gründe zurückzuführen ist. Vielmehr funktioniert Ihr Gerät aufgrund falscher Einstellungen nicht ordnungsgemäß, was auf unsachgemäße Nutzung des Geräts zurückzuführen ist. Aus diesem Grund möchten wir Ihnen mitteilen, dass wir dieses Mal einen Techniker kostenfrei zu Ihnen schicken werden, aber Sie die Rechnungen für die letzten drei Einsätze bezahlen müssen. Wenn Sie weitere Fragen oder Anregungen haben, können Sie sich jederzeit an uns wenden. Vielen Dank für Ihr Verständnis.\nMit freundlichen Grüßen",
+        "underlinedKeyPoints": [
+          "Der Drucker"
+        ]
+      }
+    },
+    {
+      "id": "beschwerde_p73",
+      "page": 73,
+      "section": "Lesen und Schreiben (Beschwerde)",
+      "header": "Lesen und Schreiben Teil Beschwerde (вариант № 6)",
+      "variant": "вариант № 6",
+      "variantNumber": 6,
+      "confidence": null,
+      "topic": "Der Drucker",
+      "hasNewVariant": true,
+      "greenNotes": [
+        "(Новый вариант от 01.2025)"
+      ],
+      "questions": [],
+      "colleagueEmail": {
+        "greeting": "Sehr geehrter Herr Brenner,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": "Vala Zeller Nummer 21 Schreiben Sie eine E-Mail an den Kunden.",
+        "text": "Sehr geehrter Herr Brenner,\nvor drei Tagen hat einer Ihrer Mitarbeiter das neue ABC-Druck-, Kopier- und Faxgerät inspiziert. Dies war das zweite Mal innerhalb einer Woche, dass beim Versenden eines Faxes ein Fehlerzeichen auftrat.\n\nLeider kam gestern wieder eine Fehlermeldung, und wir sollten einige wichtige Unterlagen zum Treffen per Fax verschicken. Wir konnten diese jedoch nicht rechtzeitig versenden. Deshalb haben wir einen für uns sehr wichtigen Deal verloren. Wir sehen derzeit von Schadensersatzansprüchen ab, bitten Sie jedoch, uns umgehend und auf Ihre Kosten ein anderes Gerät zuzusenden.\n\nOffensichtlich handelt es sich hierbei um einen technischen Fehler, für den wir keine Verantwortung übernehmen.\n\nSelbstverständlich übernehmen wir auch keine Rechnungen für vorangegangene technische Arbeiten. Ich hoffe, dass wir schnellstmöglich eine Antwort von Ihnen erhalten.\nMit freundlichen Grüßen\nVala Zeller Nummer 21 Schreiben Sie eine E-Mail an den Kunden.",
+        "underlinedKeyPoints": [
+          "das neue ABC-Druck-, Kopier- und Faxgerät inspiziert.",
+          "beim Versenden eines Faxes ein Fehlerzeichen auftrat.",
+          "uns umgehend und auf Ihre Kosten ein anderes Gerät zuzusenden.",
+          "handelt es sich hierbei um einen technischen Fehler",
+          "Selbstverständlich übernehmen wir auch keine Rechnungen für vorangegangene technische Arbeiten."
+        ]
+      },
+      "customerComplaint": {
+        "greeting": "Sehr geehrte Frau Zeller,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": null,
+        "text": "Sehr geehrte Frau Zeller,\nvielen Dank für Ihre E-Mail und die Schilderung des Sachverhalts. Nach eingehender Prüfung des Problems durch unseren Techniker liegt die Ursache des Fehlers nicht in unserem Verantwortungsbereich, sondern bei der Cavone GmbH. Daher können wir Ihrem Wunsch nach einem kostenlosen Austausch des Geräts nicht entsprechen. Dennoch möchten wir Ihnen entgegenkommen und bieten an, dass unser Techniker gerne bereit ist, Ihr Unternehmen erneut zu besuchen und Ihre Mitarbeiter kostenlos durch den Prozess zu führen, um mögliche Fehlerquellen auszuschließen und eine reibungslose Nutzung des Geräts sicherzustellen. Bitte beachten Sie zudem, dass die Kosten für die Untersuchung des Geräts gemäß unseren Vereinbarungen weiterhin von der Cavone GmbH zu tragen sind. Wir hoffen auf Ihr Verständnis und stehen Ihnen bei weiteren Fragen oder Anliegen jederzeit gerne zur Verfügung.\nMit freundlichen Grüßen",
+        "underlinedKeyPoints": []
+      },
+      "sampleSolution": null
+    },
+    {
+      "id": "beschwerde_p74",
+      "page": 74,
+      "section": "Lesen und Schreiben (Beschwerde)",
+      "header": "Lesen und Schreiben Teil Beschwerde (вариант № 7)(тест №140321, 140301)",
+      "variant": "вариант № 7",
+      "variantNumber": 7,
+      "confidence": null,
+      "topic": "Die falsche Rechnung",
+      "hasNewVariant": false,
+      "greenNotes": [
+        "7)(тест №140321, 140301)"
+      ],
+      "questions": [
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Herr Schmidt",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "hat falsche Waren vom Lieferanten erhalten.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "meldet eine unvollständige Sendung.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "weist auf falsche Posten in der Zahlungsaufforderung hin.",
+              "isCorrect": true
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Die Rechnung",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "hat 100 Pinsel nicht aufgeführt.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "ist ohne Preisnachlass ausgestellt worden.",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "wurde an einen falschen Adressaten geschickt.",
+              "isCorrect": false
+            }
+          ]
+        }
+      ],
+      "colleagueEmail": {
+        "greeting": "Hallo,",
+        "closing": null,
+        "sender": null,
+        "text": "Hallo,\nich habe heute die unten stehende E-Mail erhalten. Bitte kümmern Sie sich darum und antworten Sie dem Kunden höflich. Die Firma \"Meier\" ist ein langjähriger Kunde von uns. Wir können es uns nicht leisten, ihn zu verlieren. Schreiben Sie ihm bitte von unserem Computerproblem und wie wir es gelöst haben. Natürlich bekommt er den Rabatt wie gewohnt.\n\nVielen Dank.\n\nAnna Hoffner",
+        "underlinedKeyPoints": [
+          "ist ein langjähriger Kunde von uns.",
+          "nicht leisten, ihn zu verlieren. Schreiben",
+          "von unserem Computerproblem und wie wir es gelöst haben. Natürlich bekommt er den Rabatt wie gewohnt."
+        ]
+      },
+      "customerComplaint": {
+        "greeting": "Sehr geehrte Frau Hoffner,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": "Karl Schmidt Nummer 21 Schreiben Sie eine E-Mail an den Kunden.",
+        "text": "Sehr geehrte Frau Hoffner,\nwir haben Ihre Lieferung erhalten und sind mit allen Artikeln absolut zufrieden. Leider muss ich Sie darauf hinweisen, dass die Rechnung einige Unstimmigkeiten beinhaltet: Zunächst wurden statt 100 Stück Pinsel Größe M 200 Stück berechnet. Außerdem wurden 20 Töpfe roter Farbe berechnet. Wir hatten aber grüne Farbe bestellt und geliefert bekommen, die preislich niedriger liegt. Wir bitten Sie, dies zu korrigieren. Des Weiteren waren wir überrascht, dass unser üblicher Rabatt von 10 % in dieser Rechnung nicht gewährt wurde. Das ist wahrscheinlich ein Versehen.\n\nWir bitten um Berichtigung der Rechnung und erneute Zusendung.\nMit freundlichen Grüßen\nKarl Schmidt Nummer 21 Schreiben Sie eine E-Mail an den Kunden.",
+        "underlinedKeyPoints": [
+          "Ihre Lieferung erhalten",
+          "mit allen Artikeln absolut zufrieden.",
+          "die Rechnung einige Unstimmigkeiten beinhaltet",
+          "statt 100 Stück",
+          "200 Stück berechnet.",
+          "20 Töpfe roter Farbe",
+          "grüne Farbe bestellt und geliefert bekommen",
+          "unser üblicher Rabatt von 10 % in dieser Rechnung nicht gewährt wurde."
+        ]
+      },
+      "sampleSolution": {
+        "greeting": "Sehr geehrter Herr Friedrien,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": null,
+        "text": "Sehr geehrter Herr Friedrien,\nvielen Dank für Ihre E-Mail und Ihre Geduld. Wir entschuldigen uns aufrichtig für die Unannehmlichkeiten und die Unstimmigkeiten auf Ihrer Rechnung. Leider gab es ein Computerproblem, welches die fehlerhafte Berechnung verursacht hat. Dieses Problem wurde mittlerweile behoben.\n\nSelbstverständlich haben wir Ihren Auftrag überprüft und die erforderlichen Korrekturen vorgenommen. Die korrekte Anzahl der Pinsel sowie die von Ihnen bestellte grüne Farbe wurden in der neuen Rechnung entsprechend angepasst. Auch Ihr üblicher Rabatt von 10 % wurde nun berücksichtigt. Wir haben eine neue, korrigierte Rechnung an Sie gesendet. Bei weiteren Fragen oder Anliegen stehen wir Ihnen jederzeit gerne zur Verfügung. Wir schätzen Ihre langjährige Partnerschaft und freuen uns auf die weitere Zusammenarbeit mit Ihnen.\nMit freundlichen Grüßen"
+      }
+    },
+    {
+      "id": "beschwerde_p75",
+      "page": 75,
+      "section": "Lesen und Schreiben (Beschwerde)",
+      "header": "Beschwerde (p.75)",
+      "variant": null,
+      "variantNumber": null,
+      "confidence": null,
+      "topic": "Beschwerde p.75",
+      "hasNewVariant": false,
+      "greenNotes": [
+        "Die falsche Rechnung (тест №140321, 140301)"
+      ],
+      "questions": [
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Der Kunde Joachim Schmidt",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "ist ein neuer Kunde.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "ist mit der gelieferten Ware zufrieden.",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "braucht keine neue Rechnung.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Die Malerbedarffirma",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "gewährt Herrn Schmidt zum ersten Mal Rabatt.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "gewährt immer bei Herrn Schmidt einen Rabatt in Höhe 5%.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "hatte Computerprobleme, die zu Fehlern in der Rechnung führte.",
+              "isCorrect": true
+            }
+          ]
+        }
+      ],
+      "colleagueEmail": {
+        "greeting": "Hallo,",
+        "closing": null,
+        "sender": null,
+        "text": "Hallo,\nich habe gestern die unten stehende Mail erhalten. Bitte kümmere dich darum und antworte dem Kunden höflich. Die Firma Lacke und Farben ist ein langjähriger, guter Kunde. Wir können es uns nicht leisten, ihn zu verlieren. Du kannst ihm ruhig von unseren Computerproblemen berichten und wie wir sie gelöst haben. Selbstverständlich kriegt er den Rabatt wie immer.\n\nVielen Dank und liebe Grüße\n\nSonja",
+        "underlinedKeyPoints": [
+          "ist ein langjähriger, guter Kunde.",
+          "nicht leisten, ihn zu verlieren. Du kannst ihm ruhig von unseren Computerproblemen berichten und wie wir sie gelöst haben. Selbstverständlich kriegt er den Rabatt wie immer."
+        ]
+      },
+      "customerComplaint": {
+        "greeting": "Sehr geehrte Frau Klein,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": null,
+        "text": "Sehr geehrte Frau Klein,\nwir haben Ihre Lieferung wie gewohnt zu unserer vollsten Zufriedenheit erhalten. Alle Artikel entsprechen absolut unseren Vorstellungen.\n\nLeider muss ich Sie darauf hinweisen, dass in der beigelegten Rechnung einige Unstimmigkeiten aufgetreten sind. Zunächst wurden statt der 100 Stück Pinsel Größe S 200 Stück berechnet. Außerdem wurden 50 Töpfe rote Farbe aufgeführt. Wir hatten aber grüne Farbe bestellt und geliefert bekommen, die preislich niedriger liegt. Wir bitten das zu korrigieren. Ferner waren wir verwundert, dass uns der übliche Rabatt von 10 % in dieser Rechnung nicht gewährt wurde. Dies ist wahrscheinlich ein Versehen. Wir bitten um Berichtigung der Rechnung und erneute Zusendung.\n\nMit freundlichen Grüßen\n\nJoachim Schmidt\n\nLesen und Schreiben Teil Beschwerde (вариант № 8)\n\nDie Lieferung\n\nVerzögerung bei der Lieferung 100 T-Shirts Sehr geehrte/r Frau/Herr …,\n\nwir möchten uns für die Verzögerung bei der Lieferung Ihrer 100 T-Shirts entschuldigen. Wir haben Ihre Bestellung erhalten und Ihre Zahlung wurde erfolgreich abgewickelt, aber es gab unerwartete Verzögerungen beim Versand. Wir arbeiten daran das Problem so schnell wie möglich zu lösen und werden Sie über den Fortschritt auf dem Laufenden halten. Bitte überprüfen Sie auch Ihre Lieferadresse und Versandmethode, um sicherzustellen, dass sie korrekt sind und dass Ihre T-Shirts so bald wie möglich zu Ihnen geliefert werden.\n\nWir haben verstanden, dass Sie einen Rabatt wünschen, aber unser Unternehmen ist bestrebt, unseren Kunden eine hochwertige Dienstleistung und Produkte anzubieten. Anstatt eines Rabatts, würden wir Ihnen gerne die Versandkosten erstatten oder Ihnen einen Gutschein für zukünftige Einkäufe anbieten. Wir hoffen, dass diese Lösung Ihre Zufriedenheit sicherstellen wird.\n\nFalls Sie weitere Fragen oder Bedenken haben, stehen wir Ihnen gerne zu Verfügung.\nMit freundlichen Grüßen",
+        "underlinedKeyPoints": [
+          "Ihre Lieferung wie gewohnt zu unserer vollsten Zufriedenheit erhalten.",
+          "in der beigelegten Rechnung einige Unstimmigkeiten aufgetreten sind.",
+          "statt der 100 Stück",
+          "200 Stück berechnet.",
+          "50 Töpfe rote Farbe",
+          "grüne Farbe bestellt und geliefert bekommen",
+          "uns der übliche Rabatt von 10 % in dieser Rechnung nicht gewährt wurde.",
+          "Die Lieferung Verzögerung bei der Lieferung 100 T-Shirts"
+        ]
+      },
+      "sampleSolution": null
+    },
+    {
+      "id": "beschwerde_p76",
+      "page": 76,
+      "section": "Lesen und Schreiben (Beschwerde)",
+      "header": "Lesen und Schreiben Beschwerde (новый вариант №8) (№ 160201, 160221) – 100%",
+      "variant": "вариант №8",
+      "variantNumber": 8,
+      "confidence": "100%",
+      "topic": "Die mangelhafte Lieferung",
+      "hasNewVariant": false,
+      "greenNotes": [
+        "(№ 160201, 160221)"
+      ],
+      "questions": [
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Herr Schramm",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "bemängelt Qualität und Menge der Lieferung.",
+              "isCorrect": true
+            },
+            {
+              "id": "b",
+              "text": "fand die gesamte Lieferung beschädigt vor.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "verlangt wegen der Lieferungsverzögerung einen Rabatt.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Die Nachlieferung",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "bezahlt der Kunde.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "kommt im Sommer.",
+              "isCorrect": false
+            },
+            {
+              "id": "c",
+              "text": "umfasst 50 T-Shirts.",
+              "isCorrect": true
+            }
+          ]
+        }
+      ],
+      "colleagueEmail": {
+        "greeting": "Hallo,",
+        "closing": null,
+        "sender": null,
+        "text": "Hallo,\nmich erreichte die untenstehende E-Mail. Bitte kümmern Sie sich darum und antworten Sie dem Kunden höflich. Entschuldigen Sie sich für die verschmutzte Ware. Der geforderte Rabatt von 60% ist unverschämt. Bieten Sie ihm eine andere Lösung an. Die Nachlieferung der T-Shirts ist leider wegen unserer Mitarbeitersituation erst bis zum 12.05. möglich. Erklären Sie den Grund.\n\nVielen Dank\n\nSiegfried Mayer\n\nTeamleiter",
+        "underlinedKeyPoints": [
+          "Der geforderte Rabatt von 60% ist unverschämt.",
+          "andere Lösung",
+          "Die Nachlieferung",
+          "Mitarbeitersituation erst bis zum 12.05. möglich. Erklären Sie den Grund."
+        ]
+      },
+      "customerComplaint": {
+        "greeting": "Sehr geehrter Herr Mayer,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": "Matthias Schramm Nummer 21 Schreiben Sie eine E-Mail an den Kunden. Вариант 1",
+        "text": "Sehr geehrter Herr Mayer,\nleider müssen wir Ihnen mitteilen, dass Ihre Lieferung nicht zu unserer Zufriedenheit ausgefallen ist. Wir müssen zwei Punkte beanstanden. Erstens wurden die Verpackungen der Hosen (Größe M und L) beim Transport beschädigt, sodass der Inhalt verschmutzt ist. In diesem Zustand können wir die Waren auf keinen Fall in den regulären Verkauf geben, sondern sie nur mit einem Rabatt anbieten. Wir halten daher einen Preisnachlass von 60% für angemessen. Des Weiteren teilen wir Ihnen mit, dass von den T-Shirts mit Aufdruck statt der bezahlten 100 Stück nur die Hälfte geliefert wurde. Wegen der beginnenden Sommersaison bitten wir um schnellstmögliche Nachlieferung der fehlenden Stückzahl auf Ihre Kosten spätestens bis zum 10.05. Wir hoffen, dass sich derartige Vorkommnisse in Zukunft vermeiden lassen, und bitten um prompte Erledigung.\nMit freundlichen Grüßen\nMatthias Schramm Nummer 21 Schreiben Sie eine E-Mail an den Kunden. Вариант 1",
+        "underlinedKeyPoints": [
+          "die Verpackungen der Hosen",
+          "beim Transport beschädigt",
+          "einen Preisnachlass von 60%",
+          "von den T-Shirts mit Aufdruck statt der bezahlten 100 Stück nur die Hälfte geliefert wurde.",
+          "Nachlieferung der fehlenden Stückzahl auf Ihre Kosten spätestens bis zum 10.05."
+        ]
+      },
+      "sampleSolution": {
+        "greeting": "Sehr geehrter Herr Schramm,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": "Вариант 2",
+        "text": "Sehr geehrter Herr Schramm,\nvielen Dank für Ihre E-Mail, in der Sie uns darüber informieren, dass Sie mit der gelieferten Ware nicht zufrieden sind. Wir entschuldigen uns für die verschmutzten Hosen, können Ihnen aber keinen Preisnachlass in Höhe von 60 Prozent geben. Bitte schicken Sie uns die Hosen zurück. Wir werden Ihnen die Hosen in Größe M und L erneut in einwandfreier Qualität schicken. Aufgrund eines hohen Krankenstandes in unserer Firma ist die Nachlieferung der T-Shirts erst zum 12.05. möglich. Ich hoffe, dass Sie damit einverstanden sind. Bitte lassen Sie uns wissen, ob Sie mit unserem Vorschlag einverstanden sind.\nMit freundlichen Grüßen\nВариант 2"
+      }
+    },
+    {
+      "id": "beschwerde_p77",
+      "page": 77,
+      "section": "Lesen und Schreiben (Beschwerde)",
+      "header": "Lesen und Schreiben Beschwerde (вариант № 9)",
+      "variant": "вариант № 9",
+      "variantNumber": 9,
+      "confidence": null,
+      "topic": "Pflanzenlieferung",
+      "hasNewVariant": false,
+      "greenNotes": [],
+      "questions": [
+        {
+          "number": 19,
+          "type": "multiple_choice",
+          "question": "Der Lieferant hat",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "die Dekoration passend zum Thema ausgewählt.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "die falsche Blumenauswahl getroffen.",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "Ersatzsträuße aus der Region bestellt.",
+              "isCorrect": false
+            }
+          ]
+        },
+        {
+          "number": 20,
+          "type": "multiple_choice",
+          "question": "Der Veranstalter musste",
+          "isNewVariant": false,
+          "variantLabel": null,
+          "options": [
+            {
+              "id": "a",
+              "text": "an einen Aussteller Blumen liefern.",
+              "isCorrect": false
+            },
+            {
+              "id": "b",
+              "text": "auf die Beschwerden der Besucher reagieren.",
+              "isCorrect": true
+            },
+            {
+              "id": "c",
+              "text": "den Umweltpreis ohne Blumen überreichen.",
+              "isCorrect": false
+            }
+          ]
+        }
+      ],
+      "colleagueEmail": {
+        "greeting": "Hallo,",
+        "closing": null,
+        "sender": null,
+        "text": "Hallo,\ndie folgende E-Mail ist gestern bei mir eingegangen. Was war denn da los?\n\nBitte antworten Sie der Kundin höflich und machen Sie Vorschläge für unsere weitere Zusammenarbeit. Wir schätzen Frau Talheim als langjährige Kundin und möchten sie deshalb nicht verlieren. Teilen Sie ihr bitte auch mit, was wir ihr als Entschädigung für die entstandenen Unannehmlichkeiten anbieten. Vielen Dank und viele Grüße\n\nMichael Herrmann\n\nTeamleiter",
+        "underlinedKeyPoints": [
+          "machen Sie Vorschläge",
+          "möchten sie deshalb nicht verlieren.",
+          "als Entschädigung",
+          "anbieten."
+        ]
+      },
+      "customerComplaint": {
+        "greeting": "Sehr geehrter Herr Herrmann,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": "Gabi Talheim",
+        "text": "Sehr geehrter Herr Herrmann,\nleider müssen wir Ihnen mitteilen, dass Ihre Pflanzen- und Blumenauswahl für unsere letzte Veranstaltung gänzlich unpassend war. Wie Sie wissen, war das Thema unserer Ausstellung in der vergangenen Woche: „Nachhaltigkeit & Umweltverträglichkeit im Gartenbau – Lokal und Regional“. Und Sie haben im Eingangsbereich aus dem fernen Ausland importierte exotische Pflanzen platziert, was verständlicherweise zu Beschwerden von Seiten der Besucher geführt hat. Zudem wollten wir den diesjährigen Umweltpreis zusammen mit Blumensträußen vergeben. Diese waren aber mit Orchideen bestückt. Wie passt das zum Thema „regional“? In dieser Situation haben wir daher entschieden, kurzfristigen Ersatz für die Sträuße von einem Aussteller zu beschaffen. Wir bitten Sie, diese zusätzlichen Kosten zu ersetzen. Solche Vorkommnisse müssen in Zukunft unter allen Umständen vermieden werden. Wir erwarten Ihre Vorschläge und stehen für ein Gespräch jederzeit zur Verfügung.\nMit freundlichen Grüßen\nGabi Talheim",
+        "underlinedKeyPoints": [
+          "Pflanzen- und Blumenauswahl",
+          "unpassend",
+          "zu Beschwerden von Seiten der Besucher geführt hat.",
+          "zusätzlichen Kosten zu ersetzen. Solche Vorkommnisse",
+          "vermieden",
+          "Wir erwarten Ihre Vorschläge"
+        ]
+      },
+      "sampleSolution": {
+        "greeting": "Sehr geehrte Frau Talheim,",
+        "closing": "Mit freundlichen Grüßen",
+        "sender": "Ссылка на другой вариант ответа https://telegram.me/B2_C2_Deutsch/65534/225932",
+        "text": "Sehr geehrte Frau Talheim,\nwir bedanken uns für Ihre E-Mail sowie für den Hinweis auf unser Versehen beziehungsweise darauf, dass Sie statt der bestellten regionalen Blumen Orchideen erhalten haben. Im Namen des ganzen Teams entschuldigen wir uns für die entstandenen Unannehmlichkeiten. Der Grund der falschen Lieferung liegt darin, dass die Artikelnummern während des Bestellprozesses verwechselt wurden. Dadurch haben wir exotische Blumen zukommen lassen, die nicht für das Thema Ihrer Ausstellung geeignet waren. Bezüglich der Situation, dass Sie umgehend eine Ersatzlösung über einen anderen Lieferanten finden mussten, werden wir selbstverständlich die dadurch entstandenen Kosten übernehmen. Darüber hinaus gewähren wir Ihnen einen Preisnachlass von 15% auf die nächste Bestellung. Alternativ kann ein Gutschein für zusätzliche Leistungen angeboten werden. Bitte lassen Sie uns wissen, welche Lösung Sie bevorzugen. Wir würden uns freuen, Sie weiterhin zu unseren zufriedenen Kunden zählen zu dürfen.\nMit freundlichen Grüßen\nСсылка на другой вариант ответа https://telegram.me/B2_C2_Deutsch/65534/225932"
+      }
+    }
+  ]
+}

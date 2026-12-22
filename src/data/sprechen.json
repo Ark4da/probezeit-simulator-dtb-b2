@@ -1,0 +1,1226 @@
+{
+  "teil1": {
+    "title": "Teil 1A — Über ein Thema sprechen (ca. 2 Min., ohne Vorbereitung)",
+    "durationSeconds": 120,
+    "topics": [
+      {
+        "number": 1,
+        "prompt": "Beschreiben Sie einen Arbeitgeber, für den Sie gearbeitet haben oder arbeiten möchten (z. B. Branche, Produkte und Dienstleistungen, Abteilungen und ihre Aufgaben, Besonderheiten)."
+      },
+      {
+        "number": 2,
+        "prompt": "Beschreiben Sie, wie Sie sich ein gutes Arbeitsumfeld vorstellen (z. B. Jobsicherheit, Lohn / Gehalt, Karrierechancen, Kommunikation in der Firma, Beispiele aus Ihrer Berufserfahrung)."
+      },
+      {
+        "number": 3,
+        "prompt": "Beschreiben Sie Ereignisse und Erfahrungen, die Ihre Berufswahl beeinflusst haben (z. B. Stationen, wichtige Personen, Motivation, Folgen)."
+      },
+      {
+        "number": 4,
+        "prompt": "Beschreiben Sie eine Person aus Ihrem Umfeld, die für Sie ein berufliches Vorbild ist (z. B. Beziehung zu dieser Person, Eigenschaften, Einfluss auf Sie)."
+      },
+      {
+        "number": 5,
+        "prompt": "Beschreiben Sie das Vorgehen bei der Arbeitssuche für ein Land Ihrer Wahl (z. B. Angebote finden, Erstkontakt, Bewerbungsunterlagen oder -gespräch)."
+      },
+      {
+        "number": 6,
+        "prompt": "Beschreiben Sie, worauf es bei einem Bewerbungsgespräch ankommt. Sprechen Sie über ein Land Ihrer Wahl (z. B. Berufsfeld, Vorbereitung, Kleidung, typische Fragen)."
+      },
+      {
+        "number": 7,
+        "prompt": "Beschreiben Sie ein Produkt/eine Dienstleistung Ihrer Wahl (z.B. Merkmale, Nutzen für Kunden, Vor- und Nachteile, Erfolg)."
+      },
+      {
+        "number": 8,
+        "prompt": "Sie möchten sich selbstständig machen. Beschreiben Sie Ihre Geschäftsidee (z. B. welches Produkt/welche Dienstleistung, Besonderheiten, Zielgruppe)."
+      }
+    ]
+  },
+  "teil2": {
+    "title": "Teil 2 — Mit Kolleginnen und Kollegen sprechen (ca. 3 Min.)",
+    "durationSeconds": 180,
+    "topics": [
+      {
+        "number": 1,
+        "promptDe": "Ich finde, wir als Praktikant*innen sollten eigentlich keine Überstunden machen. Was meinst du?",
+        "hintRu": "Я считаю, что мы, как стажёры, не должны работать сверхурочно. Что ты думаешь?"
+      },
+      {
+        "number": 2,
+        "promptDe": "Ich gehe in der Mittagspause meist zum Imbiss um die Ecke. Wo isst du?",
+        "hintRu": "Я обычно хожу в закусочную за углом во время обеденного перерыва. А ты где ешь?"
+      },
+      {
+        "number": 3,
+        "promptDe": "Der Chef möchte, dass ich einen Computerkurs mache. Weißt du, wie ich das organisieren kann?",
+        "hintRu": "Шеф хочет, чтобы я прошел курс по компьютеру. Ты знаешь, как это организовать?"
+      },
+      {
+        "number": 4,
+        "promptDe": "Im Sommer fahre ich gerne an einen See zum Baden. Du auch oder magst du Freibäder lieber?",
+        "hintRu": "Летом я люблю ездить на озеро купаться. А ты? Или ты предпочитаешь бассейны под открытым небом?"
+      },
+      {
+        "number": 5,
+        "promptDe": "Wie und wann buchst du deinen Urlaub?",
+        "hintRu": "Как и когда ты бронируешь свой отпуск?"
+      },
+      {
+        "number": 6,
+        "promptDe": "Ich habe noch fünf Tage Resturlaub. Was passiert mit diesen Tagen? / Ich habe vom Urlaub in diesem Jahr noch 5 Tage übrig. Was passiert eigentlich mit dem Resturlaub?",
+        "hintRu": "У меня осталось пять дней неиспользованного отпуска. Что с ними будет?"
+      },
+      {
+        "number": 7,
+        "promptDe": "Wie kann man die verbleibenden 5 Urlaubstage am besten nutzen?",
+        "hintRu": "Как лучше провести оставшиеся 5 дней отпуска?"
+      },
+      {
+        "number": 8,
+        "promptDe": "Ich arbeite im Homeoffice. Ich habe kein Diensthandy bekommen. Denkst du, dass ich mein Privathandy benutzen soll?",
+        "hintRu": "Я работаю из дома и не получил служебный телефон. Как думаешь, стоит ли использовать личный телефон?"
+      },
+      {
+        "number": 9,
+        "promptDe": "Der Chef möchte von Mitarbeitern die Arbeitsunfähigkeitsbescheinigung ab dem ersten Tag und nicht am dritten Tag. Was hältst du davon?",
+        "hintRu": "Шеф хочет, чтобы сотрудники приносили больничный с первого дня, а не с третьего. Что ты думаешь об этом?"
+      },
+      {
+        "number": 10,
+        "promptDe": "Am Samstag ist der Tag der offenen Tür im Unternehmen. Wir können unsere Kinder mitbringen. Bist du dabei?",
+        "hintRu": "В субботу в компании день открытых дверей. Мы можем привести детей. Ты пойдешь?"
+      },
+      {
+        "number": 11,
+        "promptDe": "Das Unternehmen gewährt keine Boni für dieses Jahr. Was hältst du davon?",
+        "hintRu": "Компания в этом году не выплачивает бонусы. Что ты об этом думаешь?"
+      },
+      {
+        "number": 12,
+        "promptDe": "80% der Mitarbeiter kommen mit dem Fahrrad zur Arbeit. Findest du es auch toll? (80% сотрудников приезжают на работу на велосипеде. Ты тоже считаешь это классным?)",
+        "hintRu": null
+      },
+      {
+        "number": 13,
+        "promptDe": "Im Dezember gibt es Urlaubsperre. Findest du das fair?",
+        "hintRu": "В декабре запрещено брать отпуск. Ты считаешь это справедливым?"
+      },
+      {
+        "number": 14,
+        "promptDe": "Wo verbringst du am liebsten deine Mittagspause? Ich verbringe sie gerne außerhalb des Betriebs.",
+        "hintRu": "Где ты предпочитаешь проводить обеденный перерыв? Я люблю обедать вне офиса."
+      },
+      {
+        "number": 15,
+        "promptDe": "Wo ist es besser, Mittag zu essen: im Büro oder draußen, mit Kollegen oder alleine?",
+        "hintRu": "Где лучше обедать: внутри офиса или снаружи, с коллегами или одному?"
+      },
+      {
+        "number": 16,
+        "promptDe": "Arbeitest du bevorzugt im Büro oder lieber von zu Hause aus? / Was ist besser: Homeoffice oder Büroarbeit?",
+        "hintRu": "Ты предпочитаешь работать в офисе или из дома?"
+      },
+      {
+        "number": 17,
+        "promptDe": "Ich bevorzuge im Herbst Urlaub zu nehmen, weil es viele Vorteile hat. Und du? Wann machst du Urlaub? / Ist es gut, im Herbst Urlaub zu nehmen? ( Хорошо ли брать отпуск осенью?)",
+        "hintRu": "Я предпочитаю брать отпуск осенью, потому что это имеет много преимуществ. А ты? Когда ты берешь отпуск?"
+      },
+      {
+        "number": 18,
+        "promptDe": "Ich würde gerne in meiner Freizeit ehrenamtlich arbeiten. Hast du eine Idee, was man machen könnte?",
+        "hintRu": "Я бы хотел заниматься волонтерской работой в свободное время. У тебя есть идеи, чем можно заняться?"
+      },
+      {
+        "number": 19,
+        "promptDe": "Wie kann man mit ehrenamtlicher Arbeit anfangen?",
+        "hintRu": "Как начать заниматься волонтёрской деятельностью?"
+      },
+      {
+        "number": 20,
+        "promptDe": "Ich habe nächste Woche meine erste Nachtschicht. Was machst du, um wach zu bleiben?",
+        "hintRu": "На следующей неделе у меня первая ночная смена. Что ты делаешь, чтобы не уснуть?"
+      },
+      {
+        "number": 21,
+        "promptDe": "Bist du auch produktiver in der Frühschicht? Das trifft auf mich zu. / Was hältst du von Frühschichten?",
+        "hintRu": "Ты тоже продуктивнее в утреннюю смену? Это про меня."
+      },
+      {
+        "number": 22,
+        "promptDe": "Brauchst du nach der Arbeit auch erstmal Ruhe, wie ich? / Wie entspannst du dich am besten nach der Arbeit? / Was tun, wenn man nach der Arbeit Ruhe haben möchte?",
+        "hintRu": "Тебе тоже нужно немного отдыха после работы, как и мне?"
+      },
+      {
+        "number": 23,
+        "promptDe": "Sollen wir mittags etwas bestellen? Wie wäre es mit einem gemeinsamen Mittagessen?",
+        "hintRu": "Может, закажем что-то на обед? Как насчет совместного обеда?"
+      },
+      {
+        "number": 24,
+        "promptDe": "Nächsten Monat kann ich leider keine Überstunden machen. Denkst du, dass es geht?",
+        "hintRu": "В следующем месяце я, к сожалению, не могу работать сверхурочно. Как думаешь, это возможно?"
+      },
+      {
+        "number": 25,
+        "promptDe": "Meine neue Kollegin ist unfreundlich. Hast du vielleicht Ratschläge, wie ich damit umgehen könnte?",
+        "hintRu": "Моя новая коллега недружелюбна. У тебя есть советы, как с этим справиться?"
+      },
+      {
+        "number": 26,
+        "promptDe": "Ich soll am Samstag für eine Kollegin einspringen. Weißt du, ob ich dafür nächste Woche einen anderen Tag frei bekomme?",
+        "hintRu": "Мне нужно заменить коллегу в субботу. Знаешь, получу ли я за это выходной на следующей неделе?"
+      },
+      {
+        "number": 27,
+        "promptDe": "Mein Kind weint in der Kita. Hast du Erfahrungen damit und Tipps, was ich tun könnte?",
+        "hintRu": "Мой ребенок плачет в детском саду. У тебя есть опыт в этом и советы, что делать?"
+      },
+      {
+        "number": 28,
+        "promptDe": "Ich möchte meine Kollegen besser kennenlernen. Hast du eine Idee, wie ich das machen könnte?",
+        "hintRu": "Я хочу лучше узнать своих коллег. У тебя есть идеи, как это сделать?"
+      },
+      {
+        "number": 29,
+        "promptDe": "Ich möchte gerne mal im Sommer Urlaub machen. Leider dürfen das nur Kolleg*innen mit Kindern. Findest du das fair? / Nur Mitarbeitende mit schulpflichtigen Kindern dürfen Urlaub in den Sommerferien machen. Findest du das fair?",
+        "hintRu": "Я бы хотел взять отпуск летом, но это разрешено только сотрудникам с детьми. Ты считаешь это справедливым?"
+      },
+      {
+        "number": 30,
+        "promptDe": "Bei uns in der Firma haben wir eine dreimonatige Kündigungsfrist. Ist das nicht zu viel? / Findest du dreimonatige Kündigungsfrist fair?",
+        "hintRu": "У нас в компании срок увольнения — три месяца. Это не слишком долго?"
+      },
+      {
+        "number": 31,
+        "promptDe": "Ich würde am Wochenende mit Freunden bei mir im Garten grillen. Magst du auch kommen?",
+        "hintRu": "Я собираюсь на выходных устроить барбекю в саду с друзьями. Хочешь присоединиться?"
+      },
+      {
+        "number": 32,
+        "promptDe": "Eine Freundin von mir sagt, dass in ihrer Firma freitags schon um 14 Uhr Feierabend ist. Was hältst du davon?",
+        "hintRu": "Моя подруга говорит, что в её компании в пятницу рабочий день заканчивается в 14:00. Что ты об этом думаешь?"
+      },
+      {
+        "number": 33,
+        "promptDe": "Im Unternehmen findet ein Seminar zur Stressbewältigung statt. Ich würde es gerne besuchen. Bist du auch dabei?",
+        "hintRu": "В компании проводится семинар по управлению стрессом. Я бы хотел его посетить. Ты тоже?"
+      },
+      {
+        "number": 34,
+        "promptDe": "Ich arbeite schon lange hier und würde mich gerne weiterentwickeln. Hast du Ideen, was ich machen könnte?",
+        "hintRu": "Я уже давно работаю здесь и хочу развиваться. У тебя есть идеи, что мне можно сделать?"
+      },
+      {
+        "number": 35,
+        "promptDe": "Ich brauche ein zusätzliches Einkommen. Denkst du es ist eine gute Idee, einen Nebenjob anzunehmen?",
+        "hintRu": "Мне нужен дополнительный доход. Ты думаешь, подработка – это хорошая идея?"
+      },
+      {
+        "number": 36,
+        "promptDe": "Wie kann man das Einkommen erhöhen, wenn die Ausgaben gestiegen sind?",
+        "hintRu": "Как можно увеличить доходы, если расходы выросли?"
+      },
+      {
+        "number": 37,
+        "promptDe": "Was hältst du von zusätzlicher Arbeit wie einem Minijob?",
+        "hintRu": "Что ты думаешь о дополнительной работе, например, мини-джоб?"
+      },
+      {
+        "number": 38,
+        "promptDe": "In der Firma soll es Maßnahmen zur betrieblichen Gesundheitsförderung geben. Wie findest du das?",
+        "hintRu": "В компании должны внедрить меры по укреплению здоровья сотрудников. Как ты к этому относишься?"
+      },
+      {
+        "number": 39,
+        "promptDe": "Wie stehen Sie zu Gesundheitsvorsorge-Veranstaltungen?",
+        "hintRu": "Как Вы относитесь к мероприятиям по профилактике здоровья?"
+      },
+      {
+        "number": 40,
+        "promptDe": "Findest du es auch super, dass in unserer Kantine mehr vegane und vegetarische Gerichte angeboten werden?",
+        "hintRu": "Ты тоже считаешь классным, что в нашей столовой стало больше веганских и вегетарианских блюд?"
+      },
+      {
+        "number": 41,
+        "promptDe": "Spielst du ein Musikinstrument? Ich würde gerne eins lernen. Kennst du hier gute Lehrmöglichkeiten?",
+        "hintRu": "Ты играешь на музыкальном инструменте? Я бы хотел научиться. Знаешь хорошие курсы?"
+      },
+      {
+        "number": 42,
+        "promptDe": "Diesen Sommer fahren wir im Urlaub nicht in die Heimat, sondern bleiben hier. Wollen wir mal etwas zusammen unternehmen?",
+        "hintRu": "Этим летом мы не поедем в отпуск на родину, а останемся здесь. Давай что-нибудь вместе организуем?"
+      },
+      {
+        "number": 43,
+        "promptDe": "Weißt du schon, was du für unsere Weihnachtsfeier anziehst? Sie findet schon nächste Woche statt.",
+        "hintRu": "Ты уже знаешь, что наденешь на нашу рождественскую вечеринку? Она уже на следующей неделе."
+      },
+      {
+        "number": 44,
+        "promptDe": "Weißt du, wie das in der Firma eigentlich mit der Krankmeldung geregelt ist?",
+        "hintRu": "Ты знаешь, как у нас в компании оформляют больничный?"
+      },
+      {
+        "number": 45,
+        "promptDe": "Die Firma plant, ab diesem Jahr nur noch ein Sommerfest zu veranstalten. Die Weihnachtsfeier wird gestrichen. Wie findest du das?",
+        "hintRu": "Компания планирует теперь проводить только летний праздник, а рождественскую вечеринку отменить. Как тебе это?"
+      },
+      {
+        "number": 46,
+        "promptDe": "Hast du von dem Zuschuss der Firma für den Kauf eines E-Bikes gehört? Was denkst du darüber?",
+        "hintRu": "Ты слышал, что компания дает субсидию на покупку электровелосипеда? Что думаешь об этом?"
+      },
+      {
+        "number": 47,
+        "promptDe": "Verbringst du wichtige Feiertage eher mit der Familie oder mit Freunden?",
+        "hintRu": "Ты важные праздники проводишь с семьей или с друзьями?"
+      },
+      {
+        "number": 48,
+        "promptDe": "Was hältst du von Fahrgemeinschaften auf dem Weg zur Arbeit? Auf diese Weise könnte man Fahrtkosten sparen. / Hast du Lust, eine Fahrgemeinschaft zu bilden? / Was hältst du von gemeinsamen Fahrten mit Kollegen nach Hause?",
+        "hintRu": "Что ты думаешь о совместных поездках на работу? Так можно сэкономить на проезде."
+      },
+      {
+        "number": 49,
+        "promptDe": "Bevorzugst du bargeldlose Zahlungen oder zahlst du lieber bar?",
+        "hintRu": "Ты предпочитаешь безналичную оплату или платишь наличными?"
+      },
+      {
+        "number": 50,
+        "promptDe": "Denkst du, es ist eine gute Idee, sich selbstständig zu machen? / Was hälst du von Selbstständigkeit?",
+        "hintRu": "Ты считаешь хорошей идеей открыть собственное дело?"
+      },
+      {
+        "number": 51,
+        "promptDe": "Hast du auch mitbekommen, unsere Kantine wird für zwei Monate geschlossen, weil sie umgebaut wird? Was sagst du dazu?",
+        "hintRu": "Ты слышал, что нашу столовую закроют на два месяца из-за ремонта? Что ты думаешь об этом?"
+      },
+      {
+        "number": 52,
+        "promptDe": "Meinst du, dass man wirklich alle zwei Jahre ein neues Handy benötigt?",
+        "hintRu": "Ты считаешь, что действительно нужно менять телефон каждые два года?"
+      },
+      {
+        "number": 53,
+        "promptDe": "Nächsten Monat muss ich in eine Wohnung umziehen. Könntest du mir mit der Renovierung helfen?",
+        "hintRu": "В следующем месяце я переезжаю в новую квартиру. Ты мог бы помочь с ремонтом?"
+      },
+      {
+        "number": 54,
+        "promptDe": "Ich muss bald umziehen. Wo finde ich einen guten Handwerker für den Umzug?",
+        "hintRu": "Мне предстоит переезд. Где найти хорошего мастера для переезда?"
+      },
+      {
+        "number": 55,
+        "promptDe": "Findest du eine Betriebsfeier mit oder ohne Partner besser?",
+        "hintRu": "Как ты считаешь, корпоратив лучше проводить с партнерами или без них?"
+      },
+      {
+        "number": 56,
+        "promptDe": "Soll man einen Partner/eine Partnerin zur Firmenfeier mitbringen?",
+        "hintRu": "Нужно ли брать партнёра на корпоративную вечеринку?"
+      },
+      {
+        "number": 57,
+        "promptDe": "Ich mache gerne Überstunden. Du auch?",
+        "hintRu": "Мне нравится работать сверхурочно. А тебе?"
+      },
+      {
+        "number": 58,
+        "promptDe": "Hast du gehört, dass es in der Firma bald kostenlose Sportkurse geben soll? Ich würde gerne dran teilnehmen. Und du?",
+        "hintRu": "Ты слышал, что скоро в компании будут бесплатные спортивные занятия? Я хочу участвовать. А ты?"
+      },
+      {
+        "number": 59,
+        "promptDe": "Für mich wäre Schichtarbeit kein Problem. Wie siehst du das?",
+        "hintRu": "Мне было бы несложно работать посменно. А как ты к этому относишься?"
+      },
+      {
+        "number": 60,
+        "promptDe": "Wollen wir mal an einem Abend (morgen Abend) etwas mit Kolleg*innen unternehmen? организуем что-то с коллегами?)",
+        "hintRu": "Может, какнибудь вечером (завтра вечером"
+      },
+      {
+        "number": 61,
+        "promptDe": "Arbeitest du lieber im Team oder alleine? Ich persönlich bevorzuge, im Team zu arbeiten.",
+        "hintRu": "Ты предпочитаешь работать в команде или самостоятельно? Лично я предпочитаю работать в команде."
+      },
+      {
+        "number": 62,
+        "promptDe": "Unser Betriebsausflug findet am Samstag statt. Was hältst du davon?",
+        "hintRu": "Наш корпоративный выезд состоится в субботу. Как ты к этому относишься?"
+      },
+      {
+        "number": 63,
+        "promptDe": "Ich nehme an Brückentagen immer frei. Und du?",
+        "hintRu": "Я всегда беру выходной на стыке праздников. А ты?"
+      },
+      {
+        "number": 64,
+        "promptDe": "Ich finde einen Tag extra Urlaub für einen Umzug sehr wenig. Was denkst du darüber?",
+        "hintRu": "Я считаю, что один день отпуска на переезд – это мало. Что ты думаешь?"
+      },
+      {
+        "number": 65,
+        "promptDe": "Alle Fortbildungen sollen dieses Jahr an Wochenenden stattfinden. Was hältst du davon?",
+        "hintRu": "Все курсы повышения квалификации в этом году будут проводиться по выходным. Как тебе это?"
+      },
+      {
+        "number": 66,
+        "promptDe": "Du arbeitest doch Vollzeit, oder? Wie schaffst du das denn mit deinem Kind? / Du arbeitest ganztägig. Wer passt während dieser Zeit auf die Kinder auf?",
+        "hintRu": "Ты же работаешь полный день, верно? Как ты справляешься с этим и с ребенком?"
+      },
+      {
+        "number": 67,
+        "promptDe": "Dieses Jahr fällt unser Betriebsausflug aus. Was hältst du davon?",
+        "hintRu": "В этом году наш корпоративный выезд отменили. Как ты к этому относишься?"
+      },
+      {
+        "number": 68,
+        "promptDe": "Was wäre eine gute Idee für unseren nächsten Betriebsausflug?",
+        "hintRu": "Какая идея для следующего корпоративного выезда была бы хорошей?"
+      },
+      {
+        "number": 69,
+        "promptDe": "Bald ziehen wir um. Im neuen Gebäude arbeiten wir im Großraumbüro. Freust du dich auch darauf?",
+        "hintRu": "Скоро мы переезжаем. В новом здании у нас будет офис открытого типа. Ты этому рад?"
+      },
+      {
+        "number": 70,
+        "promptDe": "Ich wünsche, es gäbe mehr vegetarische Gerichte in der Kantine. Was denkst du darüber? / Ich fände es gut, wenn es mehr vegetarische Gerichte in der Kantine geben würde. Was denkst du darüber?",
+        "hintRu": "Я бы хотел, чтобы в столовой было больше вегетарианских блюд. Что ты об этом думаешь?"
+      },
+      {
+        "number": 71,
+        "promptDe": "Ich finde es gut, wenn wir uns einmal im Monat abends zu einem Stammtisch treffen würden. Und du? Machst du mit? / Hast du etwas dagegen, wenn wir einen Stammtisch organisieren?",
+        "hintRu": "Я думаю, было бы здорово встречаться раз в месяц вечером за неформальным столом. А ты? Присоединишься?"
+      },
+      {
+        "number": 72,
+        "promptDe": "Ich überlege, meine Stunden zu reduzieren und in Teilzeit zu arbeiten. Was denkst du? Ist das gut? / Ich möchte meine Stunden reduziere. Hast du darüber auch nachgedacht?",
+        "hintRu": "Я думаю о том, чтобы сократить рабочие часы и работать на полставки. Как ты считаешь, это хорошая идея?"
+      },
+      {
+        "number": 73,
+        "promptDe": "Mein Zug kommt jeden Morgen spät. Ich habe Angst, ich bekomme bald Ärger vom Chef. Was soll ich machen?",
+        "hintRu": "Мой поезд каждое утро опаздывает. Боюсь, что начальник начнет ругаться. Что мне делать?"
+      },
+      {
+        "number": 74,
+        "promptDe": "Was tun, wenn der Zug ständig Verspätung hat?",
+        "hintRu": "Что делать, если поезд постоянно опаздывает?"
+      },
+      {
+        "number": 75,
+        "promptDe": "Was kann man tun, wenn man 45 Minuten im Zug verbringen muss?",
+        "hintRu": "Чем заняться, если предстоит провести 45 минут в поезде?"
+      },
+      {
+        "number": 76,
+        "promptDe": "Ich möchte gerne mal einen Bildungsurlaub machen. Weißt du, wie das bei uns in der Firma geregelt ist?",
+        "hintRu": "Я хочу взять учебный отпуск. Ты знаешь, как это устроено в нашей компании?"
+      },
+      {
+        "number": 77,
+        "promptDe": "Unsere Abteilung plant, in ein Kochstudio zu gehen, um gemeinsam zu kochen. Mir gefällt diese Idee. Wie findest du sie?",
+        "hintRu": "Наш отдел планирует сходить в кулинарную студию и приготовить что-то вместе. Мне нравится эта идея. А тебе?"
+      },
+      {
+        "number": 78,
+        "promptDe": "Weißt du schon, wohin du in den Urlaub fährst? Bist du auf die Schulferien angewiesen?",
+        "hintRu": "Ты уже знаешь, куда поедешь в отпуск? Ты зависишь от школьных каникул?"
+      },
+      {
+        "number": 79,
+        "promptDe": "In der Kantine kann man nur noch abgepackte Brötchen kaufen. Ich würde gerne eine warme Mahlzeit essen. Wie ist das bei dir?",
+        "hintRu": "В столовой теперь можно купить только упакованные булочки. Я бы хотел есть теплую еду. А ты?"
+      },
+      {
+        "number": 80,
+        "promptDe": "Als neues Angebot für eine aktive Pause gibt es jetzt Tischtennis. Wollen wir mal in der Pause spielen?",
+        "hintRu": "Теперь в качестве активного отдыха на работе есть настольный теннис. Может, поиграем в перерыв?"
+      },
+      {
+        "number": 81,
+        "promptDe": "Die Firma plant einen Betriebsausflug über das ganze Wochenende. Was hältst du davon?",
+        "hintRu": "Компания планирует корпоративный выезд на целый уик-энд. Как ты к этому относишься?"
+      },
+      {
+        "number": 82,
+        "promptDe": "Soll man an den Betriebsausflügen teilnehmen?",
+        "hintRu": "Обязаны ли участвовать в корпоративных эскурсиях?"
+      },
+      {
+        "number": 83,
+        "promptDe": "Hast du eine Idee / weißt du, was man in den Ferien mit Kindern hier in der Stadt unternehmen kann?",
+        "hintRu": "У тебя есть идеи, чем можно заняться с детьми в городе во время каникул?"
+      },
+      {
+        "number": 84,
+        "promptDe": "Was soll man zur Party mit den Kollegen anziehen?",
+        "hintRu": "Что надеть на вечеринку с коллегами?"
+      },
+      {
+        "number": 85,
+        "promptDe": "Ich finde flexible Arbeitszeiten großartig. Wann fängst du morgens mit der Arbeit an?",
+        "hintRu": "Я считаю, что гибкий график работы – это здорово. Во сколько ты начинаешь работать по утрам?"
+      },
+      {
+        "number": 86,
+        "promptDe": "Ich finde die Uniform langweilig. Was ist deine Meinung?",
+        "hintRu": "Я считаю, что униформа скучная. Каково твое мнение?"
+      },
+      {
+        "number": 87,
+        "promptDe": "Findest du es fair, dass wir die Kosten für die Fortbildungen selbst tragen sollen?",
+        "hintRu": "Ты считаешь справедливым, что мы должны сами оплачивать курсы повышения квалификации?"
+      },
+      {
+        "number": 88,
+        "promptDe": "Ich finde die Gleitzeit sehr familienfreundlich. Und du auch?",
+        "hintRu": "Я считаю, что гибкий график работы удобен для семейных людей. Ты согласен?"
+      },
+      {
+        "number": 89,
+        "promptDe": "Was denkst du? Was könnte eine gute Idee für eine aktive Pause sein?",
+        "hintRu": "Как ты думаешь, какая идея для активного перерыва была бы хорошей?"
+      },
+      {
+        "number": 90,
+        "promptDe": "Was ist wichtiger? Familie oder Karriere?",
+        "hintRu": "Что важнее? Семья или карьера?"
+      },
+      {
+        "number": 91,
+        "promptDe": "Ich habe so viele Überstunden. Ist es besser, diese abzubummeln oder sich diese auszahlen zu lassen?",
+        "hintRu": "У меня так много переработок. Лучше взять отгулы или получить за них деньги?"
+      },
+      {
+        "number": 92,
+        "promptDe": "Ich bin nach der Arbeit immer so müde. Hast du Idee, wie ich mich trotz Familie erholen kann?",
+        "hintRu": "Я всегда такой уставший после работы. У тебя есть идея, как я могу отдохнуть, несмотря на семью?"
+      },
+      {
+        "number": 93,
+        "promptDe": "Wie kann man Müdigkeit von der Arbeit nicht ins Familienleben tragen?",
+        "hintRu": "Как не переносить усталость с работы в семью?"
+      },
+      {
+        "number": 94,
+        "promptDe": "Was kann man nach der Arbeit tun, um die Stimmung zu verbessern?",
+        "hintRu": "Что можно делать после работы для улучшения настроения?"
+      },
+      {
+        "number": 95,
+        "promptDe": "Müssen wir eigentlich im Homeoffice unser privates Handy für die Arbeit benutzen? Ich habe nämlich kein Diensthandy bekommen.",
+        "hintRu": "Должны ли мы вообще в хоум-офисе использовать свой личный телефон для работы? Дело в том, что мне не выдали служебный телефон."
+      },
+      {
+        "number": 96,
+        "promptDe": "Gibt es in deinem Heimatland auch so viele Formulare und Bürokratie wie hier in Deutschland?",
+        "hintRu": "В твоей родной стране тоже так много формуляров, как здесь, в Германии?"
+      },
+      {
+        "number": 97,
+        "promptDe": "In der Firma ist die Rede davon, dass wir an einer Spendenaktion teilnehmen sollen. Machst du mit?",
+        "hintRu": "В компании говорят о том, что мы должны принять участие в благотворительной акции. Ты будешь участвовать?"
+      },
+      {
+        "number": 98,
+        "promptDe": "Wir bekommen Zuschuss für das Mittagessen in der Kantine. Findest du das gut?",
+        "hintRu": "Мы получаем дотацию на обед в столовой. Ты считаешь это хорошим?"
+      },
+      {
+        "number": 99,
+        "promptDe": "Wäre ein Seminar für Konfliktmanagement für unsere Team nützlich? Was meinst du?",
+        "hintRu": "Был бы полезен семинар по управлению конфликтами для нашей команды? Как ты думаешь?"
+      },
+      {
+        "number": 100,
+        "promptDe": "Ich hätte gerne rückenfreundliche Bürostühle, aber die Firma bezahlt das nicht.",
+        "hintRu": "Я бы хотел удобные для спины офисные стулья, но компания за это не платит."
+      },
+      {
+        "number": 101,
+        "promptDe": "Wie stehen Sie zum zusätzlichen Lernen oder zur Weiterbildung am Arbeitsplatz?",
+        "hintRu": "Как Вы относитесь к дополнительному обучению на работе?"
+      },
+      {
+        "number": 102,
+        "promptDe": "Was soll man machen, wenn im Büro Hunde erlaubt sind und man Angst vor ihn hat?",
+        "hintRu": "Что делать, если в офисе разрешают приводить собак, а у меня страх?"
+      },
+      {
+        "number": 103,
+        "promptDe": "Wie kann man die Balance zwischen Freizeit und Arbeit halten?",
+        "hintRu": "Как поддерживать баланс между свободным временем и работой?"
+      },
+      {
+        "number": 104,
+        "promptDe": "Liest du lieber Bücher oder hörst du Hörbücher?",
+        "hintRu": "Тебе больше нравиться читать книги или слушать аудиокниги?"
+      }
+    ]
+  },
+  "teil3": {
+    "title": "Teil 3 — Lösungswege diskutieren (ca. 4 Min.)",
+    "durationSeconds": 240,
+    "situations": [
+      {
+        "number": 1,
+        "description": "Sie arbeiten in einer Konditorei. Heute haben Sie Würmer/ kleine Tierchen im Mehl im Lager gefunden. Es muss schnell eine Lösung gefunden werden. Jetzt können Sie damit nicht backen, aber Sie haben wie immer viele Vorbestellungen für Kuchen.",
+        "stichpunkte": [
+          "Chef: Wie kontaktieren?",
+          "Kunden: Wie informieren? Was anbieten?",
+          "Lager: Was tun?",
+          "Neues Mehl: Woher nehmen? Wo lagern?"
+        ]
+      },
+      {
+        "number": 2,
+        "description": "Sie arbeiten in einer Bäckerei. Der Backofen ist kaputt, und Sie müssen entscheiden, wie der Betrieb fortgesetzt wird.",
+        "stichpunkte": [
+          "Den Laden öffnen.",
+          "Wen anrufen?",
+          "Was verkaufen? Preise.",
+          "Langfristig: Welche andere Handwerksfirma?"
+        ]
+      },
+      {
+        "number": 3,
+        "description": "Sie arbeiten in einem Produktionsunternehmen, und es gibt ständige Konflikte zwischen drei Mitarbeiterinnen im Team. Dies beeinträchtigt das Arbeitsklima und die Arbeitsleistung.",
+        "stichpunkte": [
+          "Mit wem Gespräche führen.",
+          "Jobrotation möglich.",
+          "Produktionsleiter ansprechen.",
+          "Wie Atmosphäre verbessern.",
+          "Gruppenaktivitäten."
+        ]
+      },
+      {
+        "number": 4,
+        "description": "Sie arbeiten in einem Altenheim. Einige Bewohner beschweren sich über das (geschmackliche) Essen, was dazu führt, dass sie weniger essen und abnehmen.",
+        "stichpunkte": [
+          "Gespräch mit dem Küchenchef.",
+          "Neue Rezeptideen.",
+          "Lieblingsgericht der Bewohner erfragen.",
+          "Lebensmittel: Wo einkaufen?",
+          "Vegetarische oder vegane Speisen."
+        ]
+      },
+      {
+        "number": 5,
+        "description": "Sie arbeiten bei einem Fastfood-Service und nutzen neue Transportboxen. Diese öffnen sich beim Transport, und das Essen kommt kalt bei den Kunden an. / Sie arbeiten in einem Pizzaservice und haben seit einiger Zeit neue Transportboxen im Einsatz. Leider gehen diese während des Transports leicht auf, sodass das Essen kalt bei den Kunden ankommt.",
+        "stichpunkte": [
+          "Kurzfristig: Wie Ware transportieren?",
+          "Kunden: Wie kontaktieren und was anbieten?",
+          "Hersteller: Was verlangen (fordern)?",
+          "Langfristig: andere Transportboxen suchen."
+        ]
+      },
+      {
+        "number": 6,
+        "description": "Sie arbeiten in einem Restaurant, und am Abend ist eine Großveranstaltung geplant. Leider gibt es einen Wasserschaden, weshalb die Veranstaltung abgesagt werden muss.",
+        "stichpunkte": [
+          "Wasserschaden: Was tun? Handwerker: Wie finden?",
+          "Kunden: Wie informieren und was anbieten?",
+          "Lebensmittel: Was damit tun?",
+          "Aushilfskräfte: Wie kontaktieren?",
+          "Langfristige Problemlösungen."
+        ]
+      },
+      {
+        "number": 7,
+        "description": "Ein Mitarbeiter hat eine Heizung für einen Kunden installiert, aber sie funktioniert nicht richtig. (In allen Wohnungen die Batterien nicht funktionieren)",
+        "stichpunkte": [
+          "Was macht die Firma?",
+          "Was kann der Mitarbeiter anbieten?",
+          "Langfristige Lösung.",
+          "Was fordern?"
+        ]
+      },
+      {
+        "number": 8,
+        "description": "Sie arbeiten in einem Möbelunternehmen und verarbeiten Online-Bestellungen. Die neu installierte Bestellsoftware hat technische Fehler, wodurch viele Aufträge verloren gegangen sind. ( Sie arbeiten zusammen in einem Möbelunternehmen und bearbeiten dort die eingegangene Online-Bestellungen. Vor Kurzem wurde eine neue Bestell-Software installiert. Diese hat technische Fehler, sodass viele Aufträge verloren gegangen sind.)",
+        "stichpunkte": [
+          "Verlorene Bestellungen: Was tun?",
+          "Kunden: Wie informieren und was anbieten?",
+          "Software-Firma: Wie kontaktieren und was fordern?",
+          "Langfristig: andere Softwarelösungen in Betracht ziehen."
+        ]
+      },
+      {
+        "number": 9,
+        "description": "Sie arbeiten in einem Krankenhaus, und es gibt eine Beschwerde von Patienten. (Patienten beschweren sich über einen Kollegen.)",
+        "stichpunkte": [
+          "Wo liegt die Beschwerde?",
+          "Was anbieten?",
+          "Kurzfristige Lösung.",
+          "Langfristige Lösung."
+        ]
+      },
+      {
+        "number": 10,
+        "description": "Sie arbeiten in einer Reinigungsfirma, und ein wichtiges Reinigungsgerät ( ein Gerät für Teppichboden) ist kaputt. Es gibt jedoch dringende Aufträge.",
+        "stichpunkte": [
+          "Kunden: Was anbieten?",
+          "Vorübergehende Lösung?",
+          "Alternative Geräte?",
+          "Langfristige Lösung."
+        ]
+      },
+      {
+        "number": 11,
+        "description": "Sie arbeiten in einem Café, und Kunden beschweren sich über die Unfreundlichkeit eines Kollegen oder einer Kollegin.",
+        "stichpunkte": [
+          "Problem ansprechen.",
+          "Chef informieren.",
+          "Kunden die Situation erklären.",
+          "Unterstützung für den Kollegen oder die Kollegin."
+        ]
+      },
+      {
+        "number": 12,
+        "description": "Sie leiten einen Supermarkt, und Kunden beschweren sich über fehlende oder falsch einsortierte Lebensmittel.",
+        "stichpunkte": [
+          "Beschwerden: welche Regale betroffen?",
+          "Teambesprechung: Wie ist die Maßnahmen zur Verbesserung.",
+          "Kunden: Kommunikation."
+        ]
+      },
+      {
+        "number": 13,
+        "description": "Sie arbeiten in einem Restaurant, und der Geschirrspüler ist defekt. Das Geschirr muss manuell nachgespült werden. / Sie arbeiten zusammen in einem Café. Meist hat das Geschirr nach der Reinigung mit dem Geschirrspüler noch Rückstände, sodass man es noch einmal mit der Hand spülen muss.",
+        "stichpunkte": [
+          "Geschirrspüler defekt: Reparatur.",
+          "Neuen Geschirrspüler kaufen.",
+          "Alternatives Reinigungsmittel.",
+          "Aushilfen besser anlernen."
+        ]
+      },
+      {
+        "number": 14,
+        "description": "Sie arbeiten bei einem Pizza-Lieferdienst, und Kunden beschweren sich über falsche oder kalte Lieferungen.",
+        "stichpunkte": [
+          "Falsche oder späte Lieferungen: Was tun? 3. Langfristig: Was tun, damit Pizzen richtig und",
+          "Kunden: Wie reagieren und was anbieten? pünktlich geliefert werden?"
+        ]
+      },
+      {
+        "number": 15,
+        "description": "Der Drucker in Ihrem Geschäft funktioniert nicht, und es gibt viele Kunden.",
+        "stichpunkte": [
+          "Kunden: Wie reagieren?",
+          "Kunden: Was anbieten?",
+          "Techniker kontaktieren."
+        ]
+      },
+      {
+        "number": 16,
+        "description": "Sie arbeiten in einem großen Hotel. Manche Gäste haben sich beschwert, dass der Zimmerservice seine Arbeit nicht gut macht. Im Badezimmer werden schmutzige Handtücher oft nicht ausgetauscht, und die Betten sind oft nicht ordentlich hergerichtet.",
+        "stichpunkte": [
+          "Schlechter Zimmerservice: Was tun?",
+          "Gäste: Wie kontaktieren?",
+          "Entschädigung anbieten?",
+          "Langfristig: Was tun, damit Zimmer stets ordentlich geputzt und aufgeräumt werden?"
+        ]
+      },
+      {
+        "number": 17,
+        "description": "Sie arbeiten in einem kleinen Lebensmittelgeschäft. Manche Kunden und Kundinnen haben sich darüber beschwert, dass gekaufte Lebensmittel nicht mehr haltbar waren.",
+        "stichpunkte": [
+          "Lebensmittel: Was tun?",
+          "Kunden und Kundinnen: Wie kontaktieren?",
+          "Entschädigung anbieten?",
+          "Langfristig: Was tun, damit Haltbarkeit stets gewährleistet ist?"
+        ]
+      },
+      {
+        "number": 18,
+        "description": "Sie arbeiten bei einem Malerbetrieb und sollten das Wohnzimmer einer Kundin streichen. Die Kundin hat sich beschwert, dass die Arbeiten sehr schlecht ausgeführt wurden. Es gibt an einigen Stellen an der Wand Flecken. Außerdem ist bei den Malerarbeiten eine Lampe der Kundin kaputtgegangen.",
+        "stichpunkte": [
+          "Schlecht ausgeführte Arbeit: Was tun?",
+          "Kaputte Lampe: Ersetzen?",
+          "Wie bei Kundin entschuldigen?",
+          "Langfristig: Wie Beschwerden vermeiden?"
+        ]
+      },
+      {
+        "number": 19,
+        "description": "Sie arbeiten in einem kleinen Café. Einige Gäste haben sich beschwert, dass der Kaffee dort in letzter Zeit überhaupt nicht mehr schmeckt. Sie möchten den Kaffee am Ende nicht bezahlen und sind sehr unzufrieden.",
+        "stichpunkte": [
+          "Kaffee: Was tun?",
+          "Kaffeeautomaten kontrollieren?",
+          "Wie bei Gästen entschuldigen?",
+          "Langfristig: Wie Qualität gewährleisten?"
+        ]
+      },
+      {
+        "number": 20,
+        "description": "Sie arbeiten bei einem städtischen Verkehrsbetrieb. Einige Fahrgäste haben sich beschwert, dass die Busfahrer und Busfahrerinnen oft zu früh losfahren, manchmal schon 3 Minuten vor der angegebenen Zeit. Dadurch verpassen viele Fahrgäste ihren Bus.",
+        "stichpunkte": [
+          "Zu frühe Abfahrtszeiten: Was tun?",
+          "Mit Busfahrern / -fahrerinnen sprechen?",
+          "Wie bei Fahrgästen entschuldigen?",
+          "Langfristig: Wie Zeiten einhalten?"
+        ]
+      },
+      {
+        "number": 21,
+        "description": "Sie arbeiten bei einer Sprachschule. Einige Schüler und Schülerinnen haben sich beschwert, dass es oft sehr laut ist, weil es draußen eine Baustelle gibt. Deshalb können sie sich nicht gut konzentrieren.",
+        "stichpunkte": [
+          "Lärm von Baustelle: Was tun?",
+          "Andere Räume?",
+          "Wie bei Schülern / Schülerinnen entschuldigen?",
+          "Langfristig: Wie Lärm / Störungen vermeiden?"
+        ]
+      },
+      {
+        "number": 22,
+        "description": "Sie arbeiten bei einem Elektrofachgeschäft. Einige Kunden und Kundinnen haben sich beschwert, dass sie oft keinen Verkäufer oder keine Verkäuferin finden, wenn sie Hilfe brauchen. Auch die Beratung sei oft schlecht.",
+        "stichpunkte": [
+          "Zu wenig Verkäufer/innen: Was tun?",
+          "Schlechte Beratung: Was tun?",
+          "Wie bei Kund/innen entschuldigen?",
+          "Langfristig: Wie Service verbessern?"
+        ]
+      },
+      {
+        "number": 23,
+        "description": "Sie arbeiten bei einem Kindergarten. Einige Eltern haben sich beschwert, dass ein neuer Erzieher sehr unfreundlich zu den Kindern ist. Die Kinder haben teilweise sogar Angst, in den Kindergarten zu gehen.",
+        "stichpunkte": [
+          "Unfreundlicher Erzieher: Was tun?",
+          "Kündigung? / Neuen Erzieher einstellen?",
+          "Wie bei Eltern entschuldigen?",
+          "Wie mit Kindern umgehen?"
+        ]
+      },
+      {
+        "number": 24,
+        "description": "Sie arbeiten in einer großen Firma. Einige Kunden und Kundinnen haben sich beschwert, dass der Kaffeeautomat nicht funktioniert. Außerdem funktioniert auch der Aufzug oft nicht.",
+        "stichpunkte": [
+          "Kaffeeautomat: Was tun?",
+          "Aufzug: Techniker rufen?",
+          "Wie bei Kunden / Kundinnen entschuldigen?",
+          "Langfristig: Wie Probleme vermeiden?"
+        ]
+      },
+      {
+        "number": 25,
+        "description": "Sie arbeiten in einem Hotel. Einige Gäste haben sich beschwert, dass das Essen vom Buffet oft kalt ist. Außerdem gibt es auf den Zimmern manchmal kein WLAN und die Gäste können nicht im Internet surfen.",
+        "stichpunkte": [
+          "Kaltes Essen: Was tun?",
+          "Kein WLAN: Welche Lösung?",
+          "Entschädigung / Rabatt für Gäste?",
+          "Langfristig: Wie Service verbessern?"
+        ]
+      },
+      {
+        "number": 26,
+        "description": "Sie arbeiten in einem Altenheim. Einige Bewohner haben sich beschwert, dass das Essen immer gleich ist und oft nicht schmeckt.",
+        "stichpunkte": [
+          "Essen: Was tun?",
+          "Bewohner: Umfragen? Wie kontaktieren?",
+          "Wie entschuldigen?",
+          "Langfristig: Menü ändern? Neue Rezepte finden?"
+        ]
+      },
+      {
+        "number": 27,
+        "description": "Sie arbeiten zusammen für einen Onlineshop. Einige Kunden und Kundinnen haben sich darüber beschwert, dass bestellte Ware schlecht verpackt oder in beschädigtem Zustand bei ihnen angekommen ist.",
+        "stichpunkte": [
+          "Beschädigte Ware: Was tun?",
+          "Kunden und Kundinnen: Wie kontaktieren? Was als Entschädigung anbieten?",
+          "Langfristig: Was tun, damit Ware in einwandfreiem Zustand ankommt?"
+        ]
+      },
+      {
+        "number": 28,
+        "description": "Sie arbeiten in einem kleinen Fitnessstudio. Einige Kundinnen und Kunden haben sich beschwert, dass die Fitness-Geräte zu alt sind und schlechte Qualität haben. Außerdem findet man oft keine/n Trainer/in, wenn man eine Frage hat.",
+        "stichpunkte": [
+          "Fitness-Geräte: Was tun?",
+          "Wie Service im Studio verbessern?",
+          "Wie entschuldigen? Entschädigung anbieten?",
+          "Langfristig: Was tun, damit Kundinnen und Kunden zufrieden sind?"
+        ]
+      },
+      {
+        "number": 29,
+        "description": "Sie sind in einem großen Produktionsbetrieb tätig. Ein bedeutender ausländischer Kunde plant nächsten Monat einen viertägigen Aufenthalt in Ihrer Stadt. Ihr Vorgesetzter hat Sie beauftragt, die Organisation dieses Aufenthalts zu übernehmen. / Ein Gast aus dem Ausland sollte für eine Rast arrangiert werden.",
+        "stichpunkte": [
+          "Übernachtungsmöglichkeiten?",
+          "Wie abholen?",
+          "Wen treffen?",
+          "Was zeigen? Abendprogramm?"
+        ]
+      },
+      {
+        "number": 30,
+        "description": "Sie arbeiten zusammen in einer Bäckerei, und einer Ihrer Kolleginnen kommt morgens immer wieder zu spät, obwohl Sie sie bereits mehrmals darauf hingewiesen haben. Die Arbeit zu zweit zu bewältigen, wird dadurch zu einer Herausforderung.",
+        "stichpunkte": [
+          "Kollegin: Was tun?",
+          "Chef*in: Wie Problem ansprechen?",
+          "Kurzfristig: Wie reagieren?",
+          "Arbeitsablauf: Was umorganisieren?",
+          "Langfristig: Was ändern?"
+        ]
+      },
+      {
+        "number": 31,
+        "description": "Sie arbeiten zusammen in einem großen Frisörsalon und benutzen seit einiger Zeit neue Produkte (Haarfarben). Einige Kundinnen und Kunden haben sich beschwert, dass die Haarfarben nicht lange halten und schnell verblassen. Stichpunkte: 1. Haarfarben: Was tun? 2. Kunden und Kundinnen: Wie kontaktieren? 3. Entschädigung anbieten? 4. Langfristig: Welche Produkte/Haarfarben im Salon.",
+        "stichpunkte": []
+      },
+      {
+        "number": 32,
+        "description": "Sie arbeiten als Kellner/in in einem Restaurant. Seit einiger Zeit steht eine neue Orangenlimonade auf der Getränkekarte, die den meisten Gästen nicht schmeckt.",
+        "stichpunkte": [
+          "Limonade: Was tun?",
+          "Kunden: Wie reagieren? Was anbieten?",
+          "Lieferanten: Wie kontaktieren? Was fordern?",
+          "Langfristig: Welche Limonade?",
+          "Welcher Lieferant?"
+        ]
+      },
+      {
+        "number": 33,
+        "description": "Sie arbeiten in einem Restaurant, das ein „All you can eat“-Buffet anbietet. Einige Kunden haben sich darüber beschwert, dass es zu wenig Auswahl gibt und fast alle Gerichte mit Fleisch sind.",
+        "stichpunkte": [
+          "Buffet: Um welche Speisen erweitern?",
+          "Kunden: Wie Wünsche erfragen?",
+          "Koch: Alternativen besprechen?",
+          "Langfristig: Lieferant für Gemüse/Obst ansprechen?"
+        ]
+      },
+      {
+        "number": 34,
+        "description": "Sie leiten einen Supermarkt und arbeiten oft mit Aushilfskräften. Kunden beschweren sich, dass in den Regalen oft Lebensmittel fehlen oder falsch eingeordnet sind.",
+        "stichpunkte": [
+          "Beschwerden: Welche Regale?",
+          "Teambesprechung: Wie ist die Situation?",
+          "Maßnahmen/Verbesserungen: Welche? Wie?",
+          "Kunden: Situation erklären?"
+        ]
+      },
+      {
+        "number": 35,
+        "description": "Sie arbeiten in einem Großraumbüro. In letzter Zeit gab es wegen der hohen Lautstärke oft Beschwerden von Kollegen, die sich nicht auf ihre Arbeit konzentrieren konnten.",
+        "stichpunkte": [
+          "Kollegen: Was stört?",
+          "Andere Kollegen: Wie ansprechen? Was tun?",
+          "Büro: Alternative?",
+          "Langfristig: Wie Lärm reduzieren?",
+          "Wie konzentriert arbeiten?"
+        ]
+      },
+      {
+        "number": 36,
+        "description": "Sie arbeiten in einem Kindergarten. Einige Eltern haben sich über das Essen des neuen Lieferanten beschwert, weil immer eine ungesunde Süßspeise wie Pudding enthalten ist.",
+        "stichpunkte": [
+          "Zu viel Zucker: Was tun?",
+          "Eltern: Wie ansprechen?",
+          "Einzeln oder zusammen?",
+          "Lieferanten: Was fordern?",
+          "Langfristig: Welcher Lieferant?"
+        ]
+      },
+      {
+        "number": 37,
+        "description": "Sie arbeiten bei einem Pizza-Lieferdienst. In letzter Zeit haben sich Kunden beschwert, dass die falsche Pizza geliefert wurde oder die Pizza schon kalt war, als sie ankam.",
+        "stichpunkte": [
+          "Falsche/zu späte Lieferung: Was tun?",
+          "Kunden: Wie beruhigen? Was anbieten?",
+          "Fahrer: Wie ansprechen? Was tun?",
+          "Langfristig: Neue Kartons? Besseres Bestellsystem?"
+        ]
+      },
+      {
+        "number": 38,
+        "description": "Sie arbeiten in einem großen Kaufhaus. Aufgrund von Krankheitsfällen stehen in den einzelnen Abteilungen zu wenig Mitarbeiterinnen und Mitarbeiter zur Verfügung, besonders in der beliebten Vorweihnachtszeit.",
+        "stichpunkte": [
+          "Wie Personal bekommen?",
+          "Öffnungszeiten ändern? • Überstunden ändern?",
+          "Urlaubssperre? • Abteilung schließen?",
+          "Danke für Mitarbeiter?"
+        ]
+      },
+      {
+        "number": 39,
+        "description": "Ihre Firma plant, im nächsten Monat umzuziehen. Bedauerlicherweise ist das beauftragte Umzugsunternehmen insolvent und kann den Umzug nicht durchführen.",
+        "stichpunkte": [
+          "Andere Umzugsfirmen?",
+          "Umzug anders organisieren?",
+          "Wer könnte helfen?",
+          "Vermieter kontaktieren?",
+          "Schadenersatz?"
+        ]
+      },
+      {
+        "number": 40,
+        "description": "Sie arbeiten in einer Großküche. Der Kühlraum funktioniert nicht. Weil es heiß ist, sind einige Lebensmittel schon schlecht geworden und der Rest muss schnell gekühlt werden.",
+        "stichpunkte": [
+          "Kühlraum: Was tun? Wen kontaktieren?",
+          "Schlecht gewordene Lebensmittel: Woher Ersatz?",
+          "Andere Lebensmittel: Wie verwenden?",
+          "Langfristig: Welche Kühlalternativen möglich?"
+        ]
+      },
+      {
+        "number": 41,
+        "description": "Sie arbeiten bei einer Möbelspedition und stellen beim Kunden fest, dass ein falsches Produkt geliefert wurde.",
+        "stichpunkte": [
+          "Wer verantwortlich?",
+          "Wen informieren?",
+          "Wann richtige Lieferung möglich? Was Kunden anbieten?",
+          "Kosten für die zweite Lieferung?"
+        ]
+      },
+      {
+        "number": 42,
+        "description": "Sie arbeiten in einem Altenheim, und der Essenslieferant bringt das Mittagessen für die Bewohner regelmäßig verspätet und kalt. Die Bewohner beschweren sich darüber.",
+        "stichpunkte": [
+          "Lieferzeit: Wie ändern?",
+          "Essen: Wie aufwärmen?",
+          "Lieferanten: Wie kontaktieren? Was fordern?",
+          "Langfristig: Wie neuen Lieferanten finden?"
+        ]
+      },
+      {
+        "number": 43,
+        "description": "Sie arbeiten in der Physiotherapie-Abteilung eines Krankenhauses. Für die anstehenden Anwendungen sind verschiedene Salben und Öle erforderlich, die jedoch nicht geliefert wurden. Aber der Terminkalender ist voll.",
+        "stichpunkte": [
+          "Kurzfristige Lösung: Wo Produkte kaufen?",
+          "Termine: Wie Patienten erreichen?",
+          "Lieferanten: Wie kontaktieren? Was fordern?",
+          "Langfristig: Wie neuen Lieferanten finden?"
+        ]
+      },
+      {
+        "number": 44,
+        "description": "Sie arbeiten in einem Hotel, und es kommt häufig vor, dass mehrere Buchungen für dasselbe Zimmer im gleichen Zeitraum vorgenommen werden.",
+        "stichpunkte": [
+          "• Sofortmaßnahmen: Wie Ersatz organisieren?",
+          "Doppelbuchungen: Was tun? • Wie die nächsten Buchungen kontrollieren?",
+          "Gäste: Was anbieten? • Langfristig: Wie in Zukunft vermeiden?"
+        ]
+      },
+      {
+        "number": 45,
+        "description": "Sie arbeiten in einem Supermarkt, und Ihre Kunden freuen sich jedes Jahr vor Ostern auf Schoko-Hasen( vor Weihnachten auf Schoko-Nikoläuse), die Sie anbieten. Die Lieferung ist heute eingetroffen, aber leider sind alle Schoko-Hasen (Schoko-Nikoläuse), während des Transports zerbrochen.",
+        "stichpunkte": [
+          "Schoko-Hasen (Schoko-Nikoläuse): Was tun?",
+          "Kunden: Wie kommunizieren? Was anbieten?",
+          "Lieferanten: Wie kontaktieren? Was fordern?",
+          "Langfristig: Schoko-Hasen (Schoko-Nikoläuse), fürs nächste Jahr? Anderer Lieferant?"
+        ]
+      },
+      {
+        "number": 46,
+        "description": "Sie arbeiten in einem Supermarkt. Es ist Montagmorgen, und laut Prospekt sollten ab heute günstige Schreibwaren zum Schulanfang erhältlich sein. Leider sind diese nicht geliefert worden, obwohl viele Kunden bereits danach fragen. / Die Schulsaison steht vor der Tür und der Lieferant verzögert die Lieferung von Schreibwaren.",
+        "stichpunkte": [
+          "Kunden: Wie beruhigen? Was anbieten?",
+          "Lieferant: Wie kontaktieren? Was verlangen?",
+          "Langfristig: Lieferanten wechseln?"
+        ]
+      },
+      {
+        "number": 47,
+        "description": "Sie arbeiten in einem großen Möbelgeschäft am Stadtrand. Draußen hat es starken Eisregen gegeben, wodurch der Parkplatz so rutschig ist, dass die Kund*innen nicht mehr wegfahren können.",
+        "stichpunkte": [
+          "Winterdienst informieren?",
+          "Wie Kund*innen beruhigen?",
+          "Was Kund*innen anbieten?",
+          "Was selbst tun?",
+          "Erste-Hilfe nötig?"
+        ]
+      },
+      {
+        "number": 48,
+        "description": "Sie arbeiten als Koch in einem Restaurant. Sie arbeiten seit Kurzem mit einem regionalen Bauernhof und bekommen frisches Obst und Gemüse. Leider werden in der letzten Zeit die Lieferzeiten öfter nicht eingehalten, was regelmäßig zu Problemen führt.",
+        "stichpunkte": [
+          "Obst/Gemüse heute nicht geliefert: Was machen?",
+          "Heute: Wie Ersatz anschaffen?",
+          "Lieferant: Wie kontaktieren? Was fordern?",
+          "Langfristig: Welcher Lieferant?"
+        ]
+      },
+      {
+        "number": 49,
+        "description": "Sie arbeiten in einem Restaurant für Fischspezialitäten. Für heute Abend hat sich eine größere Gesellschaft angesagt. Leider hat Ihr Lieferant verdorbene Ware geliefert. Sie können das geplante Menü nicht vorbereiten.",
+        "stichpunkte": [
+          "Lieferant: Wie kontaktieren? Was fordern?",
+          "Fisch: Woanders kaufen?",
+          "Gäste: Wie informieren? Was als Entschädigung anbieten?",
+          "Langfristig: Weitere Zusammenarbeit mit Lieferanten möglich?"
+        ]
+      },
+      {
+        "number": 50,
+        "description": "Sie arbeiten in einer Firma und bestellen regelmäßig vegetarisches Essen von der CateringFirma. Leider hat die Catering-Firma schon wieder mal nicht Vegetarier-Variante.",
+        "stichpunkte": [
+          "Catering: was bitten?",
+          "Andere Catering: Wo finden? Wie kontaktieren?",
+          "Langfristig: Anderen Catering."
+        ]
+      },
+      {
+        "number": 51,
+        "description": "Sie arbeiten in einer Metzgerei. Heute morgen haben Sie gemerkt, dass die Kühlung in einer der Fleischtheken nicht richtig funktioniert.",
+        "stichpunkte": [
+          "Fleisch: Was tun?",
+          "Techniker: Wen kontaktieren?",
+          "Gaste: Lösung?",
+          "Langfristig : neu kaufen oder reparieren?"
+        ]
+      },
+      {
+        "number": 52,
+        "description": "Sie arbeiten für ein Umzugsunternehmen. Beim Transport ist ein antiker Spiegel auf die Treppe gefallen und wurde beschädigt. Der Kunde ist sehr verärgert, der Spiegel ist nicht zu ersetzen.",
+        "stichpunkte": [
+          "Wen informieren?",
+          "Kosten: Wer bezahlt den Schaden?",
+          "Kunde: Was anbieten?",
+          "Langfristig: Wie Schäden vermeiden?"
+        ]
+      },
+      {
+        "number": 53,
+        "description": "Wir arbeiten in Buchhandlung, die Umsätze rückläufig sind wegen Online- Geschäften. Der Chef hat uns mit einer Aufgabe beauftragt, um die Kunden zurückzugewinnen.",
+        "stichpunkte": [
+          "Angebote: Wir erweitern? Verkaufsstrategie?",
+          "Internetpräsenz?",
+          "Das Geschäft verkleinern?"
+        ]
+      },
+      {
+        "number": 54,
+        "description": "Sie sind zu zweit Inhaberinnen einer Konditorei, ihr Vermieter hat zum nächsten Monat die Miete stark erhöht. Die Nebenkosten sind auch gestiegen. Stichpunkte: 1. Vermieter: Was vorschlagen? 2. Mehreinnahmen: Wie? 3. Einsparmöglichkeiten? 4. Langfristig: neues Geschäft suchen, wie und was?",
+        "stichpunkte": []
+      },
+      {
+        "number": 55,
+        "description": "Sie arbeiten gemeinsam in einer Firma. Ihr Abteilungsleiter ist in den letzten Wochen übellaunig: Man merkt, dass er sehr gereizt ist und lässt es leider an den Mitarbeitern aus. Dadurch ist die Arbeitsatmosphäre schlecht geworden.",
+        "stichpunkte": [
+          "Problem: Wie der Teamleiter ansprechen beziehungsweise wie mit ihm umgehen?",
+          "Den Chef informieren?",
+          "Mitarbeiter: Wie motivieren?",
+          "Andere Ideen oder Vorschläge."
+        ]
+      },
+      {
+        "number": 56,
+        "description": "Sie arbeiten in einer Computerfirma und haben vor Wochen einen Teambildung-Nachmittag vorgeschlagen, leider hat niemand darauf reagiert. Sie versteht nicht warum, dabei wäre es zu Verbesserung Ihrer Zusammenarbeit relevant.",
+        "stichpunkte": [
+          "Persönlich ansprechen 3. Desinteresse?",
+          "Gründe: Zeitmangel? 4. Gegenvorschläge?"
+        ]
+      },
+      {
+        "number": 57,
+        "description": "Einer von unseren Kollegen bringt seinen Hund zur Arbeit und wir mögen keine Tiere.",
+        "stichpunkte": [
+          "Team Sitzung organisieren und sprechen",
+          "Vorschläge",
+          "Wie wir mit unseren Kollegen vorgehen",
+          "Lösung"
+        ]
+      },
+      {
+        "number": 58,
+        "description": "Sie arbeiten gemeinsam in einer Restaurantküche. Einige Gäste haben sich darüber beschwert, dass die Portionsgrößen oft zu klein sind und das Essen manchmal versalzen ist.",
+        "stichpunkte": [
+          "Portionsgrößen: Was tun?",
+          "Versalzenes Essen: Wie verhindern?",
+          "Was Gästen als Entschädigung anbieten?",
+          "Langfristig: Was tun, damit Gäste mit Essen zufrieden?"
+        ]
+      },
+      {
+        "number": 59,
+        "description": "Sie sollen für eine Betriebsfeier das Essen liefern. Der Auftrag wurde vom Kunden kurzfristig ohne Begründung storniert. Die Speisen sind bereits zubereitet und das Team gebucht.",
+        "stichpunkte": [
+          "Was mit dem Essen machen? 3. Kosten: wer bezahlt?",
+          "Wen informieren? 4. Kunde: was fordern?"
+        ]
+      },
+      {
+        "number": 60,
+        "description": "Sie arbeiten in einer Werbefirma und müssen für Kunden bis morgen Werbematerialien wie Flyer, Visitenkarten ausdrucken. Trotz einer vorherigen Wartung des Druckers durch einen Techniker haben alle Ausdrucke einen unerwünschten Blaustich.",
+        "stichpunkte": [
+          "Drucker: Was mit dem kaputten Drucker tun?",
+          "Kunden: Wie kontaktieren? Was anbieten?",
+          "Techniker: Wie kontaktieren? Was fordern?",
+          "Langfristig: Welche anderen Möglichkeiten?"
+        ]
+      },
+      {
+        "number": 61,
+        "description": "Sie arbeiten in einem Reinigungsunternehmen. Ein teures Abendkleid ist verfärbt. Die Kundin ist sehr wütend, weil sie das Kleid am Abend braucht. Sie droht mit dem Anwalt.",
+        "stichpunkte": [
+          "wen informieren? 3. Kundin: Was anbieten?",
+          "Kosten: Schaden beheben. 4. Langfristig: Wie solche Fälle vermeiden?"
+        ]
+      },
+      {
+        "number": 62,
+        "description": "Sie arbeiten bei einem IT-Reparaturdienst. Manche Kundinnen und Kunden haben sich beschwert, dass die Reparaturen oft sehr lange dauern oder Computer-Fehler erst gar nicht gefunden werden.",
+        "stichpunkte": [
+          "Reparatur-Service: Wie verbessern?",
+          "Schulungen für Mitarbeitende?",
+          "Was Kunden und Kundinnen als Entschädigung anbieten?",
+          "Langfristig: Was tun, damit Kundschaft zufrieden ist?"
+        ]
+      },
+      {
+        "number": 63,
+        "description": "Ihr Unternehmen feiert in 3 Monaten sein 25 jähriges Bestehen. Und ihr Chef hat sie gebeten, die Feier zu organisieren.",
+        "stichpunkte": [
+          "Datum: Was ist das Beste? Warum?",
+          "Seite: im eigenen Zimmer? Zimmervermietung?",
+          "Programmvorschläge und Ideen: selbst organisieren? jemanden einstellen?",
+          "Sonderaktionen für Kunden: Sonderangebote? Werbegeschenke?"
+        ]
+      },
+      {
+        "number": 64,
+        "description": "Sie arbeiten für ein Taxi-Unternehmen. Einige Fahrgäste haben sich beschwert, dass manche Taxifahrer und -fahrerinnen nicht freundlich sind und zu lange brauchen, um eine Adresse zu finden.",
+        "stichpunkte": [
+          "Freundlichkeit: Wie verbessern?",
+          "Wie Adressen schneller finden?",
+          "Was Fahrgästen als Entschädigung anbieten?",
+          "Langfristig: Was tun, damit Fahrgäste zufrieden sind?"
+        ]
+      },
+      {
+        "number": 65,
+        "description": "Für Ihr Büro wurden neue Arbeitstische bestellt. Die Lieferung ist gerade eingetroffen. Bei der Überprüfung stellen Sie fest, dass sie fehlerhaft ist. Geliefert wurden Arbeitstische einer anderen Marke. Außerdem stimmen die Maße der Tische mit der Bestellung nicht überein.",
+        "stichpunkte": [
+          "Ware: Was wurde bestellt? Warum wird es dringend benötigt?",
+          "Lieferung: Welche Fehler? Wie können sie behoben werden? Ware abholen? Richtige Ware nachliefern? Bis wann?",
+          "Lieferant: Wen und wie kontaktieren? Was fordern?",
+          "Kaufvertrag kündigen: Bestellung stornieren, wenn nicht innerhalb der 5 Werktage richtige Ware geliefert wird."
+        ]
+      },
+      {
+        "number": 66,
+        "description": "Sie arbeiten in einem Kindergarten. Für die neu renovierten Toiletten wurden neue Waschbecken und Kindertoiletten bestellt. Bei der Überprüfung der Lieferung haben Sie festgestellt, dass sie fehlerhaft ist. Geliefert wurden Toiletten und Waschbecken für Erwachsene. Außerdem stimmt weder die Menge noch die Farbe mit der Bestellung überein.",
+        "stichpunkte": [
+          "Ware: Was wurde bestellt? Was stimmt nicht?",
+          "Lieferung: Welche Fehler? Wie können sie behoben werden? Ware abholen? Richtige Ware nachliefern? Bis wann?",
+          "Lieferant: Wen und wie kontaktieren? Was fordern?",
+          "Preisnachlass: Vom Kaufvertrag zurücktreten?"
+        ]
+      },
+      {
+        "number": 67,
+        "description": "Sie arbeiten in einer Firma, die in den letzten Jahren expandiert hat. Inzwischen ist die Kantine zu klein für alle Mitarbeitenden geworden.",
+        "stichpunkte": [
+          "Essenszeiten: Wann / Welche Abteilung?",
+          "Anbau: Möglich? / Kosten?",
+          "Umzug Kantine: Wo andere Räume?",
+          "Alternativen?"
+        ]
+      }
+    ]
+  }
+}

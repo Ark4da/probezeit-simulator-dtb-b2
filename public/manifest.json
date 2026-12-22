@@ -1,0 +1,17 @@
+{
+  "name": "Firma-OS · Probezeit-Simulator DTB B2",
+  "short_name": "Firma-OS B2",
+  "description": "Интерактивный тренажёр подготовки к Deutsch-Test für den Beruf B2 до 4 марта",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090c12",
+  "theme_color": "#090c12",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
