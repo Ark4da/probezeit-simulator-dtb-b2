@@ -4,6 +4,7 @@ import {
   Briefcase,
   CalendarClock,
   Flame,
+  Lock,
   Settings,
   ShieldCheck,
   Volume2,
@@ -18,6 +19,7 @@ interface TopBarProps {
   progress: UserProgress;
   onToggleMute: () => void;
   onOpenSettings: () => void;
+  onLock: () => void;
   onGoHome: () => void;
 }
 
@@ -25,6 +27,7 @@ export const TopBar: React.FC<TopBarProps> = ({
   progress,
   onToggleMute,
   onOpenSettings,
+  onLock,
   onGoHome,
 }) => {
   const rank = getRankForXp(progress.xp);
@@ -172,6 +175,16 @@ export const TopBar: React.FC<TopBarProps> = ({
             {progress.settings.geminiApiKey && (
               <span className="absolute -top-0.5 -right-0.5 h-2.5 w-2.5 rounded-full border-2 border-[#0b0f18] bg-emerald-400" />
             )}
+          </button>
+
+          {/* Lock Screen */}
+          <button
+            onClick={onLock}
+            className="rounded-xl border border-slate-700/70 bg-slate-900/80 p-2 text-slate-400 transition hover:border-rose-400/50 hover:text-rose-300"
+            title="Заблокировать экран (PIN)"
+            aria-label="Lock Screen"
+          >
+            <Lock className="h-4 w-4" />
           </button>
         </div>
       </div>

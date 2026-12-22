@@ -30,6 +30,7 @@ import {
 } from './lib/sound';
 import { TopBar } from './components/TopBar';
 import { SettingsModal } from './components/SettingsModal';
+import { PinLockScreen, isDeviceUnlocked, lockDevice } from './components/PinLockScreen';
 import { DashboardView } from './components/DashboardView';
 import { DailyMixView } from './components/DailyMixView';
 import { GraveyardView } from './components/GraveyardView';
@@ -47,6 +48,7 @@ interface Toast {
 }
 
 export function App() {
+  const [unlocked, setUnlocked] = useState<boolean>(() => isDeviceUnlocked());
   const [progress, setProgress] = useState<UserProgress>(() => loadProgress());
   const [activeModule, setActiveModule] = useState<ModuleId>('dashboard');
   const [showSettings, setShowSettings] = useState(false);
@@ -258,12 +260,20 @@ export function App() {
     { id: 'redemittel', label: 'Redemittel', icon: <BookmarkCheck className="h-4 w-4" /> },
   ];
 
+  if (!unlocked) {
+    return <PinLockScreen onUnlock={() => setUnlocked(true)} />;
+  }
+
   return (
     <div className="os-grid-bg flex min-h-screen flex-col">
       <TopBar
         progress={progress}
         onToggleMute={handleToggleMute}
         onOpenSettings={() => setShowSettings(true)}
+        onLock={() => {
+          lockDevice();
+          setUnlocked(false);
+        }}
         onGoHome={() => navigate('dashboard')}
       />
 
